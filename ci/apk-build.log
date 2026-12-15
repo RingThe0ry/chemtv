@@ -1,4 +1,4 @@
-outcome: success  release: skipped  sha: 59ca206  run: 4
+outcome: success  release: success  sha: 749e7e7  run: 5
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 > Task :preBuild UP-TO-DATE
@@ -23,8 +23,8 @@ Daemon will be stopped at the end of the build
 > Task :parseReleaseLocalResources
 > Task :processReleaseMainManifest
 > Task :processReleaseManifest
-> Task :processReleaseManifestForPackage
 > Task :javaPreCompileRelease
+> Task :processReleaseManifestForPackage
 > Task :desugarReleaseFileDependencies
 > Task :mergeReleaseStartupProfile
 > Task :mergeReleaseArtProfile
@@ -36,8 +36,8 @@ Daemon will be stopped at the end of the build
 > Task :compressReleaseAssets
 > Task :extractReleaseVersionControlInfo
 > Task :collectReleaseDependencies
-> Task :optimizeReleaseResources
 > Task :sdkReleaseDependencyData
+> Task :optimizeReleaseResources
 > Task :validateSigningRelease
 > Task :writeReleaseAppMetadata
 > Task :writeReleaseSigningConfigVersions
@@ -53,7 +53,11 @@ Daemon will be stopped at the end of the build
 > Task :packageRelease
 > Task :createReleaseApkListingFileRedirect
 > Task :assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797318361507.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797318575021.json
 
-BUILD SUCCESSFUL in 22s
+BUILD SUCCESSFUL in 26s
 43 actionable tasks: 43 executed
+chemtv-release.apk
+output-metadata.json
+-rw-r--r-- 1 runner runner 2338655 Dec 15 07:09 chemtv.apk
+release not found
