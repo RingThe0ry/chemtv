@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "data/rankings.json"   # Claude's daily ranking lands -> rebuild feed
+      - "feed/img/**"          # Mac helper uploaded graphics -> rebuild feed
       - "config/interests.yml"
       - "pipeline/**"
 
@@ -38,7 +39,8 @@ jobs:
           fetch=true
           if [ "${{ github.event_name }}" = "push" ]; then
             changed=$(git diff --name-only HEAD~1 HEAD || true)
-            if [ "$changed" = "data/rankings.json" ]; then fetch=false; fi
+            other=$(echo "$changed" | grep -vE '^(data/rankings\.json|feed/img/.*)$' || true)
+            if [ -n "$changed" ] && [ -z "$other" ]; then fetch=false; fi
           fi
           echo "fetch=$fetch" >> "$GITHUB_OUTPUT"
 

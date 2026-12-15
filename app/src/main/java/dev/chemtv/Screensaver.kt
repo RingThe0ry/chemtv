@@ -231,6 +231,8 @@ class ScreensaverController(private val ctx: Context) {
 
     /** Fetch missing graphics one at a time through a hidden browser view. */
     private fun backfillGraphics() {
+        // Publishers' bot checks never clear in the TV's WebView; graphics now come from the Mac helper.
+        if (!WEB_GRAPHICS) return
         if (graphicsJob?.isActive == true) return
         graphicsJob = scope.launch {
             delay(5_000)
@@ -308,6 +310,7 @@ class ScreensaverController(private val ctx: Context) {
     }
 
     companion object {
+        const val WEB_GRAPHICS = false
         const val DWELL_MS = 45_000L
         const val FADE_MS = 600L
         const val REFRESH_MS = 3 * 60 * 60 * 1000L
