@@ -46,9 +46,6 @@ NEW_WINDOW = '''
 on run argv
   tell application "Google Chrome"
     set w to make new window
-    try
-      set minimized of w to true
-    end try
     return id of w
   end tell
 end run'''
@@ -71,7 +68,11 @@ LIST_JS = r"""
   if (document.readyState !== 'complete') return 'loading';
   return JSON.stringify(Array.prototype.slice.call(document.images).map(function (i) {
     var box = i.closest('figure, section, [class*="abstract"], [class*="Abstract"]');
-    return { s: i.currentSrc || i.src || '', a: i.alt || '', w: i.naturalWidth, h: i.naturalHeight,
+    var lazy = i.getAttribute('data-src') || i.getAttribute('data-original') || i.getAttribute('data-lazy-src') || '';
+    if (lazy && !/^http/.test(lazy)) { try { lazy = new URL(lazy, location.href).href; } catch (e) {} }
+    var real = i.currentSrc || i.src || '';
+    return { s: (lazy && (!real || /^data:|blank|placeholder|loading/i.test(real))) ? lazy : real,
+             a: i.alt || '', w: i.naturalWidth, h: i.naturalHeight,
              c: (i.className || '') + ' ' + (box ? (box.className || '') + ' ' + (box.id || '') : '') };
   }));
 })();
@@ -102,10 +103,11 @@ def choose(images):
         if not src.startswith("http") or SKIP.search(src):
             continue
         w, h = im.get("w") or 0, im.get("h") or 0
-        if w < 250 or h < 100:
+        loaded = w > 0
+        if loaded and (w < 250 or h < 100):
             continue
         ctx = (im.get("a", "") + " " + im.get("c", "")).lower()
-        score = 1 + min(w * h / 2e5, 3)
+        score = (1 + min(w * h / 2e5, 3)) if loaded else 0.5  # not loaded yet (lazy) still counts
         if re.search(r"abstract|toc|graphic", ctx):
             score += 6
         if re.search(r"content_public|asset/images|-gra-|/fig|graphical", src, re.I):
@@ -151,9 +153,12 @@ def grab(win, p):
                 break
         if not res.startswith("["):
             return None, f"page never loaded ({res})"
-        src = choose(json.loads(res))
+        images = json.loads(res)
+        src = choose(images)
         if not src:
-            return None, "no graphic found on page"
+            seen = "; ".join(f"{im['s'].split('?')[0][-60:]} {im['w']}x{im['h']} alt={im['a'][:20]!r} cls={im['c'][:40]!r}"
+                             for im in images if im.get("s"))[:900]
+            return None, f"no graphic found among {len(images)} images: {seen}"
     osa(SET_URL, win, src)
     for _ in range(20):
         time.sleep(1.5)
