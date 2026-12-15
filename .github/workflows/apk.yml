@@ -50,21 +50,31 @@ jobs:
           set -o pipefail
           gradle -p app --no-daemon assembleRelease 2>&1 | tee build.log
 
-      - name: Publish as release "latest"
+      - name: Remove previous "latest" release
         if: steps.build.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp app/build/outputs/apk/release/app-release.apk chemtv.apk
-          gh release delete latest --yes --cleanup-tag || true
-          gh release create latest chemtv.apk --title "ChemTV (latest build)" \
-            --notes "Built from ${GITHUB_SHA::7}. Install with scripts/03_install.sh" --latest
+          ls -la chemtv.apk | tee -a build.log
+          gh release delete latest --yes --cleanup-tag -R "$GITHUB_REPOSITORY" 2>&1 | tee -a build.log || true
+
+      - name: Publish as release "latest"
+        id: release
+        if: steps.build.outcome == 'success'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: ChemTV (latest build)
+          body: Install with ./03_install.sh <TV_IP>
+          files: chemtv.apk
+          make_latest: true
 
       - name: Save build log to repo (so Claude can read it)
         if: always()
         run: |
           mkdir -p ci
-          { echo "outcome: ${{ steps.build.outcome }}  sha: ${GITHUB_SHA::7}  run: ${{ github.run_number }}"; tail -n 300 build.log 2>/dev/null; } > ci/apk-build.log
+          { echo "outcome: ${{ steps.build.outcome }}  release: ${{ steps.release.outcome }}  sha: ${GITHUB_SHA::7}  run: ${{ github.run_number }}"; tail -n 300 build.log 2>/dev/null; } > ci/apk-build.log
           git config user.name "chemtv-bot"
           git config user.email "chemtv-bot@users.noreply.github.com"
           git add ci/apk-build.log
