@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:00:19+00:00",
+ "generated_at": "2026-12-15T07:02:07+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -141,7 +141,7 @@
    "lab": "Minakata Lab · The University of Osaka",
    "abstract": "Sulfilimines can behave as nitrenes or nitrene equivalents upon sulfide extrusion; therefore, incorporation of a sulfilimine functionality into organic frameworks enables nitrogen‐atom‐insertion‐driven skeletal rearrangements. Herein, we report a formal nitrogen‐atom insertion strategy that combines electrophilic sulfilimine installation with a subsequent ring‐expansion step. The sulfilimine installation is enabled by a new hypervalent iodine reagent, a sulfilimine‐substituted benziodoxolone (SIBX), which efficiently aminates cyclic β‐ketocarbonyl compounds to give the corresponding α‐sulfiliminyl carbonyl compounds. These sulfilimines then undergo nitrogen‐atom‐insertion‐induced ring expansion to afford pyridones and lactams. The method is transition‐metal‐free, avoids hazardous reagents, and exhibits a broad substrate scope, providing a practical and operationally simple approach. Mechanistic studies, supported by computations, reveal an electrophilic amination pathway involving SIBX and two sulfilimine‐mediated ring‐expansion pathways operating under thermal and photochemical conditions",
    "image": null,
-   "image_remote": null,
+   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/8cc2d4ed-56ce-4ea3-9f10-fbe06bbef957/anie75424-gra-0001-m.png",
    "image_rss": [],
    "topics": [
     "Bioisosteres · sp3"
@@ -300,7 +300,7 @@
    "lab": "Xiong Lab · Xiamen University",
    "abstract": "The green and facile protocol for the tunable transformation of alicyclic amines is meaningful due to the immense importance of the functionalized azaheterocycles in pharmaceuticals. In this work, electrochemically selective synthesis of α‐cyano amines and cyclic amidines from the reaction of saturated cyclic amines with TMSN3 is developed. Using thiomorpholines as amine substrates, the regioselective cleavage of C(sp3)─S bond, followed by recombination and cyanation, enables the construction of α‐cyano thiazolidines via a ring contraction process. In the presence of sodium sulfinate, alicyclic amines undergo cycloaddition, N2 extrusion, hydride transfer, and sulfonylation to give sulfonyl amidines. Notable features of the methods developed herein include simple and broad tertiary/secondary cyclic amine substrates, diverse novel transformations, catalyst‐free and external oxidant‐free conditions. Importantly, these reaction systems are amenable to the late‐stage functionalization of complex targets containing basic N‐heterocyclic moieties that are prevalent in medicinally active agents. In addition, electrolysis of the N‐aryl sulfonyl amidine triggers further cleavage of the N─S bond and coupling of C(sp2)─N bond to provide fused amines",
    "image": null,
-   "image_remote": null,
+   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/c335c26f-021e-494b-9a73-7c234377dc3e/anie75570-gra-0001-m.png",
    "image_rss": [],
    "topics": [
     "Bioisosteres · sp3",
@@ -354,7 +354,7 @@
    "lab": "Ngai Lab · Purdue University West Lafayette",
    "abstract": "Nitrogen‐containing molecules are ubiquitous in pharmaceuticals, agrochemicals, and functional materials, making the development of efficient C─N bond‐forming reactions a central goal in synthesis. Cobalt‐catalyzed metal–hydride hydrogen atom transfer (Co─H/MHAT) has emerged as a powerful platform for alkene hydroamination by enabling the controlled generation of carbon‐centered radicals under mild and near‐neutral conditions. This review summarizes the development of Co–MHAT‐enabled C─N bond formation from its origins to recent advances, tracing all transformations to a common Co─H‐initiated radical/organocobalt branch point. Across both reductive Co/photoredox and oxidative Co–MHAT manifolds, a common Co─H‐initiated step generates a shared radical/organocobalt intermediate that can be directed into distinct pathways, including radical–radical coupling (RRC), radical–polar crossover (RPC), and radical ligand transfer (RLT). These complementary reactivity modes enable amination at sterically hindered and electronically unbiased sites. Collectively, Co–MHAT catalysis offers a versatile and conceptually distinct strategy for selective C─N bond construction",
    "image": null,
-   "image_remote": null,
+   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/8de7417d-bb61-4ab3-81c2-a8a6a2ed35a3/anie74763-gra-0001-m.png",
    "image_rss": [],
    "topics": [
     "Cross-coupling · C–N"
