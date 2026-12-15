@@ -22,6 +22,7 @@ data class Paper(
     val lab: String,
     val abstract: String,
     val image: String?,
+    val imageRemote: String?,
     val topics: List<String>,
     val score: Int,
     val url: String,
@@ -50,6 +51,7 @@ fun parseFeed(json: String): List<Paper> {
             lab = o.str("lab"),
             abstract = o.str("abstract"),
             image = o.str("image").ifBlank { null },
+            imageRemote = o.str("image_remote").ifBlank { null },
             topics = o.optJSONArray("topics").strings(),
             score = o.optInt("score", 0),
             url = o.str("url").ifBlank { "https://doi.org/$doi" },
@@ -72,7 +74,12 @@ class FeedRepository(context: Context) {
         emptyList()
     }
 
-    fun imageFile(p: Paper): File? = p.image?.let { File(dir, it.substringAfterLast('/')) }?.takeIf { it.exists() }
+    /** Local file name for a paper's graphic (from the repo, or fetched from the publisher). */
+    private fun fileName(p: Paper): String? =
+        p.image?.substringAfterLast('/')
+            ?: p.imageRemote?.let { "r-" + p.doi.lowercase().replace(Regex("[^a-z0-9]+"), "-") + ".img" }
+
+    fun imageFile(p: Paper): File? = fileName(p)?.let { File(dir, it) }?.takeIf { it.exists() && it.length() > 0 }
 
     fun loadBitmap(p: Paper): Bitmap? = imageFile(p)?.let {
         try { BitmapFactory.decodeFile(it.path) } catch (e: Exception) { null }
@@ -83,18 +90,22 @@ class FeedRepository(context: Context) {
         try {
             val body = get("feed/feed.json") ?: return@withContext null
             val papers = parseFeed(String(body, Charsets.UTF_8))
-            val wanted = papers.mapNotNull { it.image }.toSet()
-            for (rel in wanted) {
-                val f = File(dir, rel.substringAfterLast('/'))
-                if (!f.exists()) {
-                    get("feed/$rel")?.let { bytes ->
-                        val tmp = File(dir, f.name + ".part")
-                        tmp.writeBytes(bytes)
-                        tmp.renameTo(f)
-                    }
-                }
+            val keep = HashSet<String>()
+            keep.add("feed.json")
+            for (p in papers) {
+                val name = fileName(p) ?: continue
+                keep.add(name)
+                val f = File(dir, name)
+                if (f.exists()) continue
+                val bytes = when {
+                    p.image != null -> get("feed/${p.image}")
+                    p.imageRemote != null -> getRemote(p.imageRemote, p.doi)
+                    else -> null
+                } ?: continue
+                val tmp = File(dir, "$name.part")
+                tmp.writeBytes(bytes)
+                tmp.renameTo(f)
             }
-            val keep = wanted.map { it.substringAfterLast('/') }.toSet() + "feed.json"
             dir.listFiles()?.filter { it.name !in keep }?.forEach { it.delete() }
             val tmp = File(dir, "feed.json.part")
             tmp.writeBytes(body)
@@ -128,5 +139,28 @@ class FeedRepository(context: Context) {
         }
     }
 
-    companion object { const val TAG = "ChemTV" }
+    /** Publisher image hosts often block cloud servers but allow home networks. */
+    private fun getRemote(url: String, doi: String): ByteArray? = try {
+        val c = URL(url).openConnection() as HttpURLConnection
+        c.connectTimeout = 15_000
+        c.readTimeout = 30_000
+        c.instanceFollowRedirects = true
+        c.setRequestProperty("User-Agent", BROWSER_UA)
+        c.setRequestProperty("Accept", "image/avif,image/webp,image/png,image/*;q=0.8")
+        c.setRequestProperty("Referer", "https://doi.org/$doi")
+        try {
+            val type = c.contentType ?: ""
+            if (c.responseCode == 200 && type.startsWith("image")) c.inputStream.use { it.readBytes() }
+            else { Log.w(TAG, "remote image $url -> HTTP ${c.responseCode} $type"); null }
+        } finally { c.disconnect() }
+    } catch (e: Exception) {
+        Log.w(TAG, "remote image failed $url", e)
+        null
+    }
+
+    companion object {
+        const val TAG = "ChemTV"
+        const val BROWSER_UA = "Mozilla/5.0 (Linux; Android 11; Smart TV) AppleWebKit/537.36 " +
+            "(KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+    }
 }

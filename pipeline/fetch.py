@@ -63,7 +63,7 @@ def parse_feed(journal, url, log):
             continue
         body_html = ""
         if e.get("content"):
-            body_html = " ".join(c.get("value", "") for c in e["content"])
+            body_html = e["content"][0].get("value", "")
         body_html = body_html or e.get("summary", "") or e.get("description", "")
         img = None
         m = IMG_RE.search(body_html or "")
@@ -75,6 +75,9 @@ def parse_feed(journal, url, log):
         # Feeds often prefix the body with the citation line / DOI; drop it.
         text = re.sub(r"^.*?(DOI:\s*" + re.escape(doi) + r"|doi:" + re.escape(doi) + r")\s*", "", text, flags=re.I)
         text = DOI_RE.sub("", text).strip(" .")
+        # Wiley puts a one-line TOC blurb before "ABSTRACT"; keep the real abstract.
+        if re.search(r"\bABSTRACT\b", text):
+            text = re.split(r"\bABSTRACT\b", text, maxsplit=1)[1].strip(" :")
         out.append({
             "doi": doi,
             "title": title,
@@ -88,6 +91,52 @@ def parse_feed(journal, url, log):
         })
     log.append(f"ok   {journal['abbrev']:<22} {len(out):>3} items  {url}")
     return out
+
+
+SKIP_TITLES = re.compile(r"^(issue (editorial masthead|publication information)|correction to|retraction|"
+                         r"expression of concern|editorial|in this issue|masthead)", re.I)
+
+
+def crossref_journal(journal, cutoff, log):
+    """ACS blocks RSS from cloud runners; Crossref lists the same papers (often with abstracts)."""
+    for issn in journal["crossref_issn"]:
+        out, cursor = [], "*"
+        try:
+            for _ in range(6):
+                url = (f"https://api.crossref.org/journals/{issn}/works?filter=from-created-date:{cutoff},"
+                       f"type:journal-article&rows=500&cursor={cursor}"
+                       f"&select=DOI,title,author,created,abstract,URL")
+                if MAILTO:
+                    url += f"&mailto={MAILTO}"
+                r = get(url, timeout=60)
+                if r.status_code != 200:
+                    raise RuntimeError(f"HTTP {r.status_code}")
+                msg = r.json()["message"]
+                items = msg.get("items", [])
+                for it in items:
+                    title = strip_html((it.get("title") or [""])[0])
+                    doi = (it.get("DOI") or "").lower()
+                    if not doi or not title or SKIP_TITLES.match(title):
+                        continue
+                    parts = (it.get("created") or {}).get("date-parts", [[None]])[0]
+                    published = "-".join(f"{x:02d}" for x in parts) if parts and parts[0] else None
+                    authors = [" ".join(x for x in (a.get("given"), a.get("family")) if x)
+                               for a in it.get("author", [])]
+                    abstract = re.sub(r"^(Abstract|ABSTRACT)\s*:?\s*", "", strip_html(it.get("abstract", "")))
+                    out.append({
+                        "doi": doi, "title": title, "journal": journal["name"], "abbrev": journal["abbrev"],
+                        "link": it.get("URL") or f"https://doi.org/{doi}", "published": published,
+                        "authors": [a for a in authors if a],
+                        "rss_text": abstract if len(abstract) > 250 else "", "image_url": None,
+                    })
+                cursor = msg.get("next-cursor")
+                if len(items) < 500 or not cursor:
+                    break
+            log.append(f"ok   {journal['abbrev']:<22} {len(out):>3} items  crossref:{issn}")
+            return out
+        except Exception as ex:
+            log.append(f"FAIL {journal['abbrev']} crossref:{issn}: {ex}")
+    return []
 
 
 def openalex(doi):
@@ -163,9 +212,13 @@ def main():
 
     papers = {}
     for j in cfg["journals"]:
-        for url in j["urls"]:
-            for p in parse_feed(j, url, log):
-                papers.setdefault(p["doi"], p)
+        found = []
+        if j.get("crossref_issn"):
+            found += crossref_journal(j, cutoff, log)
+        for url in j.get("urls", []):
+            found += parse_feed(j, url, log)
+        for p in found:
+            papers.setdefault(p["doi"], p)
     print("\n".join(log))
 
     for doi, p in papers.items():
@@ -182,7 +235,7 @@ def main():
     recent.sort(key=lambda p: -p["kw_score"])
 
     # Enrich the most promising titles, then rescore with full abstracts.
-    to_enrich = [p for p in recent if p["kw_score"] > 0][:160]
+    to_enrich = [p for p in recent if p["kw_score"] > 0][:200]
     for i, p in enumerate(to_enrich):
         enrich(p, cache)
         p["kw_score"], p["kw_topics"] = keyword_score(cfg, p["title"], p["abstract"])

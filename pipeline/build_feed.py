@@ -32,6 +32,7 @@ def fetch_image(p):
             m = OG_RE.search(r.text) if r.status_code == 200 else None
             if m:
                 urls.append(m.group(1))
+                p["og_image"] = m.group(1)
         except Exception:
             pass
     for u in urls:
@@ -94,10 +95,12 @@ def main():
     out = []
     for p in chosen:
         img = fetch_image(p)
+        # Publishers often block cloud servers but not home networks: let the TV try the original.
+        remote = None if img else (p.get("image_url") or p.get("og_image"))
         out.append({
             "doi": p["doi"], "title": p["title"], "journal": p["journal"], "abbrev": p["abbrev"],
             "published": p["published"], "authors": p["authors"], "lab": p.get("lab", ""),
-            "abstract": p["abstract"], "image": img, "topics": p["topics"][:2],
+            "abstract": p["abstract"], "image": img, "image_remote": remote, "topics": p["topics"][:2],
             "score": p["score"], "why": p["why"], "highlights": p["highlights"],
             "url": f"https://doi.org/{p['doi']}",
         })
