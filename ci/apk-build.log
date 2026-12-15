@@ -1,4 +1,4 @@
-outcome: success  release: success  sha: 44e2a5e  run: 6
+outcome: success  release: success  sha: d0b0d09  run: 7
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 > Task :preBuild UP-TO-DATE
@@ -25,21 +25,21 @@ Daemon will be stopped at the end of the build
 > Task :processReleaseManifest
 > Task :javaPreCompileRelease
 > Task :desugarReleaseFileDependencies
-> Task :mergeReleaseStartupProfile
 > Task :processReleaseManifestForPackage
+> Task :mergeReleaseStartupProfile
 > Task :mergeReleaseArtProfile
 > Task :mergeReleaseShaders
 > Task :compileReleaseShaders NO-SOURCE
 > Task :generateReleaseAssets UP-TO-DATE
 > Task :mergeReleaseAssets
-> Task :extractReleaseVersionControlInfo
 > Task :processReleaseResources
 > Task :compressReleaseAssets
+> Task :extractReleaseVersionControlInfo
 > Task :collectReleaseDependencies
 > Task :sdkReleaseDependencyData
+> Task :optimizeReleaseResources
 > Task :validateSigningRelease
 > Task :writeReleaseAppMetadata
-> Task :optimizeReleaseResources
 > Task :writeReleaseSigningConfigVersions
 > Task :mergeExtDexRelease
 > Task :compileReleaseKotlin
@@ -53,10 +53,10 @@ Daemon will be stopped at the end of the build
 > Task :packageRelease
 > Task :createReleaseApkListingFileRedirect
 > Task :assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797319083384.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797319503924.json
 
-BUILD SUCCESSFUL in 26s
+BUILD SUCCESSFUL in 31s
 43 actionable tasks: 43 executed
 chemtv-release.apk
 output-metadata.json
--rw-r--r-- 1 runner runner 2344507 Dec 15 07:18 chemtv.apk
+-rw-r--r-- 1 runner runner 2344771 Dec 15 07:25 chemtv.apk
