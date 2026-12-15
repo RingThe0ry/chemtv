@@ -100,7 +100,8 @@ def main():
         out.append({
             "doi": p["doi"], "title": p["title"], "journal": p["journal"], "abbrev": p["abbrev"],
             "published": p["published"], "authors": p["authors"], "lab": p.get("lab", ""),
-            "abstract": p["abstract"], "image": img, "image_remote": remote, "topics": p["topics"][:2],
+            "abstract": p["abstract"], "image": img, "image_remote": remote,
+            "image_rss": [] if (img or remote) else p.get("image_rss", []), "topics": p["topics"][:2],
             "score": p["score"], "why": p["why"], "highlights": p["highlights"],
             "url": f"https://doi.org/{p['doi']}",
         })

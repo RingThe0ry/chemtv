@@ -128,6 +128,7 @@ def crossref_journal(journal, cutoff, log):
                         "link": it.get("URL") or f"https://doi.org/{doi}", "published": published,
                         "authors": [a for a in authors if a],
                         "rss_text": abstract if len(abstract) > 250 else "", "image_url": None,
+                        "image_rss": journal.get("image_rss", []),
                     })
                 cursor = msg.get("next-cursor")
                 if len(items) < 500 or not cursor:
@@ -247,7 +248,8 @@ def main():
         out.append({
             "id": i, "doi": p["doi"], "title": p["title"], "journal": p["journal"], "abbrev": p["abbrev"],
             "published": p["published"], "authors": p["authors"], "lab": p.get("lab", ""),
-            "abstract": p["abstract"], "image_url": p.get("image_url"), "link": p["link"],
+            "abstract": p["abstract"], "image_url": p.get("image_url"), "image_rss": p.get("image_rss", []),
+            "link": p["link"],
             "kw_score": p["kw_score"], "kw_topics": p["kw_topics"],
         })
     save_json(DATA / "candidates.json", {

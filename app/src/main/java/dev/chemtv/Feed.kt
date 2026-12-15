@@ -23,6 +23,7 @@ data class Paper(
     val abstract: String,
     val image: String?,
     val imageRemote: String?,
+    val imageRss: List<String>,
     val topics: List<String>,
     val score: Int,
     val url: String,
@@ -52,6 +53,7 @@ fun parseFeed(json: String): List<Paper> {
             abstract = o.str("abstract"),
             image = o.str("image").ifBlank { null },
             imageRemote = o.str("image_remote").ifBlank { null },
+            imageRss = o.optJSONArray("image_rss").strings(),
             topics = o.optJSONArray("topics").strings(),
             score = o.optInt("score", 0),
             url = o.str("url").ifBlank { "https://doi.org/$doi" },
@@ -77,7 +79,8 @@ class FeedRepository(context: Context) {
     /** Local file name for a paper's graphic (from the repo, or fetched from the publisher). */
     private fun fileName(p: Paper): String? =
         p.image?.substringAfterLast('/')
-            ?: p.imageRemote?.let { "r-" + p.doi.lowercase().replace(Regex("[^a-z0-9]+"), "-") + ".img" }
+            ?: if (p.imageRemote != null || p.imageRss.isNotEmpty())
+                "r-" + p.doi.lowercase().replace(Regex("[^a-z0-9]+"), "-") + ".img" else null
 
     fun imageFile(p: Paper): File? = fileName(p)?.let { File(dir, it) }?.takeIf { it.exists() && it.length() > 0 }
 
@@ -90,6 +93,8 @@ class FeedRepository(context: Context) {
         try {
             val body = get("feed/feed.json") ?: return@withContext null
             val papers = parseFeed(String(body, Charsets.UTF_8))
+            val rssImages = HashMap<String, String>()
+            val rssDone = HashSet<String>()
             val keep = HashSet<String>()
             keep.add("feed.json")
             for (p in papers) {
@@ -100,6 +105,10 @@ class FeedRepository(context: Context) {
                 val bytes = when {
                     p.image != null -> get("feed/${p.image}")
                     p.imageRemote != null -> getRemote(p.imageRemote, p.doi)
+                    p.imageRss.isNotEmpty() -> {
+                        for (u in p.imageRss) if (rssDone.add(u)) rssImages.putAll(tocImagesFromRss(u))
+                        rssImages[p.doi.lowercase()]?.let { getRemote(it, p.doi) }
+                    }
                     else -> null
                 } ?: continue
                 val tmp = File(dir, "$name.part")
@@ -137,6 +146,33 @@ class FeedRepository(context: Context) {
         } finally {
             c.disconnect()
         }
+    }
+
+    /** Reads a journal RSS feed (from the home network) and maps DOI -> TOC graphic URL. */
+    private fun tocImagesFromRss(url: String): Map<String, String> = try {
+        val c = URL(url).openConnection() as HttpURLConnection
+        c.connectTimeout = 15_000
+        c.readTimeout = 30_000
+        c.setRequestProperty("User-Agent", BROWSER_UA)
+        c.setRequestProperty("Accept", "application/rss+xml, application/xml;q=0.9, */*;q=0.8")
+        val text = try {
+            if (c.responseCode == 200) c.inputStream.use { String(it.readBytes(), Charsets.UTF_8) }
+            else { Log.w(TAG, "rss $url -> HTTP ${c.responseCode}"); "" }
+        } finally { c.disconnect() }
+        val plain = text.replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", "\"").replace("&amp;", "&")
+        val doiRe = Regex("""10\.\d{4,9}/[A-Za-z0-9._\-]+""")
+        val imgRe = Regex("""<img[^>]+src=["']([^"']+)["']""", RegexOption.IGNORE_CASE)
+        val out = HashMap<String, String>()
+        for (item in plain.split("<item").drop(1)) {
+            val doi = doiRe.find(item)?.value?.trimEnd('.')?.lowercase() ?: continue
+            var img = imgRe.find(item)?.groupValues?.get(1) ?: continue
+            if (img.startsWith("/")) img = "https://pubs.acs.org$img"
+            out[doi] = img
+        }
+        out
+    } catch (e: Exception) {
+        Log.w(TAG, "rss failed $url", e)
+        emptyMap()
     }
 
     /** Publisher image hosts often block cloud servers but allow home networks. */
