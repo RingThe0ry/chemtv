@@ -1,46 +1,11 @@
-FAIL JACS https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat: HTTP 403
-FAIL JACS https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat: HTTP 403
+ok   JACS                   196 items  crossref:1520-5126
 ok   ACIE                   157 items  https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss
 ok   Nat. Chem.               8 items  https://www.nature.com/nchem.rss
-FAIL Org. Lett. https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7: HTTP 403
-FAIL Org. Lett. https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7: HTTP 403
-FAIL JOC https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah: HTTP 403
-FAIL JOC https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah: HTTP 403
-FAIL ACS Catal. https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs: HTTP 403
-FAIL ACS Catal. https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs: HTTP 403
-FAIL J. Med. Chem. https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jmcmar: HTTP 403
-FAIL J. Med. Chem. https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jmcmar: HTTP 403
-FAIL ACS Med. Chem. Lett. https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=amclct: HTTP 403
-FAIL ACS Med. Chem. Lett. https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=amclct: HTTP 403
-165 papers in feeds, 165 within 14 days
-shortlisted 50 papers -> data/candidates.json
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/c335c26f-021e-494b-9a73-7c234377dc3e/anie75570-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/11a0bed0-1347-45e7-a7e4-b99180dc11d7/anie76019-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/b9a153ad-30d9-4b54-ba7a-5ffbdbd53d4d/anie75943-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/8cc2d4ed-56ce-4ea3-9f10-fbe06bbef957/anie75424-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/e01ec2a0-8d29-4434-86d8-4a71bd9f3db3/anie76131-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/ed3279ec-68a0-46b3-8d56-2f742ed3694b/anie76143-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/5813bc25-da89-4aa9-8db5-d7e450e6f4c2/anie75975-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/ea842b52-48df-4fc7-8668-5f2b7eb9ed20/anie75545-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/bd9425da-04d0-4294-8792-8f7b5e6eb885/anie76187-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/8de7417d-bb61-4ab3-81c2-a8a6a2ed35a3/anie74763-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/cf3e0cc3-1637-4227-ab12-a75501a26e88/anie75493-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/cae89d82-ab57-4e33-9907-6c30b59fe27d/anie75514-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/0269c723-f3a0-41b6-9ead-d6aa0be39f46/anie76018-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/e1e68988-c99e-4604-af5d-f9a8577bf1c2/anie75440-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/fdd90753-870e-4bea-bb17-bb540ed225dc/anie75582-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/9ca11b1f-7685-425e-bd9c-d15f159bc97b/anie75608-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/0b2901b4-de90-4530-a700-05e5e0912a81/anie75594-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/10eba801-062c-4092-90e4-8ad1843f85ed/anie75575-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/f77c6235-dce9-442a-af81-03764ad56f1f/anie76154-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/3e7ae0cd-0dcc-447d-ab98-9ea626fe88b9/anie76201-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/126deac1-176b-41da-bc80-b153fd79c090/anie75484-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/ab60fa07-41e0-484c-8e9d-864e709c6a4e/anie75543-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/a9ac89ed-da43-4076-a152-f2ea41b0189f/anie76025-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/c7a6250f-e8f4-42be-bb3c-3268e389d74b/anie76203-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/ab16a00b-4289-4480-9667-5d23a4e5f5bc/anie76222-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/a73f37a9-9085-4660-9db6-e2114b31e4d9/anie75595-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/e7df0462-40c3-49cf-b5d0-38bf851fb07e/anie75506-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/4166e8ff-c4eb-4ea2-9248-0e6158b633f0/anie75619-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/6a173b6f-2cb5-4bc1-903f-aa9ffc4f4a5f/anie75531-gra-0001-m.png
-feed.json: 30 papers (1 with graphics), ranked by keywords
+ok   Org. Lett.             109 items  crossref:1523-7052
+ok   JOC                     72 items  crossref:1520-6904
+ok   ACS Catal.              70 items  crossref:2155-5435
+ok   J. Med. Chem.           49 items  crossref:1520-4804
+ok   ACS Med. Chem. Lett.    14 items  crossref:1948-5875
+675 papers in feeds, 675 within 14 days
+shortlisted 80 papers -> data/candidates.json
+feed.json: 30 papers (0 with graphics), ranked by keywords
