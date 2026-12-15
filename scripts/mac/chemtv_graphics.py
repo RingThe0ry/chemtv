@@ -10,6 +10,7 @@ Runs every 2 hours via launchd (see 05_graphics_setup.sh), only while Chrome is 
 Needs Chrome > View > Developer > "Allow JavaScript from Apple Events".
 """
 import base64
+import random
 import json
 import re
 import subprocess
@@ -22,6 +23,8 @@ HOME = Path.home() / ".chemtv"
 REPO = HOME / "repo"
 LOG = HOME / "graphics.log"
 MAX_PER_RUN = 40
+MAX_ACS_PER_RUN = 8        # ACS rate-limits quick page loads ("crawl prevention")
+ACS_PAUSE = (20, 40)       # seconds between ACS pages
 
 
 def log(msg):
@@ -93,7 +96,7 @@ COPY_JS = r"""
 })();
 """
 
-SKIP = re.compile(r"SiteBuilderAssets|cover|logo|icon|banner|badge|avatar|orcid|altmetric|crossmark|\.svg|"
+SKIP = re.compile(r"crawlprevention|governor|SiteBuilderAssets|cover|logo|icon|banner|badge|avatar|orcid|altmetric|crossmark|\.svg|"
                   r"pixel|spacer|ad[sx]?/|advert|journal-image|social", re.I)
 
 
@@ -131,6 +134,10 @@ def article_url(p):
     return f"https://doi.org/{doi}"
 
 
+class Throttled(Exception):
+    pass
+
+
 def js(win, code):
     try:
         return osa(EXEC_JS, win, code)
@@ -150,6 +157,8 @@ def grab(win, p):
         deadline, res, images, loaded_at = time.time() + 45, "", [], None
         while time.time() < deadline:
             time.sleep(1.5)
+            if "crawlprevention" in js(win, "location.href"):
+                raise Throttled()
             res = js(win, LIST_JS)
             if not res.startswith("["):
                 continue
@@ -192,9 +201,20 @@ def main():
     win = osa(NEW_WINDOW)
     added = []
     try:
+        acs_done = 0
         for p in todo[:MAX_PER_RUN]:
+            is_acs = p["doi"].startswith("10.1021/")
+            if is_acs:
+                if acs_done >= MAX_ACS_PER_RUN:
+                    continue
+                if acs_done:
+                    time.sleep(random.uniform(*ACS_PAUSE))
+                acs_done += 1
             try:
                 data, why = grab(win, p)
+            except Throttled:
+                log("ACS is rate-limiting this browser (crawl prevention). Stopping; the next run will continue.")
+                break
             except RuntimeError as e:
                 data, why = None, str(e)[:120]
             if not data:
