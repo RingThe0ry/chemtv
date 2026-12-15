@@ -53,7 +53,7 @@ class WebGraphics(ctx: Context, host: ViewGroup) {
 
         @JavascriptInterface
         fun fail(reason: String) {
-            Log.w(FeedRepository.TAG, "web graphic failed: $reason")
+            Diag.log("graphic: js fail $reason")
             main.post { finish(null) }
         }
     }
@@ -78,7 +78,7 @@ class WebGraphics(ctx: Context, host: ViewGroup) {
                 if (pending == null) return
                 tries++
                 web.evaluateJavascript(script) { result ->
-                    if (tries == 1 || tries % 5 == 0) Log.i(FeedRepository.TAG, "graphic: poll $tries '${web.title}' -> $result")
+                    if (tries == 1 || tries % 5 == 0) Diag.log("graphic: poll $tries '${web.title}' -> $result")
                     // "found" = fetch in flight; "none" = not on this page (yet); keep polling.
                     if (result?.contains("found") != true && tries < 22) main.postDelayed(this, 1500)
                     else if (result?.contains("found") != true) finish(null)

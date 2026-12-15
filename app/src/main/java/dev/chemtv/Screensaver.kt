@@ -184,6 +184,7 @@ class Slide(private val ctx: Context, stage: FrameLayout) {
 
 /** Shared by the DreamService and the preview activity. */
 class ScreensaverController(private val ctx: Context) {
+    init { Diag.init(ctx) }
     val view = DesignFrame(ctx)
     private val slide = Slide(ctx, view.stage)
     private val repo = FeedRepository(ctx)
@@ -212,10 +213,13 @@ class ScreensaverController(private val ctx: Context) {
     }
 
     suspend fun refreshNow(): Boolean {
+        Diag.log("refresh: start")
         val fresh = repo.refresh() ?: run {
+            Diag.log("refresh: failed")
             if (papers.isEmpty()) slide.showEmpty("ChemTV\nCouldn't reach the paper feed. Retrying soon.")
             return false
         }
+        Diag.log("refresh: ${fresh.size} papers")
         val wasEmpty = papers.isEmpty()
         papers = fresh
         if (wasEmpty && papers.isNotEmpty()) { index = 0; showCurrent(animate = true) }
@@ -231,19 +235,20 @@ class ScreensaverController(private val ctx: Context) {
         graphicsJob = scope.launch {
             delay(5_000)
             val todo = papers.filter { repo.needsGraphic(it) }
+            Diag.log("graphic: ${papers.count { repo.imageFile(it) != null }}/${papers.size} have graphics, ${todo.size} to try")
             if (todo.isEmpty()) return@launch
             val w = web ?: WebGraphics(ctx, view.stage).also { web = it }
             for (p in todo) {
                 if (!isActive) break
-                android.util.Log.i(FeedRepository.TAG, "graphic: trying ${p.doi}")
+                Diag.log("graphic: trying ${p.doi}")
                 val bytes = w.fetch(p)
                 repo.markTried(p)
                 if (bytes == null) {
-                    android.util.Log.i(FeedRepository.TAG, "graphic: none for ${p.doi}")
+                    Diag.log("graphic: none for ${p.doi}")
                     continue
                 }
                 val saved = withContext(Dispatchers.IO) { repo.saveGraphic(p, bytes) }
-                android.util.Log.i(FeedRepository.TAG, "graphic: ${if (saved) "saved" else "invalid"} ${bytes.size} bytes for ${p.doi}")
+                Diag.log("graphic: ${if (saved) "saved" else "invalid"} ${bytes.size} bytes for ${p.doi}")
             }
         }
     }

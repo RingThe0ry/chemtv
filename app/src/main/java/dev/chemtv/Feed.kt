@@ -72,7 +72,7 @@ class FeedRepository(context: Context) {
     fun cached(): List<Paper> = try {
         if (feedFile.exists()) parseFeed(feedFile.readText()) else emptyList()
     } catch (e: Exception) {
-        Log.w(TAG, "cached feed unreadable", e)
+        Diag.log("cached feed unreadable" + " " + e)
         emptyList()
     }
 
@@ -136,7 +136,7 @@ class FeedRepository(context: Context) {
             prefs.edit().putLong("last_fetch", System.currentTimeMillis()).apply()
             papers
         } catch (e: Exception) {
-            Log.w(TAG, "refresh failed", e)
+            Diag.log("refresh failed" + " " + e)
             null
         }
     }
@@ -154,7 +154,7 @@ class FeedRepository(context: Context) {
         }
         return try {
             if (c.responseCode != 200) {
-                Log.w(TAG, "GET $path -> HTTP ${c.responseCode}")
+                Diag.log("GET $path -> HTTP ${c.responseCode}")
                 null
             } else c.inputStream.use { it.readBytes() }
         } finally {
@@ -171,7 +171,7 @@ class FeedRepository(context: Context) {
         c.setRequestProperty("Accept", "application/rss+xml, application/xml;q=0.9, */*;q=0.8")
         val text = try {
             if (c.responseCode == 200) c.inputStream.use { String(it.readBytes(), Charsets.UTF_8) }
-            else { Log.w(TAG, "rss $url -> HTTP ${c.responseCode}"); "" }
+            else { Diag.log("rss $url -> HTTP ${c.responseCode}"); "" }
         } finally { c.disconnect() }
         val plain = text.replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", "\"").replace("&amp;", "&")
         val doiRe = Regex("""10\.\d{4,9}/[A-Za-z0-9._\-]+""")
@@ -185,7 +185,7 @@ class FeedRepository(context: Context) {
         }
         out
     } catch (e: Exception) {
-        Log.w(TAG, "rss failed $url", e)
+        Diag.log("rss failed $url" + " " + e)
         emptyMap()
     }
 
@@ -201,10 +201,10 @@ class FeedRepository(context: Context) {
         try {
             val type = c.contentType ?: ""
             if (c.responseCode == 200 && type.startsWith("image")) c.inputStream.use { it.readBytes() }
-            else { Log.w(TAG, "remote image $url -> HTTP ${c.responseCode} $type"); null }
+            else { Diag.log("remote image $url -> HTTP ${c.responseCode} $type"); null }
         } finally { c.disconnect() }
     } catch (e: Exception) {
-        Log.w(TAG, "remote image failed $url", e)
+        Diag.log("remote image failed $url" + " " + e)
         null
     }
 
