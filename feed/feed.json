@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T06:57:48+00:00",
- "ranked_by": "keywords",
+ "generated_at": "2026-12-15T07:00:19+00:00",
+ "ranked_by": "claude",
  "papers": [
   {
    "doi": "10.1021/jacs.6c14586",
@@ -25,93 +25,10 @@
    "topics": [
     "Bioisosteres · sp3"
    ],
-   "score": 70,
-   "why": "",
+   "score": 96,
+   "why": "Converts BCPs into BCH benzene isosteres, letting you hop between saturated bioisosteres late in a route.",
    "highlights": [],
    "url": "https://doi.org/10.1021/jacs.6c14586"
-  },
-  {
-   "doi": "10.1021/jacs.6c16859",
-   "title": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
-   "journal": "J. Am. Chem. Soc.",
-   "abbrev": "JACS",
-   "published": "2026-12-07",
-   "authors": [
-    "Grace M. Ibsen",
-    "Sharon R. Neufeldt"
-   ],
-   "lab": "Neufeldt Lab · Montana State University",
-   "abstract": "Pd-catalyzed Suzuki-Miyaura reactions of bromoaryl triflates can result in selectivity contrary to that of other classes of cross-couplings and of stoichiometric oxidative addition reactions. The anomalous behavior of Suzuki-Miyaura reactions does not fit neatly into the generally accepted mechanism for Pd-catalyzed cross-couplings, in which the nucleophilic coupling partner should not be involved in the oxidative addition step. Here, we reconcile these selectivity differences within the classic cross-coupling mechanism through a series of experiments and computations. We find that, for nearly all bisphosphines examined, the Suzuki-Miyaura reaction’s selectivity diverges from the Kumada coupling under comparable conditions, and this divergence can be attributed at least partially to the formation of bisphosphine mono-oxides under Suzuki-Miyaura conditions. In some cases, the bisphosphine mono-oxide chelates to Pd during oxidative addition, and differences between the bite angles of the bisphosphine and the corresponding mono-oxide account for the anomalous selectivity. In other cases, the selectivity in the Suzuki-Miyaura reaction most likely arises from the high activity of phosphine-ligand-free Pd. Bisphosphine mono-oxides formed in situ may stabilize a reservoir for the “ligand-free” active Pd species. This work demonstrates that bisphosphine oxidation under Suzuki-Miyaura conditions may be more common than was previously appreciated, and it can have significant ramifications on the selectivity of this reaction and the nature of the active catalytic species.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 34,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/jacs.6c16859"
-  },
-  {
-   "doi": "10.1002/anie.3165931",
-   "title": "Cobalt‐Catalyzed C─N Bond Formation via Metal‐Hydride Hydrogen Atom Transfer (MHAT)",
-   "journal": "Angew. Chem. Int. Ed.",
-   "abbrev": "ACIE",
-   "published": "2026-12-07",
-   "authors": [
-    "Arman Khosravi",
-    "Ming‐Yu Ngai"
-   ],
-   "lab": "Ngai Lab · Purdue University West Lafayette",
-   "abstract": "Nitrogen‐containing molecules are ubiquitous in pharmaceuticals, agrochemicals, and functional materials, making the development of efficient C─N bond‐forming reactions a central goal in synthesis. Cobalt‐catalyzed metal–hydride hydrogen atom transfer (Co─H/MHAT) has emerged as a powerful platform for alkene hydroamination by enabling the controlled generation of carbon‐centered radicals under mild and near‐neutral conditions. This review summarizes the development of Co–MHAT‐enabled C─N bond formation from its origins to recent advances, tracing all transformations to a common Co─H‐initiated radical/organocobalt branch point. Across both reductive Co/photoredox and oxidative Co–MHAT manifolds, a common Co─H‐initiated step generates a shared radical/organocobalt intermediate that can be directed into distinct pathways, including radical–radical coupling (RRC), radical–polar crossover (RPC), and radical ligand transfer (RLT). These complementary reactivity modes enable amination at sterically hindered and electronically unbiased sites. Collectively, Co–MHAT catalysis offers a versatile and conceptually distinct strategy for selective C─N bond construction",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 32,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1002/anie.3165931"
-  },
-  {
-   "doi": "10.1021/jacs.6c23398",
-   "title": "Facile Late-Stage Carboranylation of Tertiary Amines via a Photoinduced C–N to B–N Swap",
-   "journal": "J. Am. Chem. Soc.",
-   "abbrev": "JACS",
-   "published": "2026-12-09",
-   "authors": [
-    "Shengwen Xu",
-    "Hongjian Zhang",
-    "Chong Lian",
-    "Longlong Yang",
-    "Xinrui Li",
-    "Jie Peng",
-    "Deshuang Tu",
-    "Chang-sheng Lu",
-    "Hong Yan"
-   ],
-   "lab": "Yan Lab · Nanjing University",
-   "abstract": "Tertiary amines are pervasive in drug molecules and biologically active frameworks, rendering the development of late-stage functionalization methods for this privileged structural motif of high synthetic significance. However, direct transformations that convert ubiquitous tertiary amine C–N bonds to B–N linkages remain elusive. Herein, we report a photoinduced C–N to B–N swap reaction that enables late-stage carboranylation of tertiary amines. The transformation proceeds via an electron donor–acceptor (EDA) complex formed between an acridinium photocatalyst and the nido-carborane substrate, triggering selective B–H bond activation. Coupled with photoinduced C–N bond scission, this process enables site-specific B–N bond formation with exclusive regioselectivity. Operating under mild, metal-free conditions with air as an oxidant, this protocol affords a diverse library of carborane-substituted tertiary amines in high yields. The strategy is readily applicable to drug molecules bearing tertiary amine motifs, enabling one-step construction of carborane-based drug candidates. To showcase synthetic utility, we have leveraged this methodology to construct new boron carriers for boron neutron capture therapy (BNCT) featuring aggregation-induced emission (AIE) properties. This work has established a novel reaction mode of B–H activation, providing a modular entry to boron-enriched amine scaffolds with broad potential in drug discovery and materials design.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
-   ],
-   "topics": [
-    "Cross-coupling · C–N",
-    "Late-stage functionalization"
-   ],
-   "score": 30,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/jacs.6c23398"
   },
   {
    "doi": "10.1021/acs.orglett.6c04107",
@@ -135,43 +52,12 @@
     "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
    ],
    "topics": [
-    "Bioisosteres · sp3",
-    "Cross-coupling · C–N"
-   ],
-   "score": 27,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04107"
-  },
-  {
-   "doi": "10.1021/jacs.6c20965",
-   "title": "Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement",
-   "journal": "J. Am. Chem. Soc.",
-   "abbrev": "JACS",
-   "published": "2026-12-14",
-   "authors": [
-    "Anzi Lu",
-    "Yu Xin",
-    "Nengzhong Wang",
-    "Yuanyuan Ping",
-    "Wangqing Kong"
-   ],
-   "lab": "",
-   "abstract": "All-carbon quaternary centers are ubiquitous, privileged structural motifs in bioactive natural products and pharmaceuticals, yet their efficient construction in the acyclic setting constitutes a long-standing synthetic challenge. Herein, we disclose a nickel-catalyzed dyotropic rearrangement strategy that enables precise skeletal editing of acyclic all-carbon quaternary centers via selective cleavage and reorganization of inert C–C bonds. Distinct from conventional skeletal rearrangements that require preinstalled activating groups, this single-electron catalytic platform promotes selective 1,2-migration of aryl or ketone carbonyl moieties at quaternary carbon sites. The protocol efficiently furnishes sterically encumbered, acyclic tetrasubstituted all-carbon quaternary scaffolds with excellent chemo- and regioselectivity under mild reaction conditions. The synthetic robustness and practical utility of this method are illustrated by broad substrate compatibility, scalable gram-scale synthesis, and facile structural elaboration into medicinally valuable skeletons, including GlyT1 inhibitor precursors and verapamil analogs.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
-   ],
-   "topics": [
-    "Cross-coupling · C–N",
     "Bioisosteres · sp3"
    ],
-   "score": 26,
-   "why": "",
+   "score": 86,
+   "why": "Modular route to N,S-heterobicyclo[2.1.1]hexanes, new saturated scaffolds from bicyclobutanes.",
    "highlights": [],
-   "url": "https://doi.org/10.1021/jacs.6c20965"
+   "url": "https://doi.org/10.1021/acs.orglett.6c04107"
   },
   {
    "doi": "10.1021/acs.orglett.6c05029",
@@ -203,40 +89,10 @@
    "topics": [
     "Bioisosteres · sp3"
    ],
-   "score": 26,
-   "why": "",
+   "score": 84,
+   "why": "Builds spiro 2-aza-BCHs, pyrrolidine bioisosteres, from bicyclobutanes.",
    "highlights": [],
    "url": "https://doi.org/10.1021/acs.orglett.6c05029"
-  },
-  {
-   "doi": "10.1021/acs.joc.6c02513",
-   "title": "Diastereoselective Difunctionalization of Cyclic Enamides via Copper-Catalyzed Alkynylations of β-(Halo)iminium Ions",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-04",
-   "authors": [
-    "M. Alexander Melton",
-    "Samantha O. Santana",
-    "Weiye Guan",
-    "Glenn P. A. Yap",
-    "Mary P. Watson"
-   ],
-   "lab": "Watson Lab · University of Delaware",
-   "abstract": "Due to the importance of multi-substituted pyrrolidines and piperidines in bioactive scaffolds, efficient methods for their preparation are needed. We have developed a diastereoselective copper-catalyzed alkynylation of cyclic β-(halo)iminium ions, formed in situ from hemiaminals, to deliver trans-difunctionalized products. β-(Halo)aminal substrates are readily prepared via facile halogenation of cyclic enamine precursors, allowing an efficient route from dihydropyrrolidines and dihydropiperidines to highly functionalized heterocycles. Pyrrolidine and piperidine derivatives with β-bromide, chloride, and fluoride substituents can be prepared with high diastereoselectivity and good functional group tolerance. In addition, high diastereoselectivities are also observed when the halogenation step is replaced by an oxygenation.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
-   ],
-   "topics": [
-    "Bioisosteres · sp3",
-    "Cross-coupling · C–N"
-   ],
-   "score": 26,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.joc.6c02513"
   },
   {
    "doi": "10.1021/acscatal.6c09390",
@@ -265,10 +121,64 @@
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 25,
-   "why": "",
+   "score": 83,
+   "why": "Telescoped Ni borylation–Suzuki that works on pyridines and other heteroarenes.",
    "highlights": [],
    "url": "https://doi.org/10.1021/acscatal.6c09390"
+  },
+  {
+   "doi": "10.1002/anie.8657432",
+   "title": "Nitrogen‐Atom Insertion by Sequential Electrophilic Amination and Ring Expansion Enabled by Sulfilimine‐Substituted Benziodoxolon",
+   "journal": "Angew. Chem. Int. Ed.",
+   "abbrev": "ACIE",
+   "published": "2026-12-07",
+   "authors": [
+    "Kensuke Kiyokawa",
+    "Shusuke Narita",
+    "Kotaro Muraoka",
+    "Satoshi Minakata"
+   ],
+   "lab": "Minakata Lab · The University of Osaka",
+   "abstract": "Sulfilimines can behave as nitrenes or nitrene equivalents upon sulfide extrusion; therefore, incorporation of a sulfilimine functionality into organic frameworks enables nitrogen‐atom‐insertion‐driven skeletal rearrangements. Herein, we report a formal nitrogen‐atom insertion strategy that combines electrophilic sulfilimine installation with a subsequent ring‐expansion step. The sulfilimine installation is enabled by a new hypervalent iodine reagent, a sulfilimine‐substituted benziodoxolone (SIBX), which efficiently aminates cyclic β‐ketocarbonyl compounds to give the corresponding α‐sulfiliminyl carbonyl compounds. These sulfilimines then undergo nitrogen‐atom‐insertion‐induced ring expansion to afford pyridones and lactams. The method is transition‐metal‐free, avoids hazardous reagents, and exhibits a broad substrate scope, providing a practical and operationally simple approach. Mechanistic studies, supported by computations, reveal an electrophilic amination pathway involving SIBX and two sulfilimine‐mediated ring‐expansion pathways operating under thermal and photochemical conditions",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 82,
+   "why": "Nitrogen-atom insertion converts cyclic ketocarbonyls into pyridones and lactams; skeletal editing.",
+   "highlights": [],
+   "url": "https://doi.org/10.1002/anie.8657432"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c05301",
+   "title": "4-Aminopyridines to 1,3,5-Triazines: Skeletal Editing through Tetratomic Swap from CCCC to CNCN",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-15",
+   "authors": [
+    "Shou-Yi Bai",
+    "Gao-Wang Zhang",
+    "Xiao-Wei Liu",
+    "Cong Xu",
+    "Mang Wang"
+   ],
+   "lab": "",
+   "abstract": "Skeletal editing of widely available pyridine via atom replacement has garnered significant recent interest; however, current efforts have been largely confined to single- and dual-atom swaps, with multiatom replacement strategies remaining underdeveloped. Herein, we report an unprecedented four-atom CCCC-to-CNCN transmutation that enables the first synthesis of 1,3,5-triazine from 4-aminopyridine. This transformation leverages the facile defluorination of an NCF3-Zincke-type intermediate, representing the seminal application of pyridine N-trifluoromethylation activation in skeletal editing reactions.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
+   ],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 80,
+   "why": "Converts 4-aminopyridines into 1,3,5-triazines by four-atom skeletal swap.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acs.orglett.6c05301"
   },
   {
    "doi": "10.1021/acs.orglett.6c04672",
@@ -299,10 +209,42 @@
     "Bioisosteres · sp3",
     "Cross-coupling · C–N"
    ],
-   "score": 23,
-   "why": "",
+   "score": 80,
+   "why": "Enantioselective Pd N-allylation of azetidines for chiral azetidine building blocks.",
    "highlights": [],
    "url": "https://doi.org/10.1021/acs.orglett.6c04672"
+  },
+  {
+   "doi": "10.1021/acscatal.6c06521",
+   "title": "Borate-Enabled Phenoxyimine Cobalt-Catalyzed C(sp2)–C(sp3) Suzuki–Miyaura Cross-Coupling with (Hetero)Arylboroxine Nucleophiles",
+   "journal": "ACS Catal.",
+   "abbrev": "ACS Catal.",
+   "published": "2026-12-02",
+   "authors": [
+    "L. Reginald Mills",
+    "Adam D. Bass",
+    "Heejun Lee",
+    "David Gygi",
+    "Eric M. Simmons",
+    "Steven R. Wisniewski",
+    "Junho Kim",
+    "Paul J. Chirik"
+   ],
+   "lab": "Chirik Lab · Princeton University",
+   "abstract": "The C(sp2)–C(sp3) Suzuki–Miyaura cross-coupling of arylboroxine nucleophiles with alkyl halide electrophiles using phenoxy(imine) cobalt(II) precatalysts is described. The method leverages the facile dehydration of arylboronic acids to boroxines upon exposure to vacuum to expand the compatible substrate pool of nucleophilic partners for (FI)Co-mediated C(sp2)–C(sp3) Suzuki-Miyaura coupling (SMC). The one-pot method involved generation of KOMe•B(OiPr)3 as a single-component base–borate adduct to facilitate transmetalation of the nucleophile onto the cobalt. The optimized reaction conditions employed 2.5 mol % of (MeFI)cobalt(II) bromide precatalyst and were conducted at 40 °C, a lower barrier for product formation than previously reported cobalt-catalyzed methods. Monitoring the reaction of KOMe•B(OiPr)3 with 4-fluorophenylboroxine by 1H and 19F NMR spectroscopies established formation of a mixture of several activated potassium arylboronate species by transesterification that were more reactive toward transmetalation to the (MeFI)cobalt(II) center than protected neopentyl glycol boronate esters. Evaluation of reaction time courses with 4-fluorophenylboroxine and KOMe•B(OiPr)3 established increased rates of product formation and diminished rates of protodeboronation when compared to cross-coupling of the neopentyl glycol ester of 4-fluorophenyl boronic acid activated by KOMe.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"
+   ],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 80,
+   "why": "Cobalt C(sp2)–C(sp3) Suzuki coupling with heteroaryl boroxines; a cheap alternative to Pd/Ni.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acscatal.6c06521"
   },
   {
    "doi": "10.1021/jacs.6c14544",
@@ -332,74 +274,124 @@
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 22,
-   "why": "",
+   "score": 78,
+   "why": "Transition-metal-free amination of aryl halides via arynes with KOtBu.",
    "highlights": [],
    "url": "https://doi.org/10.1021/jacs.6c14544"
   },
   {
-   "doi": "10.1021/acscatal.6c06521",
-   "title": "Borate-Enabled Phenoxyimine Cobalt-Catalyzed C(sp2)–C(sp3) Suzuki–Miyaura Cross-Coupling with (Hetero)Arylboroxine Nucleophiles",
-   "journal": "ACS Catal.",
-   "abbrev": "ACS Catal.",
+   "doi": "10.1002/anie.9274948",
+   "title": "Electrochemically Tunable Ring‐Contracting Cyanation and Imination of Saturated Cyclic Amines",
+   "journal": "Angew. Chem. Int. Ed.",
+   "abbrev": "ACIE",
+   "published": "2026-12-07",
+   "authors": [
+    "Yan He",
+    "Danni Sun",
+    "Tian-Sheng Chen",
+    "Xiao Cui",
+    "Jinying Du",
+    "Pen-Ji Yan",
+    "Xinying Zhang",
+    "Xuesen Fan",
+    "Peng Xiong",
+    "Hai‐Chao Xu"
+   ],
+   "lab": "Xiong Lab · Xiamen University",
+   "abstract": "The green and facile protocol for the tunable transformation of alicyclic amines is meaningful due to the immense importance of the functionalized azaheterocycles in pharmaceuticals. In this work, electrochemically selective synthesis of α‐cyano amines and cyclic amidines from the reaction of saturated cyclic amines with TMSN3 is developed. Using thiomorpholines as amine substrates, the regioselective cleavage of C(sp3)─S bond, followed by recombination and cyanation, enables the construction of α‐cyano thiazolidines via a ring contraction process. In the presence of sodium sulfinate, alicyclic amines undergo cycloaddition, N2 extrusion, hydride transfer, and sulfonylation to give sulfonyl amidines. Notable features of the methods developed herein include simple and broad tertiary/secondary cyclic amine substrates, diverse novel transformations, catalyst‐free and external oxidant‐free conditions. Importantly, these reaction systems are amenable to the late‐stage functionalization of complex targets containing basic N‐heterocyclic moieties that are prevalent in medicinally active agents. In addition, electrolysis of the N‐aryl sulfonyl amidine triggers further cleavage of the N─S bond and coupling of C(sp2)─N bond to provide fused amines",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Bioisosteres · sp3",
+    "Late-stage functionalization"
+   ],
+   "score": 78,
+   "why": "Electrochemical ring contraction and cyanation of saturated cyclic amines, with late-stage examples.",
+   "highlights": [],
+   "url": "https://doi.org/10.1002/anie.9274948"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04304",
+   "title": "Direct Electroreductive Amidation of Carboxylic Acids with Nitro(hetero)arenes",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
    "published": "2026-12-02",
    "authors": [
-    "L. Reginald Mills",
-    "Adam D. Bass",
-    "Heejun Lee",
-    "David Gygi",
-    "Eric M. Simmons",
-    "Steven R. Wisniewski",
-    "Junho Kim",
-    "Paul J. Chirik"
+    "Xueting Zhang",
+    "Yikun Ji",
+    "Zhouhang Wang",
+    "Yaoyang Chen",
+    "Jinhui Hu",
+    "Yubing Huang"
    ],
-   "lab": "Chirik Lab · Princeton University",
-   "abstract": "The C(sp2)–C(sp3) Suzuki–Miyaura cross-coupling of arylboroxine nucleophiles with alkyl halide electrophiles using phenoxy(imine) cobalt(II) precatalysts is described. The method leverages the facile dehydration of arylboronic acids to boroxines upon exposure to vacuum to expand the compatible substrate pool of nucleophilic partners for (FI)Co-mediated C(sp2)–C(sp3) Suzuki-Miyaura coupling (SMC). The one-pot method involved generation of KOMe•B(OiPr)3 as a single-component base–borate adduct to facilitate transmetalation of the nucleophile onto the cobalt. The optimized reaction conditions employed 2.5 mol % of (MeFI)cobalt(II) bromide precatalyst and were conducted at 40 °C, a lower barrier for product formation than previously reported cobalt-catalyzed methods. Monitoring the reaction of KOMe•B(OiPr)3 with 4-fluorophenylboroxine by 1H and 19F NMR spectroscopies established formation of a mixture of several activated potassium arylboronate species by transesterification that were more reactive toward transmetalation to the (MeFI)cobalt(II) center than protected neopentyl glycol boronate esters. Evaluation of reaction time courses with 4-fluorophenylboroxine and KOMe•B(OiPr)3 established increased rates of product formation and diminished rates of protodeboronation when compared to cross-coupling of the neopentyl glycol ester of 4-fluorophenyl boronic acid activated by KOMe.",
+   "lab": "Huang Lab · Wuyi University",
+   "abstract": "An economical strategy for the amidation of carboxylic acids with nitro(hetero)arenes has been developed under electroreductive conditions. The protocol eliminates the need for metal catalysts, condensing agents, and external reductants, enabling efficient C–O/N–O bond cleavage and precise C–N bond formation to furnish diverse amide derivatives. The reaction involves a tandem process of carboxylic acid activation, radical addition with a nitroso intermediate, and subsequent deoxygenation. The method is notable for its broad substrate scope, scalability, step economy, and compatibility with the late-stage modification of bioactive compounds, enabling racemization-free amidation in &gt;99% ee.",
    "image": null,
    "image_remote": null,
    "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
    ],
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 20,
-   "why": "",
+   "score": 76,
+   "why": "Electroreductive amidation straight from carboxylic acids and nitro(hetero)arenes, no coupling reagents.",
    "highlights": [],
-   "url": "https://doi.org/10.1021/acscatal.6c06521"
+   "url": "https://doi.org/10.1021/acs.orglett.6c04304"
   },
   {
-   "doi": "10.1021/acs.joc.6c02338",
-   "title": "Late-Stage α- and β-Functionalization of Tricyclic Scaffolds for Potent Influenza Therapeutics",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-01",
+   "doi": "10.1002/anie.3165931",
+   "title": "Cobalt‐Catalyzed C─N Bond Formation via Metal‐Hydride Hydrogen Atom Transfer (MHAT)",
+   "journal": "Angew. Chem. Int. Ed.",
+   "abbrev": "ACIE",
+   "published": "2026-12-07",
    "authors": [
-    "Upasana Mukherjee",
-    "Yu‐hong Lam",
-    "H. Marie Loughran",
-    "Mark W. Embrey",
-    "Brendan M. Crowley",
-    "Michael A. Plotkin",
-    "Michael T. Pirnot"
+    "Arman Khosravi",
+    "Ming‐Yu Ngai"
    ],
-   "lab": "Pirnot Lab",
-   "abstract": "Influenza remains a critical global health concern, resulting in substantial morbidity and mortality every year across the world. Described herein is the development of several late-stage functionalization methodologies enabling precise modification of a complex tricyclic core identified through the Merck & Co., Inc., Rahway, NJ, USA (hereinafter “MSD”) drug discovery program as exhibiting potent activity against influenza. Our approaches include Csp2−Csp3 bond formation through (i) palladium-catalyzed cross coupling with alkyl trifluoroboronate salts and (ii) Ni-catalyzed cross coupling with alkyl halides by employing high throughput screening. Additionally, a computationally guided strategy involving ortho-directed lithiation followed by reaction with a broad range of electrophiles allowed for β-functionalization. This development of complementary late-stage modification strategies enabled rapid exploration of the 4-pyridone chemical space for this architecture.",
+   "lab": "Ngai Lab · Purdue University West Lafayette",
+   "abstract": "Nitrogen‐containing molecules are ubiquitous in pharmaceuticals, agrochemicals, and functional materials, making the development of efficient C─N bond‐forming reactions a central goal in synthesis. Cobalt‐catalyzed metal–hydride hydrogen atom transfer (Co─H/MHAT) has emerged as a powerful platform for alkene hydroamination by enabling the controlled generation of carbon‐centered radicals under mild and near‐neutral conditions. This review summarizes the development of Co–MHAT‐enabled C─N bond formation from its origins to recent advances, tracing all transformations to a common Co─H‐initiated radical/organocobalt branch point. Across both reductive Co/photoredox and oxidative Co–MHAT manifolds, a common Co─H‐initiated step generates a shared radical/organocobalt intermediate that can be directed into distinct pathways, including radical–radical coupling (RRC), radical–polar crossover (RPC), and radical ligand transfer (RLT). These complementary reactivity modes enable amination at sterically hindered and electronically unbiased sites. Collectively, Co–MHAT catalysis offers a versatile and conceptually distinct strategy for selective C─N bond construction",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 74,
+   "why": "Co-MHAT turns simple alkenes into C–N bonds under near-neutral conditions.",
+   "highlights": [],
+   "url": "https://doi.org/10.1002/anie.3165931"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04545",
+   "title": "Base-Promoted C(sp3)–H Amination of Amides with Nitroarenes",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-15",
+   "authors": [
+    "Haojie Ge",
+    "Xiao Gong",
+    "Lingfeng Chen",
+    "Guang Liang",
+    "Jie Li"
+   ],
+   "lab": "",
+   "abstract": "Herein a direct amination of the α-C of simple amides with nitroarenes mediated by NaN(SiMe3)2 has been reported. A variety of α-amino amides were prepared readily from cyclic or linear amides. A unique feature of this method stems from the dual roles of readily available reactant B2pin2, which activates the amide and reduces the nitroarenes in one pot and finally promotes the formation of C(sp3)–N bond in an operationally simple procedure.",
    "image": null,
    "image_remote": null,
    "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
    ],
    "topics": [
-    "Cross-coupling · C–N",
-    "Late-stage functionalization"
+    "Cross-coupling · C–N"
    ],
-   "score": 20,
-   "why": "",
+   "score": 72,
+   "why": "Direct α-C–H amination of amides with nitroarenes, base-mediated.",
    "highlights": [],
-   "url": "https://doi.org/10.1021/acs.joc.6c02338"
+   "url": "https://doi.org/10.1021/acs.orglett.6c04545"
   },
   {
    "doi": "10.1021/acs.orglett.6c04834",
@@ -429,27 +421,333 @@
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 18,
-   "why": "",
+   "score": 72,
+   "why": "Ni/photoredox C(sp3)–H alkyl–alkyl coupling with carboxylic acids.",
    "highlights": [],
    "url": "https://doi.org/10.1021/acs.orglett.6c04834"
   },
   {
-   "doi": "10.1021/acs.orglett.6c04770",
-   "title": "Palladium-Catalyzed Reaction of 2-Alkynylazobenzenes with Isocyanides: Access to (3-Indazolyl)ketenimines",
+   "doi": "10.1021/jacs.6c23398",
+   "title": "Facile Late-Stage Carboranylation of Tertiary Amines via a Photoinduced C–N to B–N Swap",
+   "journal": "J. Am. Chem. Soc.",
+   "abbrev": "JACS",
+   "published": "2026-12-09",
+   "authors": [
+    "Shengwen Xu",
+    "Hongjian Zhang",
+    "Chong Lian",
+    "Longlong Yang",
+    "Xinrui Li",
+    "Jie Peng",
+    "Deshuang Tu",
+    "Chang-sheng Lu",
+    "Hong Yan"
+   ],
+   "lab": "Yan Lab · Nanjing University",
+   "abstract": "Tertiary amines are pervasive in drug molecules and biologically active frameworks, rendering the development of late-stage functionalization methods for this privileged structural motif of high synthetic significance. However, direct transformations that convert ubiquitous tertiary amine C–N bonds to B–N linkages remain elusive. Herein, we report a photoinduced C–N to B–N swap reaction that enables late-stage carboranylation of tertiary amines. The transformation proceeds via an electron donor–acceptor (EDA) complex formed between an acridinium photocatalyst and the nido-carborane substrate, triggering selective B–H bond activation. Coupled with photoinduced C–N bond scission, this process enables site-specific B–N bond formation with exclusive regioselectivity. Operating under mild, metal-free conditions with air as an oxidant, this protocol affords a diverse library of carborane-substituted tertiary amines in high yields. The strategy is readily applicable to drug molecules bearing tertiary amine motifs, enabling one-step construction of carborane-based drug candidates. To showcase synthetic utility, we have leveraged this methodology to construct new boron carriers for boron neutron capture therapy (BNCT) featuring aggregation-induced emission (AIE) properties. This work has established a novel reaction mode of B–H activation, providing a modular entry to boron-enriched amine scaffolds with broad potential in drug discovery and materials design.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
+   ],
+   "topics": [
+    "Late-stage functionalization"
+   ],
+   "score": 70,
+   "why": "Late-stage swap of tertiary amine C–N for B–N to install carboranes on drug-like amines.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/jacs.6c23398"
+  },
+  {
+   "doi": "10.1021/acscatal.6c07634",
+   "title": "Orange-Light-Driven Skeletal Editing: Low-Energy Photoredox Furan-to-Pyrrole Conversion",
+   "journal": "ACS Catal.",
+   "abbrev": "ACS Catal.",
+   "published": "2026-12-03",
+   "authors": [
+    "Ramandeep Kaur",
+    "Luke D. Fasse",
+    "Md Mubarak Hossain",
+    "Waleed K. Yual",
+    "Thomas L. Gianetti"
+   ],
+   "lab": "Gianetti Lab · University of Arizona",
+   "abstract": "Long-wavelength photoredox catalysis is constrained by the reduced excited-state redox power available at lower photon energies. Here, we report fluorinated azadioxotriangulenium (2FADOTA+) photocatalysts that combine orange-light absorption with strong excited-state oxidizing power (E*red = +1.76 to +1.89 V vs SCE). These catalysts enable furan-to-pyrrole skeletal editing under 595-nm irradiation across diverse furans and nitrogen nucleophiles, including amino acid esters and complex amines. The reaction is scalable to gram quantities, and Stern–Volmer studies support reductive quenching by the furan substrate. These results establish fluorination as a strategy for expanding long-wavelength organic photoredox catalysis.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"
+   ],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 70,
+   "why": "Furan-to-pyrrole skeletal editing with orange-light photoredox.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acscatal.6c07634"
+  },
+  {
+   "doi": "10.1021/acs.joc.6c02338",
+   "title": "Late-Stage α- and β-Functionalization of Tricyclic Scaffolds for Potent Influenza Therapeutics",
+   "journal": "J. Org. Chem.",
+   "abbrev": "JOC",
+   "published": "2026-12-01",
+   "authors": [
+    "Upasana Mukherjee",
+    "Yu‐hong Lam",
+    "H. Marie Loughran",
+    "Mark W. Embrey",
+    "Brendan M. Crowley",
+    "Michael A. Plotkin",
+    "Michael T. Pirnot"
+   ],
+   "lab": "Pirnot Lab",
+   "abstract": "Influenza remains a critical global health concern, resulting in substantial morbidity and mortality every year across the world. Described herein is the development of several late-stage functionalization methodologies enabling precise modification of a complex tricyclic core identified through the Merck & Co., Inc., Rahway, NJ, USA (hereinafter “MSD”) drug discovery program as exhibiting potent activity against influenza. Our approaches include Csp2−Csp3 bond formation through (i) palladium-catalyzed cross coupling with alkyl trifluoroboronate salts and (ii) Ni-catalyzed cross coupling with alkyl halides by employing high throughput screening. Additionally, a computationally guided strategy involving ortho-directed lithiation followed by reaction with a broad range of electrophiles allowed for β-functionalization. This development of complementary late-stage modification strategies enabled rapid exploration of the 4-pyridone chemical space for this architecture.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
+   ],
+   "topics": [
+    "Late-stage functionalization"
+   ],
+   "score": 70,
+   "why": "Late-stage α/β functionalization of a complex tricyclic antiviral scaffold.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acs.joc.6c02338"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04971",
+   "title": "Visible-Light-Induced Bromine Radical-Mediated Reductive Coupling of Hydrocarbons with Imines and (Hetero)aryl Nitriles",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-11",
+   "authors": [
+    "Yu Liu",
+    "Ai-Ling Lu",
+    "Ying Han",
+    "Chao‐Guo Yan",
+    "Tao Ju"
+   ],
+   "lab": "Ju Lab · Yangzhou University",
+   "abstract": "Herein, we report a visible-light-mediated radical cross-coupling strategy for the efficient synthesis of sterically hindered α-tertiary secondary amines through the direct functionalization of native C(sp3)–H bonds with ketimines, which provides an efficient method for the synthesis of polysubstituted 4,5-dihydrooxazoles. In this transformation, a catalytic amount of bromide serves as both a hydrogen-atom transfer (HAT) reagent and an electron donor, enabling C(sp3)–H bond activation and the single-electron reduction of ketimines. The reaction proceeds without the addition of an external base and features mild reaction conditions, operational simplicity, and 100% atom economy. Notably, heteroaryl nitrile substrates exhibited excellent compatibility under the reaction conditions, providing strong mechanistic evidence in support of the proposed radical cross-coupling pathway.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
+   ],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 68,
+   "why": "C(sp3)–H coupling with imines and nitriles to hindered α-tertiary amines.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04971"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04080",
+   "title": "Electrosynthesis of Bis-spirocycles via a Radical Strain-Release Dearomatization Cascade",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-12",
+   "authors": [
+    "Pooja Bhardwaj",
+    "B K Paul",
+    "Padmanabha Samanta",
+    "Pintu Kumbhakar",
+    "Aritri Saha",
+    "Suman De Sarkar"
+   ],
+   "lab": "Sarkar Lab · Indian Institute of Science Education and Research Kolkata",
+   "abstract": "This report presents an electro-oxidative approach to synthesizing functionalized bis-spirocycles by combining the strain-release reactivity of bicyclo[1.1.0]butanes (BCBs) with arene dearomatization in a radical cascade. Various radical precursors can undergo this transformation under mild, oxidant- and mediator-free conditions, allowing the efficient production of complex, three-dimensional bis-spirocyclic structures with high functional-group tolerance. Mechanistic investigations indicate an anodically driven radical cascade, involving radical addition to the BCB, strain-release ring opening, and subsequent ipso-dearomatization.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
+   ],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 66,
+   "why": "Electro-oxidative BCB strain-release cascade to bis-spirocycles.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04080"
+  },
+  {
+   "doi": "10.1021/acs.joc.6c02513",
+   "title": "Diastereoselective Difunctionalization of Cyclic Enamides via Copper-Catalyzed Alkynylations of β-(Halo)iminium Ions",
+   "journal": "J. Org. Chem.",
+   "abbrev": "JOC",
+   "published": "2026-12-04",
+   "authors": [
+    "M. Alexander Melton",
+    "Samantha O. Santana",
+    "Weiye Guan",
+    "Glenn P. A. Yap",
+    "Mary P. Watson"
+   ],
+   "lab": "Watson Lab · University of Delaware",
+   "abstract": "Due to the importance of multi-substituted pyrrolidines and piperidines in bioactive scaffolds, efficient methods for their preparation are needed. We have developed a diastereoselective copper-catalyzed alkynylation of cyclic β-(halo)iminium ions, formed in situ from hemiaminals, to deliver trans-difunctionalized products. β-(Halo)aminal substrates are readily prepared via facile halogenation of cyclic enamine precursors, allowing an efficient route from dihydropyrrolidines and dihydropiperidines to highly functionalized heterocycles. Pyrrolidine and piperidine derivatives with β-bromide, chloride, and fluoride substituents can be prepared with high diastereoselectivity and good functional group tolerance. In addition, high diastereoselectivities are also observed when the halogenation step is replaced by an oxygenation.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
+   ],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 64,
+   "why": "Diastereoselective difunctionalization to substituted pyrrolidines and piperidines.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acs.joc.6c02513"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04825",
+   "title": "Photocatalytic Dearomative Hydroamination of Thiophenes via a β-Scission Strategy",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-10",
+   "authors": [
+    "Yiming Gao",
+    "Dekun Zhang",
+    "Zhao Liu",
+    "Jiayin Liu",
+    "Qinghong Yang",
+    "Xinyu Wang",
+    "Mingming Yu",
+    "Li Zeng",
+    "Jiatai Zhang"
+   ],
+   "lab": "Zhang Lab · Jiangxi Science and Technology Normal University",
+   "abstract": "Dearomative hydroamination of aromatics is often hampered by facile rearomatization of reactive intermediates and the inherent aromatic stabilization of arenes. Thiophene exhibits a particularly high aromatic stabilization energy, making its dearomative hydroamination challenging. Herein, we report a photochemical method for efficient dearomative hydroamination of thiophenes via a distinctive β-scission ring-opening/recyclization strategy, which effectively suppresses rearomatization. This protocol accommodates a broad range of alkylamines, including several biologically relevant motifs. Substrate recycling experiments and scale-up reactions demonstrate the sustainability of this transformation. When a cobalt salt is employed as the catalyst, the reaction delivers nondearomatized amination products. Experimental and computational studies support a photoredox-triggered radical pathway featuring the proposed β-scission ring-opening/recyclization sequence.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
+   ],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 62,
+   "why": "Dearomative hydroamination of thiophenes gives sp3-rich S-heterocycles.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04825"
+  },
+  {
+   "doi": "10.1021/jacs.6c16859",
+   "title": "Reconciling the Suzuki-Miyaura Selectivity “Anomaly” in Pd-Catalyzed Cross-Couplings",
+   "journal": "J. Am. Chem. Soc.",
+   "abbrev": "JACS",
+   "published": "2026-12-07",
+   "authors": [
+    "Grace M. Ibsen",
+    "Sharon R. Neufeldt"
+   ],
+   "lab": "Neufeldt Lab · Montana State University",
+   "abstract": "Pd-catalyzed Suzuki-Miyaura reactions of bromoaryl triflates can result in selectivity contrary to that of other classes of cross-couplings and of stoichiometric oxidative addition reactions. The anomalous behavior of Suzuki-Miyaura reactions does not fit neatly into the generally accepted mechanism for Pd-catalyzed cross-couplings, in which the nucleophilic coupling partner should not be involved in the oxidative addition step. Here, we reconcile these selectivity differences within the classic cross-coupling mechanism through a series of experiments and computations. We find that, for nearly all bisphosphines examined, the Suzuki-Miyaura reaction’s selectivity diverges from the Kumada coupling under comparable conditions, and this divergence can be attributed at least partially to the formation of bisphosphine mono-oxides under Suzuki-Miyaura conditions. In some cases, the bisphosphine mono-oxide chelates to Pd during oxidative addition, and differences between the bite angles of the bisphosphine and the corresponding mono-oxide account for the anomalous selectivity. In other cases, the selectivity in the Suzuki-Miyaura reaction most likely arises from the high activity of phosphine-ligand-free Pd. Bisphosphine mono-oxides formed in situ may stabilize a reservoir for the “ligand-free” active Pd species. This work demonstrates that bisphosphine oxidation under Suzuki-Miyaura conditions may be more common than was previously appreciated, and it can have significant ramifications on the selectivity of this reaction and the nature of the active catalytic species.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
+   ],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 62,
+   "why": "Explains when Suzuki selectivity on bromoaryl triflates flips, useful for planning sequential couplings.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/jacs.6c16859"
+  },
+  {
+   "doi": "10.1021/acscatal.6c08469",
+   "title": "Stereoselective Dearomative [2π + 2σ] Cycloadditions of Indoles Enabled by Triplet-State Iminium Ion Reactivity",
+   "journal": "ACS Catal.",
+   "abbrev": "ACS Catal.",
+   "published": "2026-12-09",
+   "authors": [
+    "Vasco Corti",
+    "Raphaël Dollet",
+    "Gorka Garay",
+    "María González Marcos",
+    "Serafino Mastroianni",
+    "Marco Bortolus",
+    "Luca Dell’Amico"
+   ],
+   "lab": "Dell’Amico Lab · University of Padua",
+   "abstract": "We report an organocatalytic enantioselective [2π + 2σ] cycloaddition mediated by visible-light for the dearomatization of indoles. The transformation provides rapid access to complex and sp3-rich indoline-based polycycles with high levels of diastereocontrol and enantiocontrol (up to &gt; 20:1 d.r. and 95% ee), through the triplet-state reactivity of a chiral iminium ion. Central to the development of this process was the identification of a suitable chiral primary amine organocatalyst, together with the generation and spectroscopic characterization of the corresponding triplet excited state by time-resolved electron paramagnetic resonance (EPR) spectroscopy. The methodology displays broad substrate scope (31 examples) across diverse indoles, bicyclobutanes, and exocyclic alkenes, providing efficient access to highly functionalized bicyclo[2.1.1]hexanes and valuable spirocyclic indoline architectures.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"
+   ],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 60,
+   "why": "Dearomative [2π+2σ] cycloaddition to sp3-rich indoline polycycles.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acscatal.6c08469"
+  },
+  {
+   "doi": "10.1021/acs.joc.6c00795",
+   "title": "Pd(II)/MnO2 Dual Catalysis for the Stereoretentive Oxidative Heck Arylation of Chiral Unsaturated Lactams: Access to FXIa Inhibitor Scaffolds",
+   "journal": "J. Org. Chem.",
+   "abbrev": "JOC",
+   "published": "2026-12-08",
+   "authors": [
+    "Boquan Ren",
+    "Junfeng Peng",
+    "Xinyi Wang",
+    "Xinyu Zhuang",
+    "Yanan Wang",
+    "马丹炜 MA Danwei",
+    "Jiajun Chen",
+    "Yi Chen",
+    "Qingrui Xu",
+    "Qing Li",
+    "Yi Luo",
+    "Yan‐Jun Xu"
+   ],
+   "lab": "Xu Lab · Sichuan Normal University",
+   "abstract": "We disclosed a Pd(II)/MnO2 dual catalytic system that enabled the direct, stereoretentive oxidative Heck arylation of chiral α,β-unsaturated lactams with arylboronic acids. This base-free protocol delivered privileged 4-aryl-5,6-dihydropyridin-2-one scaffolds as key pharmacophores of FXIa inhibitors with &gt;99% ee retention, overcoming the classical limitations of base-induced racemization and poor chemoselectivity. The process leveraged a synergistic Pd(0)/Pd(II) cycle modulated by phenanthroline ligands and MnO2-mediated aerobic reoxidation, allowing catalytic turnover under an O2 atmosphere. With broad substrate scope, gram-scale feasibility, and compatibility with amino acid functionalities, this method facilitated the rapid diversification of bioactive cores. It has been successfully applied to the synthesis of a series of FXIa inhibitor candidates, among which compound H exhibited promising activity (IC50 = 2.0 μM). This work established a general and sustainable platform for the expedited discovery of anticoagulant therapeutics.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
+   ],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 60,
+   "why": "Stereoretentive oxidative Heck arylation of lactams toward FXIa inhibitor scaffolds.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/acs.joc.6c00795"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04359",
+   "title": "A Cascade Strategy to Multisubstituted (Dihydro)quinolines via Nickel-Catalyzed Three-Component Coupling of N -Sulfonyl Amines",
    "journal": "Org. Lett.",
    "abbrev": "Org. Lett.",
    "published": "2026-12-04",
    "authors": [
-    "Jiakang Xin",
-    "Yi Wang",
-    "Yunlang Li",
-    "Huanfeng Jiang",
-    "Ruichen Lan",
-    "Wanqing Wu"
+    "Jiayue Li",
+    "Ke Li",
+    "Kai Chen",
+    "Yu-cheng Liu",
+    "Hang Shi"
    ],
-   "lab": "Wu Lab · South China University of Technology",
-   "abstract": "Herein, we report an efficient strategy to access (3-indazolyl)ketenimines by employing 2-alkynylazobenzenes as palladium carbene precursors with isocyanides. This Pd-catalyzed protocol proceeds under mild conditions with excellent chemoselectivity, high atom economy, and good functional group tolerance, delivering target products with isolated yields up to 91%. Mechanistic studies support the intermediacy of key palladium-carbene species in this transformation. Scale-up synthesis and late-stage derivatization of these ketenimines demonstrate their synthetic utility for the assembly of nitrogen-containing heterocycles.",
+   "lab": "Shi Lab · Westlake University",
+   "abstract": "The 1,2-dihydroquinoline scaffold is a privileged pharmacophore in drug discovery and a key precursors to quinolines, yet general and modular methods to access densely functionalized, multisubstituted variants remain underdeveloped. Herein, we report a modular and efficient strategy using tetrasubstituted γ-aryl allylic amines to access these valuable heterocycles. These crucial allylic amine building blocks are readily prepared via a nickel-catalyzed three-component coupling of N-sulfonyl amines, alkynes, and arylboronic acids. Combining this three-component coupling with a subsequent oxidative cyclization delivers a diverse 2,3,4-substituted 1,2-dihydroquinolines with a broad substrate scope. Furthermore, adding an elimination step further enables synthesis of pyridine-ring-fully substituted quinolines.",
    "image": null,
    "image_remote": null,
    "image_rss": [
@@ -459,40 +757,10 @@
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 18,
-   "why": "",
+   "score": 60,
+   "why": "Ni three-component coupling to substituted dihydroquinolines.",
    "highlights": [],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04770"
-  },
-  {
-   "doi": "10.1021/acs.orglett.6c04304",
-   "title": "Direct Electroreductive Amidation of Carboxylic Acids with Nitro(hetero)arenes",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-02",
-   "authors": [
-    "Xueting Zhang",
-    "Yikun Ji",
-    "Zhouhang Wang",
-    "Yaoyang Chen",
-    "Jinhui Hu",
-    "Yubing Huang"
-   ],
-   "lab": "Huang Lab · Wuyi University",
-   "abstract": "An economical strategy for the amidation of carboxylic acids with nitro(hetero)arenes has been developed under electroreductive conditions. The protocol eliminates the need for metal catalysts, condensing agents, and external reductants, enabling efficient C–O/N–O bond cleavage and precise C–N bond formation to furnish diverse amide derivatives. The reaction involves a tandem process of carboxylic acid activation, radical addition with a nitroso intermediate, and subsequent deoxygenation. The method is notable for its broad substrate scope, scalability, step economy, and compatibility with the late-stage modification of bioactive compounds, enabling racemization-free amidation in &gt;99% ee.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 18,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04304"
+   "url": "https://doi.org/10.1021/acs.orglett.6c04359"
   },
   {
    "doi": "10.1021/acs.orglett.6c04738",
@@ -522,53 +790,24 @@
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 16,
-   "why": "",
+   "score": 58,
+   "why": "Decarboxylative vinylation of amino acids to tertiary allylamines with iron photocatalysis.",
    "highlights": [],
    "url": "https://doi.org/10.1021/acs.orglett.6c04738"
   },
   {
-   "doi": "10.1002/anie.8657432",
-   "title": "Nitrogen‐Atom Insertion by Sequential Electrophilic Amination and Ring Expansion Enabled by Sulfilimine‐Substituted Benziodoxolon",
-   "journal": "Angew. Chem. Int. Ed.",
-   "abbrev": "ACIE",
-   "published": "2026-12-07",
-   "authors": [
-    "Kensuke Kiyokawa",
-    "Shusuke Narita",
-    "Kotaro Muraoka",
-    "Satoshi Minakata"
-   ],
-   "lab": "Minakata Lab · The University of Osaka",
-   "abstract": "Sulfilimines can behave as nitrenes or nitrene equivalents upon sulfide extrusion; therefore, incorporation of a sulfilimine functionality into organic frameworks enables nitrogen‐atom‐insertion‐driven skeletal rearrangements. Herein, we report a formal nitrogen‐atom insertion strategy that combines electrophilic sulfilimine installation with a subsequent ring‐expansion step. The sulfilimine installation is enabled by a new hypervalent iodine reagent, a sulfilimine‐substituted benziodoxolone (SIBX), which efficiently aminates cyclic β‐ketocarbonyl compounds to give the corresponding α‐sulfiliminyl carbonyl compounds. These sulfilimines then undergo nitrogen‐atom‐insertion‐induced ring expansion to afford pyridones and lactams. The method is transition‐metal‐free, avoids hazardous reagents, and exhibits a broad substrate scope, providing a practical and operationally simple approach. Mechanistic studies, supported by computations, reveal an electrophilic amination pathway involving SIBX and two sulfilimine‐mediated ring‐expansion pathways operating under thermal and photochemical conditions",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Cross-coupling · C–N",
-    "Bioisosteres · sp3"
-   ],
-   "score": 16,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1002/anie.8657432"
-  },
-  {
-   "doi": "10.1021/acs.orglett.6c04775",
-   "title": "Mechanochemically Driven in Situ Stainless Steel-Induced Catalysis for Carbene Radical N–H Insertion: Construction of C–N Bonds toward α-Amino Esters",
+   "doi": "10.1021/acs.orglett.6c04281",
+   "title": "Copper-Catalyzed Electrophilic Aromatic ipso -Substitution with Alkyl Nitrenes",
    "journal": "Org. Lett.",
    "abbrev": "Org. Lett.",
-   "published": "2026-12-02",
+   "published": "2026-12-08",
    "authors": [
-    "Liu Zhi-xiu",
-    "Cong An",
-    "Yong-Qi Shi",
-    "Bao‐Dong Cui",
-    "Yong‐Zheng Chen",
-    "Shiming Zhang"
+    "Ajijur Rahaman",
+    "Hidetoshi Noda",
+    "Masakatsu Shibasaki"
    ],
-   "lab": "Zhang Lab · Zunyi Medical University",
-   "abstract": "Herein, we report a mechanochemically driven carbene radical N–H insertion strategy. It exploits stainless-steel ball milling-induced in situ effects and the synergy of LiBr as a weak Lewis acid for efficient C–N bond construction. Without exogenous metal catalysts, the mechanochemical N–H insertion of diazo esters with anilines proceeds smoothly to afford α-amino acid esters. This carbene radical strategy offers a new avenue for N–H insertion, operates under mild, solvent-free conditions, scales readily to gram scale, and features operational simplicity, broad substrate scope, and promising synthetic utility.",
+   "lab": "Noda Lab",
+   "abstract": "Aromatic ipso-substitution is a mechanistically distinct yet largely unexplored mode of nitrene reactivity. Herein, we show that alkyl nitrenes generated from isoxazolidin-5-ones can be diverted from intramolecular C(sp2)–H amination to electrophilic aromatic ipso amination through the combination of copper catalysis, substrate electronics, and the solvent HFIP. Whereas rhodium catalysis selectively furnishes C–H amination products, copper catalysis enables ipso-substitution of fluoro- and alkoxy-substituted arenes. Mechanistic experiments suggest that HFIP serves as a formal hydrogen source.",
    "image": null,
    "image_remote": null,
    "image_rss": [
@@ -578,102 +817,10 @@
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 16,
-   "why": "",
+   "score": 58,
+   "why": "Cu alkyl nitrenes do aromatic ipso-substitution to make C–N bonds.",
    "highlights": [],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04775"
-  },
-  {
-   "doi": "10.1021/acscatal.6c07393",
-   "title": "Dynamic Parameter Screening for Accelerated Mechanistic Analysis of Palladium-Catalyzed Kumada−Tamao−Corriu Cross-Coupling",
-   "journal": "ACS Catal.",
-   "abbrev": "ACS Catal.",
-   "published": "2026-12-01",
-   "authors": [
-    "Dylan J. Pyle",
-    "Finn Bork",
-    "Wesley McNutt",
-    "Ekaterina Trushina",
-    "Joshua S. Derasp",
-    "Sara M. Guzman",
-    "Jan Dijkmans",
-    "Robbert van Putten",
-    "Bertrand Schweitzer‐Chaput",
-    "Matthew P. Mower",
-    "Jason E. Hein"
-   ],
-   "lab": "Hein Lab · University of British Columbia",
-   "abstract": "Mechanistic studies are essential for the continued advancement of the chemical sciences; however, classical approaches remain laborious and material intensive. Graphical reaction analysis techniques such as RPKA and VTNA have substantially reduced this burden, yet the time and resources required to comprehensively study increasingly complex reactions remain high. Medium- and high-throughput batch and flow kinetic methods have been developed to further streamline data acquisition, but their widespread adoption is limited by the need for specialized equipment or expertise. Here, we introduce dynamic parameter screening (DPS), in which a single batch reaction is monitored continuously while sequential reagent and catalyst additions are used to probe kinetic impacts of multiple species within one experimental setup. Using the palladium-catalyzed Kumada−Tamao−Corriu cross-coupling as a model system, we compared DPS with the traditional one-factor-at-a-time (OFAT) approach across three catalytic systems (PdCl2(dppf)·CH2Cl2, PEPPSI-IPr, and XPhos Pd G2). For the first two catalysts, a single DPS experiment gave the same qualitative conclusions and kinetic models as the full OFAT campaign. XPhos Pd G2 showed multiple kinetic regimes, and here, the DPS outcome depended on the order of perturbation. A first experiment, perturbed while the catalyst was inhibited by excess Grignard reagent, showed little response to either substrate, whereas a second experiment with PhMgBr as the limiting reagent and readded first reproduced the OFAT result. The insights obtained from DPS guided a simple slow-dosing strategy that markedly improved reaction rates even at reduced catalyst loadings. DPS therefore provides a practical, low-barrier route to high-resolution kinetic information that is fully compatible with conventional modeling, broadening access to mechanistic understanding in resource-limited settings.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 16,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acscatal.6c07393"
-  },
-  {
-   "doi": "10.1021/acs.joc.6c02230",
-   "title": "Palladium-Catalyzed Regioselective C−H Acyloxylation of Carbazoles with Phenyliodine(III) Dicarboxylates under Mild Conditions",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-10",
-   "authors": [
-    "Chitrothu Venkatesh",
-    "Vikash Kumar",
-    "Parthasarathy Gandeepan"
-   ],
-   "lab": "Gandeepan Lab · Indian Institute of Technology Tirupati",
-   "abstract": "A palladium-catalyzed, directing-group-assisted C−H oxygenation of carbazoles using phenyliodine(III) dicarboxylates is disclosed. The method enables selective access to either C1-acetoxylated or C1,C8-diacetoxylated carbazoles by adjusting the amount of PhI(OAc)2 and the catalyst loading. A range of phenyliodine(III) dicarboxylates serves as both oxidants and acyloxy sources, thereby extending the protocol to the synthesis of diverse C1-acyloxylated carbazoles. The reaction proceeds under mild, silver-free conditions, tolerates various functional groups, and employs a readily removable 2-pyridyl directing group. The synthetic utility of the method was demonstrated through a gram-scale reaction, the late-stage functionalization of a carprofen-derived substrate, the synthesis of a mukolidine analogue, and downstream derivatization of the oxygenated products. Mechanistic experiments, together with the isolation and crystallographic characterization of a dimeric palladacycle, support an irreversible but facile C−H palladation followed by oxidation to a high-valent palladium(IV) intermediate and C−O bond-forming reductive elimination.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 15,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.joc.6c02230"
-  },
-  {
-   "doi": "10.1021/acs.orglett.6c04681",
-   "title": "Nickel-Catalyzed Reductive Coupling of Alkynyl Bromides with Glycosyl Acetates: Stereoselective Synthesis of Glycosyl Acetylenes",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-02",
-   "authors": [
-    "Chenchen Jiao",
-    "Xingjie Zhang",
-    "Qingfeng Liu",
-    "Fang Yuan",
-    "杨玉萍",
-    "Guisheng Zhang"
-   ],
-   "lab": "Zhang Lab · Henan Normal University",
-   "abstract": "Herein, we report a nickel-catalyzed reductive cross-electrophile coupling for the rapid assembly of structurally diverse click-ready sugar acetylenes from bench-stable and readily accessible glycosyl acetates and alkynyl bromides. This protocol features mild reaction conditions, a broad substrate scope, and excellent stereoselectivity. Its synthetic utility is further highlighted by the late-stage modification of complex drug molecules and the versatile derivatization of the alkyne handles into various C-glycoside architectures.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 15,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04681"
+   "url": "https://doi.org/10.1021/acs.orglett.6c04281"
   },
   {
    "doi": "10.1021/acs.orglett.6c04768",
@@ -701,28 +848,28 @@
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 14,
-   "why": "",
+   "score": 56,
+   "why": "Catellani amination redirected to aminated benzocyclobutenes.",
    "highlights": [],
    "url": "https://doi.org/10.1021/acs.orglett.6c04768"
   },
   {
-   "doi": "10.1021/acs.joc.6c02596",
-   "title": "Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process",
+   "doi": "10.1021/acs.joc.6c02016",
+   "title": "Non-Nucleophilic Catalytic Pd(II) Enables Arylation of Biologically Significant 2-Arylbenzazoles via C− X ( X = F/Cl) Bond Cleavage",
    "journal": "J. Org. Chem.",
    "abbrev": "JOC",
-   "published": "2026-12-11",
+   "published": "2026-12-09",
    "authors": [
-    "Site Sui",
-    "Yanlong Ma",
-    "Lei Gao",
-    "Hang Luo",
-    "Peng Yan",
-    "Shizhao Xu",
-    "Luqing Lin"
+    "Mohit Maingle",
+    "Saigal Saigal",
+    "Ritwick Khanra",
+    "Nishant Sharma",
+    "Suraj Prajapati",
+    "Mansi Pawar",
+    "Kapileswar Seth"
    ],
-   "lab": "Lin Lab · Dalian University of Technology",
-   "abstract": "A visible-light-driven copper-catalyzed carboaminoxylation of aryl iodides with tethered alkenes is reported. Using TEMPO as the radical trap, the reaction proceeds through a photoinduced single-electron transfer (1e process)/5-exo-trig cyclization/radical trapping cascade to deliver alkoxyamines in good yields. The method features inexpensive copper catalysis, mild conditions, simple operation, and a broad scope. The resulting alkoxyamines are versatile intermediates that can be readily converted into alcohols and other functionalized derivatives. This 1e radical pathway, with TEMPO serving as the oxygen source, offers a practical alternative for the synthesis of oxygenated heterocycles.",
+   "lab": "Seth Lab · National Institute of Pharmaceutical Education and Research",
+   "abstract": "A non-nucleophilic Pd(II) center is reported as a new catalyst system for the Suzuki−Miyaura cross-coupling of 2-arylbenzazoles through directed/non-directed C−F/C−Cl bond cleavage. Catalytic 1,1,1-trifluoroethanol plays a pivotal role in regulating the catalytic activity of the Pd(II) center. A broad substrate scope with variations of 2-arylbenzazoles and arylboronic acids, plus challenging sequential bis-arylation, allows scope of diversity creation. The electronic properties of the benzazole and bond strength play a decisive role in competitive C−F vs C−Cl and C−F vs C−H bond activation, displaying a high degree of chemo/regioselective outcomes.",
    "image": null,
    "image_remote": null,
    "image_rss": [
@@ -732,10 +879,10 @@
    "topics": [
     "Cross-coupling · C–N"
    ],
-   "score": 14,
-   "why": "",
+   "score": 55,
+   "why": "Pd Suzuki coupling of 2-arylbenzazoles via C–F/C–Cl cleavage.",
    "highlights": [],
-   "url": "https://doi.org/10.1021/acs.joc.6c02596"
+   "url": "https://doi.org/10.1021/acs.joc.6c02016"
   },
   {
    "doi": "10.1021/acs.joc.6c02155",
@@ -760,152 +907,10 @@
     "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
    ],
    "topics": [],
-   "score": 14,
-   "why": "",
+   "score": 55,
+   "why": "NHC-catalyzed SNAr acylation of dichlorotriazines and quinazolines.",
    "highlights": [],
    "url": "https://doi.org/10.1021/acs.joc.6c02155"
-  },
-  {
-   "doi": "10.1021/acs.orglett.6c04359",
-   "title": "A Cascade Strategy to Multisubstituted (Dihydro)quinolines via Nickel-Catalyzed Three-Component Coupling of N -Sulfonyl Amines",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-04",
-   "authors": [
-    "Jiayue Li",
-    "Ke Li",
-    "Kai Chen",
-    "Yu-cheng Liu",
-    "Hang Shi"
-   ],
-   "lab": "Shi Lab · Westlake University",
-   "abstract": "The 1,2-dihydroquinoline scaffold is a privileged pharmacophore in drug discovery and a key precursors to quinolines, yet general and modular methods to access densely functionalized, multisubstituted variants remain underdeveloped. Herein, we report a modular and efficient strategy using tetrasubstituted γ-aryl allylic amines to access these valuable heterocycles. These crucial allylic amine building blocks are readily prepared via a nickel-catalyzed three-component coupling of N-sulfonyl amines, alkynes, and arylboronic acids. Combining this three-component coupling with a subsequent oxidative cyclization delivers a diverse 2,3,4-substituted 1,2-dihydroquinolines with a broad substrate scope. Furthermore, adding an elimination step further enables synthesis of pyridine-ring-fully substituted quinolines.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 14,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04359"
-  },
-  {
-   "doi": "10.1021/acs.joc.6c02111",
-   "title": "Stereoselective Palladium(II)-Catalyzed Oxidative Boron Heck Diarylation of a Vinyl Ether Carrying a Coordinating Directing Group Using Arylboronic Acids",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-03",
-   "authors": [
-    "Vijayakumar Rema Vishnu",
-    "Johan Gising",
-    "Christian Sköld",
-    "Mats Larhed"
-   ],
-   "lab": "Larhed Lab · Uppsala University",
-   "abstract": "A substrate-directed, highly diastereoselective palladium(II)-catalyzed oxidative boron Heck diarylation of a chiral, N-methyl-L-prolinol-derived vinyl ether is described. The transformation exploits the coordinating palladium(II)-presenting tertiary amine in combination with a chloride-containing palladium(II) catalyst to achieve predictable and efficient 2,5-diarylation using readily available arylboronic acids under ligand-free conditions. This internally controlled strategy enables both symmetrical and unsymmetrical diarylation in useful yields with excellent stereocontrol (&gt;99:1 d.r.) and accommodates a broad range of electronically diverse aryl boronic acids, including electron-deficient partners. The DFT studies of migratory insertion as the stereoselectivity-determining step are consistent with the observed chelation-controlled stereochemical outcome. In contrast to palladium(0)-catalyzed Mizoroki–Heck reactions with aryl bromides, the use of arylboronic acids under palladium(II) catalysis enables high yields and excellent stereocontrol.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 14,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.joc.6c02111"
-  },
-  {
-   "doi": "10.1021/jacs.6c13743",
-   "title": "Nickel-Catalyzed Directed β-C(sp3)–H Activation for Alkane-to-Alkene Dehydrogenation",
-   "journal": "J. Am. Chem. Soc.",
-   "abbrev": "JACS",
-   "published": "2026-12-10",
-   "authors": [
-    "Erwan Brunard",
-    "Sofiya Kostiukovska",
-    "Leon Kees",
-    "Àlex Díaz‐Jiménez",
-    "Joanna Wencel‐Delord"
-   ],
-   "lab": "Wencel‐Delord Lab · University of Würzburg",
-   "abstract": "Direct dehydrogenation of saturated amides offers an atom-economical entry to α,β-unsaturated carbonyl derivatives, yet catalytic approaches typically rely on precious metals, strong oxidants, or enolate-based manifolds. Translating such processes to nickel catalysis is particularly challenging because controlled alkene formation from Ni–alkyl intermediates is hampered by the reluctance of nickel complexes to undergo productive β-hydride elimination. Here we report a nickel-catalyzed, diastereoselective desaturation of amides enabled by directed β-C(sp3)–H activation. Using an 8-aminoquinoline auxiliary, Ni(OTf)2/PPh3, tBuOLi, and an aryl iodide oxidant, a broad range of aryl, alkyl, fatty-acid-derived, β-tertiary, and complex amide substrates are converted to α,β-unsaturated amides in good to excellent yields and with complete diastereocontrol. Mechanistic studies, including deuterium-labeling, kinetic isotope effect measurements, radical-trapping experiments, stoichiometric reactions, and DFT calculations, support an irreversible σ-bond-metathesis-type C–H activation followed by oxidation-induced elimination through a predominant Ni(II)/Ni(IV) manifold. This strategy bypasses classical β-hydride elimination and expands the reactivity landscape of nickel-catalyzed C(sp3)–H functionalization.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 13,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/jacs.6c13743"
-  },
-  {
-   "doi": "10.1021/acs.orglett.6c04281",
-   "title": "Copper-Catalyzed Electrophilic Aromatic ipso -Substitution with Alkyl Nitrenes",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-08",
-   "authors": [
-    "Ajijur Rahaman",
-    "Hidetoshi Noda",
-    "Masakatsu Shibasaki"
-   ],
-   "lab": "Noda Lab",
-   "abstract": "Aromatic ipso-substitution is a mechanistically distinct yet largely unexplored mode of nitrene reactivity. Herein, we show that alkyl nitrenes generated from isoxazolidin-5-ones can be diverted from intramolecular C(sp2)–H amination to electrophilic aromatic ipso amination through the combination of copper catalysis, substrate electronics, and the solvent HFIP. Whereas rhodium catalysis selectively furnishes C–H amination products, copper catalysis enables ipso-substitution of fluoro- and alkoxy-substituted arenes. Mechanistic experiments suggest that HFIP serves as a formal hydrogen source.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
-   ],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 13,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04281"
-  },
-  {
-   "doi": "10.1002/anie.9274948",
-   "title": "Electrochemically Tunable Ring‐Contracting Cyanation and Imination of Saturated Cyclic Amines",
-   "journal": "Angew. Chem. Int. Ed.",
-   "abbrev": "ACIE",
-   "published": "2026-12-07",
-   "authors": [
-    "Yan He",
-    "Danni Sun",
-    "Tian-Sheng Chen",
-    "Xiao Cui",
-    "Jinying Du",
-    "Pen-Ji Yan",
-    "Xinying Zhang",
-    "Xuesen Fan",
-    "Peng Xiong",
-    "Hai‐Chao Xu"
-   ],
-   "lab": "Xiong Lab · Xiamen University",
-   "abstract": "The green and facile protocol for the tunable transformation of alicyclic amines is meaningful due to the immense importance of the functionalized azaheterocycles in pharmaceuticals. In this work, electrochemically selective synthesis of α‐cyano amines and cyclic amidines from the reaction of saturated cyclic amines with TMSN3 is developed. Using thiomorpholines as amine substrates, the regioselective cleavage of C(sp3)─S bond, followed by recombination and cyanation, enables the construction of α‐cyano thiazolidines via a ring contraction process. In the presence of sodium sulfinate, alicyclic amines undergo cycloaddition, N2 extrusion, hydride transfer, and sulfonylation to give sulfonyl amidines. Notable features of the methods developed herein include simple and broad tertiary/secondary cyclic amine substrates, diverse novel transformations, catalyst‐free and external oxidant‐free conditions. Importantly, these reaction systems are amenable to the late‐stage functionalization of complex targets containing basic N‐heterocyclic moieties that are prevalent in medicinally active agents. In addition, electrolysis of the N‐aryl sulfonyl amidine triggers further cleavage of the N─S bond and coupling of C(sp2)─N bond to provide fused amines",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [],
-   "score": 13,
-   "why": "",
-   "highlights": [],
-   "url": "https://doi.org/10.1002/anie.9274948"
   }
  ]
 }

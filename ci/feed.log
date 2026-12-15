@@ -1,11 +1,1 @@
-ok   JACS                   196 items  crossref:1520-5126
-ok   ACIE                   157 items  https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss
-ok   Nat. Chem.               8 items  https://www.nature.com/nchem.rss
-ok   Org. Lett.             109 items  crossref:1523-7052
-ok   JOC                     72 items  crossref:1520-6904
-ok   ACS Catal.              70 items  crossref:2155-5435
-ok   J. Med. Chem.           49 items  crossref:1520-4804
-ok   ACS Med. Chem. Lett.    14 items  crossref:1948-5875
-675 papers in feeds, 675 within 14 days
-shortlisted 80 papers -> data/candidates.json
-feed.json: 30 papers (0 with graphics), ranked by keywords
+feed.json: 30 papers (0 with graphics), ranked by claude
