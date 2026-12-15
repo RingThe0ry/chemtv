@@ -66,7 +66,8 @@ def parse_feed(journal, url, log):
             body_html = e["content"][0].get("value", "")
         body_html = body_html or e.get("summary", "") or e.get("description", "")
         img = None
-        m = IMG_RE.search(body_html or "")
+        all_html = " ".join([c.get("value", "") for c in e.get("content", [])] + [e.get("summary", "") or ""])
+        m = IMG_RE.search(all_html or body_html or "")
         if m:
             img = m.group(1)
             if img.startswith("/"):
