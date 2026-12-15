@@ -1,0 +1,72 @@
+name: Build screensaver APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - ".github/workflows/apk.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Fetch fonts (Inter, Source Serif 4, JetBrains Mono; SIL OFL)
+        run: |
+          mkdir -p app/src/main/assets/fonts
+          cd app/src/main/assets/fonts
+          curl -fsSL -o Inter.ttf "https://github.com/google/fonts/raw/main/ofl/inter/Inter%5Bopsz,wght%5D.ttf" || echo "font download failed (app falls back to system fonts)"
+          curl -fsSL -o SourceSerif4.ttf "https://github.com/google/fonts/raw/main/ofl/sourceserif4/SourceSerif4%5Bopsz,wght%5D.ttf" || echo "font download failed (app falls back to system fonts)"
+          curl -fsSL -o JetBrainsMono.ttf "https://github.com/google/fonts/raw/main/ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf" || echo "font download failed (app falls back to system fonts)"
+          ls -la
+
+      - name: Signing key
+        run: base64 -d app/signing.jks.b64 > app/signing.jks
+
+      - name: Build
+        id: build
+        env:
+          ORG_GRADLE_PROJECT_feedToken: ${{ secrets.FEED_TOKEN }}
+          ORG_GRADLE_PROJECT_feedRepo: ${{ github.repository }}
+        run: |
+          if [ -z "$ORG_GRADLE_PROJECT_feedToken" ]; then
+            echo "::error::Repository secret FEED_TOKEN is not set (see README, step 2)."; exit 1
+          fi
+          set -o pipefail
+          gradle -p app --no-daemon assembleRelease 2>&1 | tee build.log
+
+      - name: Publish as release "latest"
+        if: steps.build.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk chemtv.apk
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest chemtv.apk --title "ChemTV (latest build)" \
+            --notes "Built from ${GITHUB_SHA::7}. Install with scripts/03_install.sh" --latest
+
+      - name: Save build log to repo (so Claude can read it)
+        if: always()
+        run: |
+          mkdir -p ci
+          { echo "outcome: ${{ steps.build.outcome }}  sha: ${GITHUB_SHA::7}  run: ${{ github.run_number }}"; tail -n 300 build.log 2>/dev/null; } > ci/apk-build.log
+          git config user.name "chemtv-bot"
+          git config user.email "chemtv-bot@users.noreply.github.com"
+          git add ci/apk-build.log
+          git commit -m "ci: apk build log [skip ci]" || exit 0
+          git pull --rebase origin main && git push || true

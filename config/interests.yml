@@ -1,0 +1,50 @@
+# What ChemTV looks for. Edit freely; the daily pipeline reads this file.
+
+window_days: 14        # how far back to look
+feed_size: 30          # papers in the rotation
+claude_shortlist: 80   # top keyword matches sent to Claude for ranking
+
+profile: >
+  Medicinal chemist (Research Associate, small-molecule drug discovery) who runs
+  synthesis day to day. Wants new, practical organic methodology that could be
+  used on drug-like molecules: especially cross-coupling and C–N bond formation,
+  and saturated bioisosteres / sp3-rich scaffolds. Prefers broadly applicable
+  methods with heteroaryl, functional-group-rich substrates and late-stage
+  examples over total synthesis, materials, or purely theoretical work.
+
+topics:
+  "Cross-coupling · C–N":
+    weight: 1.0
+    keywords: [cross-coupling, cross coupling, buchwald, hartwig, chan-lam, chan–lam, ullmann,
+               amination, c–n, c-n, n-arylation, n–arylation, arylation, suzuki, negishi,
+               metallaphotoredox, nickel-catalyzed, ni-catalyzed, nickel catalysis,
+               palladium-catalyzed, pd-catalyzed, copper-catalyzed, cu-catalyzed,
+               decarboxylative, deaminative, deoxygenative, cross-electrophile,
+               aryl halide, heteroaryl halide, aryl bromide, aryl chloride, amide, sulfonamide,
+               c(sp3)–c(sp2), c(sp2)–n, c(sp3)–n, coupling]
+  "Bioisosteres · sp3":
+    weight: 1.0
+    keywords: [bioisostere, isostere, "bicyclo[1.1.1]pentane", "bicyclo[1.1.1]pentyl", bcp,
+               "bicyclo[2.1.1]hexane", "bicyclo[2.1.1]hexyl", "bicyclo[3.1.1]heptane", bicyclobutane,
+               housane, cubane, azetidine, oxetane, azabicyclo, spirocycl, saturated,
+               sp3-rich, fsp3, three-dimensional, 3d scaffold, skeletal editing, ring expansion,
+               ring contraction, scaffold hop, strained, piperidine, morpholine, pyrrolidine]
+  "Late-stage functionalization":
+    weight: 0.6
+    keywords: [late-stage, late stage, drug-like, drug molecules, pharmaceuticals,
+               c–h functionalization, c-h functionalization, c–h activation, c–h amination]
+
+boost_keywords: [medicinal chemistry, drug discovery, drug-like, pharmaceutical, late-stage,
+                 heteroaryl, heterocycle, scalable, gram-scale, broad scope, functional group tolerance]
+penalty_keywords: [polymer, perovskite, battery, metal–organic framework, metal-organic framework,
+                   covalent organic framework, nanoparticle, photovoltaic, total synthesis, glycan, dna origami]
+
+journals:
+  - {name: "J. Am. Chem. Soc.", abbrev: "JACS", urls: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"]}
+  - {name: "Angew. Chem. Int. Ed.", abbrev: "ACIE", urls: ["https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss"]}
+  - {name: "Nature Chemistry", abbrev: "Nat. Chem.", urls: ["https://www.nature.com/nchem.rss"]}
+  - {name: "Org. Lett.", abbrev: "Org. Lett.", urls: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"]}
+  - {name: "J. Org. Chem.", abbrev: "JOC", urls: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"]}
+  - {name: "ACS Catal.", abbrev: "ACS Catal.", urls: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"]}
+  - {name: "J. Med. Chem.", abbrev: "J. Med. Chem.", urls: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jmcmar", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jmcmar"]}
+  - {name: "ACS Med. Chem. Lett.", abbrev: "ACS Med. Chem. Lett.", urls: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=amclct", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=amclct"]}

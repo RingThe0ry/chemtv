@@ -1,0 +1,73 @@
+name: Paper feed
+
+on:
+  schedule:
+    - cron: "15 10 * * *"   # 2:15 AM Pacific (standard time): fetch journals
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "data/rankings.json"   # Claude's daily ranking lands -> rebuild feed
+      - "config/interests.yml"
+      - "pipeline/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install feedparser pyyaml pillow requests
+
+      - name: Decide whether to re-fetch journals
+        id: mode
+        run: |
+          fetch=true
+          if [ "${{ github.event_name }}" = "push" ]; then
+            changed=$(git diff --name-only HEAD~1 HEAD || true)
+            if [ "$changed" = "data/rankings.json" ]; then fetch=false; fi
+          fi
+          echo "fetch=$fetch" >> "$GITHUB_OUTPUT"
+
+      - name: Fetch journal feeds
+        if: steps.mode.outputs.fetch == 'true'
+        working-directory: pipeline
+        env:
+          CHEMTV_MAILTO: ${{ vars.CHEMTV_MAILTO }}
+        run: |
+          set -o pipefail
+          python fetch.py 2>&1 | tee ../ci-feed.log
+
+      - name: Build feed.json
+        working-directory: pipeline
+        run: |
+          set -o pipefail
+          python build_feed.py 2>&1 | tee -a ../ci-feed.log
+
+      - name: Commit
+        if: always()
+        run: |
+          mkdir -p ci && cp ci-feed.log ci/feed.log 2>/dev/null || true
+          git config user.name "chemtv-bot"
+          git config user.email "chemtv-bot@users.noreply.github.com"
+          git add data feed ci
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "feed: $(date -u +%F) update [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
