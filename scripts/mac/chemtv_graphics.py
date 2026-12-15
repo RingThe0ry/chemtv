@@ -65,68 +65,54 @@ on run argv
   tell application "Google Chrome" to close (window id ((item 1 of argv) as integer))
 end run'''
 
-START_JS = r"""
+LIST_JS = r"""
 (function () {
   if (/just a moment|attention required|verify you are human/i.test(document.title)) return 'challenge';
-  if (window.__ct) return 'started';
-  var src = __KNOWN__;
-  if (!src) {
-    var imgs = Array.prototype.slice.call(document.images);
-    var pick = imgs.find(function (i) {
-      var s = i.currentSrc || i.src || '', a = i.alt || '';
-      return /asset\/images\/(large|medium)|-gra-0001|graphical/i.test(s) ||
-             /abstract image|toc graphic|graphical abstract/i.test(a);
-    });
-    if (pick) src = pick.currentSrc || pick.src;
-    if (!src) {
-      var m = document.querySelector('meta[property="og:image"]');
-      if (m && m.content && !/cover|logo|default|placeholder/i.test(m.content)) src = m.content;
-    }
-  }
-  if (!src) return document.readyState === 'complete' ? 'none' : 'loading';
-  var urls = [src];
-  if (/\/medium\//.test(src)) urls.unshift(src.replace('/medium/', '/large/'));
-  var errors = [];
-  function fromImg(img) {
-    // The page already shows the graphic; copy its pixels (same-origin, so no network needed).
-    var c = document.createElement('canvas');
-    c.width = img.naturalWidth; c.height = img.naturalHeight;
-    var g = c.getContext('2d');
-    g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
-    g.drawImage(img, 0, 0);
-    return c.toDataURL('image/png');
-  }
-  window.__ct = { state: 'busy' };
-  (async function () {
-    for (const u of urls) {
-      try {
-        const r = await fetch(u, { credentials: 'include' });
-        if (!r.ok) { errors.push('HTTP ' + r.status + ' ' + u); continue; }
-        const b = await r.blob();
-        if (b.type && !/^image\//.test(b.type)) { errors.push('type ' + b.type + ' ' + u); continue; }
-        const d = await new Promise(function (res) {
-          const fr = new FileReader(); fr.onload = function () { res(fr.result); }; fr.readAsDataURL(b);
-        });
-        window.__ct = { state: 'done', data: d, src: u };
-        return;
-      } catch (e) { errors.push(String(e) + ' ' + u); }
-    }
-    try {
-      var el = Array.prototype.slice.call(document.images).find(function (i) {
-        return (i.currentSrc || i.src) === src && i.complete && i.naturalWidth > 0;
-      });
-      if (!el) {
-        el = new Image(); el.src = src;
-        await new Promise(function (res, rej) { el.onload = res; el.onerror = function () { rej('img load error'); }; });
-      }
-      window.__ct = { state: 'done', data: fromImg(el), src: src };
-      return;
-    } catch (e) { errors.push('canvas: ' + String(e)); }
-    window.__ct = { state: 'fail', why: errors.join(' | ').slice(0, 300) };
-  })();
-  return 'started';
+  if (document.readyState !== 'complete') return 'loading';
+  return JSON.stringify(Array.prototype.slice.call(document.images).map(function (i) {
+    var box = i.closest('figure, section, [class*="abstract"], [class*="Abstract"]');
+    return { s: i.currentSrc || i.src || '', a: i.alt || '', w: i.naturalWidth, h: i.naturalHeight,
+             c: (i.className || '') + ' ' + (box ? (box.className || '') + ' ' + (box.id || '') : '') };
+  }));
 })();
 """
+
+# Opened as a top-level page, an image is same-origin, so its pixels can be copied.
+COPY_JS = r"""
+(function () {
+  var i = document.images[0];
+  if (!i || !i.complete || !i.naturalWidth) return '';
+  var c = document.createElement('canvas');
+  c.width = i.naturalWidth; c.height = i.naturalHeight;
+  var g = c.getContext('2d');
+  g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+  g.drawImage(i, 0, 0);
+  return c.toDataURL('image/png');
+})();
+"""
+
+SKIP = re.compile(r"SiteBuilderAssets|cover|logo|icon|banner|badge|avatar|orcid|altmetric|crossmark|\.svg|"
+                  r"pixel|spacer|ad[sx]?/|advert|journal-image|social", re.I)
+
+
+def choose(images):
+    best, best_score = None, 0
+    for im in images:
+        src = im.get("s", "")
+        if not src.startswith("http") or SKIP.search(src):
+            continue
+        w, h = im.get("w") or 0, im.get("h") or 0
+        if w < 250 or h < 100:
+            continue
+        ctx = (im.get("a", "") + " " + im.get("c", "")).lower()
+        score = 1 + min(w * h / 2e5, 3)
+        if re.search(r"abstract|toc|graphic", ctx):
+            score += 6
+        if re.search(r"content_public|asset/images|-gra-|/fig|graphical", src, re.I):
+            score += 3
+        if score > best_score:
+            best, best_score = src, score
+    return best
 
 
 def slug(doi):
@@ -142,38 +128,39 @@ def article_url(p):
     return f"https://doi.org/{doi}"
 
 
+def js(win, code):
+    try:
+        return osa(EXEC_JS, win, code)
+    except RuntimeError as e:
+        if "Apple Events" in str(e) or "JavaScript" in str(e):
+            log("Chrome blocks JavaScript from Apple Events. Turn on Chrome > View > Developer > "
+                "Allow JavaScript from Apple Events, then run again.")
+            sys.exit(2)
+        return "error"
+
+
 def grab(win, p):
-    osa(SET_URL, win, article_url(p))
-    known = json.dumps(p.get("image_remote") or "")
-    js = START_JS.replace("__KNOWN__", known)
-    deadline = time.time() + 45
-    state = ""
-    while time.time() < deadline:
-        time.sleep(2)
-        try:
-            state = osa(EXEC_JS, win, js)
-        except RuntimeError as e:
-            if "Apple Events" in str(e) or "JavaScript" in str(e):
-                log("Chrome blocks JavaScript from Apple Events. Turn on Chrome > View > Developer > "
-                    "Allow JavaScript from Apple Events, then run again.")
-                sys.exit(2)
-            state = "error"
-            continue
-        if state in ("started",):
-            break
-        if state == "none" and time.time() > deadline - 30:
+    src = p.get("image_remote")
+    if not src:
+        osa(SET_URL, win, article_url(p))
+        deadline, res = time.time() + 45, ""
+        while time.time() < deadline:
+            time.sleep(2)
+            res = js(win, LIST_JS)
+            if res.startswith("["):
+                break
+        if not res.startswith("["):
+            return None, f"page never loaded ({res})"
+        src = choose(json.loads(res))
+        if not src:
             return None, "no graphic found on page"
-    if state != "started":
-        return None, f"page state {state!r}"
+    osa(SET_URL, win, src)
     for _ in range(20):
-        time.sleep(1)
-        st = osa(EXEC_JS, win, "window.__ct ? window.__ct.state : 'none'")
-        if st == "done":
-            data = osa(EXEC_JS, win, "window.__ct.data")
-            return base64.b64decode(data.split(",", 1)[1]), "ok"
-        if st == "fail":
-            return None, "image fetch refused: " + osa(EXEC_JS, win, "window.__ct.why || ''")
-    return None, "image fetch timed out"
+        time.sleep(1.5)
+        data = js(win, COPY_JS)
+        if data.startswith("data:image"):
+            return base64.b64decode(data.split(",", 1)[1]), "ok " + src[:90]
+    return None, "image would not load: " + src[:120]
 
 
 def main():
@@ -211,7 +198,7 @@ def main():
                 log(f"  -  {p['doi']}: could not convert image")
                 continue
             added.append(out)
-            log(f"  ok {p['doi']} ({out.stat().st_size // 1024} KB)")
+            log(f"  ok {p['doi']} ({out.stat().st_size // 1024} KB)  {why[3:]}")
     finally:
         try:
             osa(CLOSE, win)
