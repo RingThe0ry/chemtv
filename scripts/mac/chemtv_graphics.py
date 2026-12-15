@@ -66,6 +66,7 @@ LIST_JS = r"""
 (function () {
   if (/just a moment|attention required|verify you are human/i.test(document.title)) return 'challenge';
   if (document.readyState !== 'complete') return 'loading';
+  window.scrollTo(0, Math.min(document.body.scrollHeight, 1200));  // wake lazy-loaded figures
   return JSON.stringify(Array.prototype.slice.call(document.images).map(function (i) {
     var box = i.closest('figure, section, [class*="abstract"], [class*="Abstract"]');
     var lazy = i.getAttribute('data-src') || i.getAttribute('data-original') || i.getAttribute('data-lazy-src') || '';
@@ -145,20 +146,26 @@ def grab(win, p):
     src = p.get("image_remote")
     if not src:
         osa(SET_URL, win, article_url(p))
-        deadline, res = time.time() + 45, ""
+        # Keep looking until the abstract graphic shows up; ACS fills it in after the page "loads".
+        deadline, res, images, loaded_at = time.time() + 45, "", [], None
         while time.time() < deadline:
-            time.sleep(2)
+            time.sleep(1.5)
             res = js(win, LIST_JS)
-            if res.startswith("["):
+            if not res.startswith("["):
+                continue
+            images = json.loads(res)
+            src = choose(images)
+            if src:
                 break
-        if not res.startswith("["):
-            return None, f"page never loaded ({res})"
-        images = json.loads(res)
-        src = choose(images)
+            loaded_at = loaded_at or time.time()
+            if time.time() - loaded_at > 15:
+                break
         if not src:
-            seen = "; ".join(f"{im['s'].split('?')[0][-60:]} {im['w']}x{im['h']} alt={im['a'][:20]!r} cls={im['c'][:40]!r}"
-                             for im in images if im.get("s"))[:900]
-            return None, f"no graphic found among {len(images)} images: {seen}"
+            if not res.startswith("["):
+                return None, f"page never loaded ({res})"
+            real = [im for im in images if (im.get("w") or 0) > 2 and "adroll" not in im.get("s", "")]
+            seen = "; ".join(f"{im['s'].split('?')[0][-50:]} {im['w']}x{im['h']}" for im in real)[:300]
+            return None, f"no graphic after 15 s ({len(real)} real images: {seen})"
     osa(SET_URL, win, src)
     for _ in range(20):
         time.sleep(1.5)
