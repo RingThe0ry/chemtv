@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:52:37+00:00",
+ "generated_at": "2026-12-15T16:18:10+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -16,12 +16,9 @@
    ],
    "lab": "Yu Lab · Peking University",
    "abstract": "Developing methods to synthesize bioisosteres mimicking substituted benzene rings is revolutionizing drug discovery. Many bioisosteres such as bicyclo[1.1.1]pentanes (BCPs) and bicyclo[2.1.1]hexanes (BCHs) have been developed, but methods to synthesize these bioisosteres are limited. Vinyl bicyclo[1.1.1]pentanes (vinyl BCPs) and vinyl bicyclo[2.1.1]hexanones (vinyl BCHones) can be regarded as bioisosteres of di- and trisubstituted benzenes. Although vinyl BCPs can be readily synthesized, the synthesis of vinyl BCHones remains challenging. We therefore proposed a skeletal editing strategy to convert vinyl BCPs into vinyl BCHones via a Rh-catalyzed [4 + 1] reaction of vinyl BCPs with CO. The key to the success of this skeletal editing is that the vinyl group in vinyl BCPs facilitates C–C cleavage of the four-membered ring in the BCP moiety, thereby enabling carbonyl insertion. This reaction has a broad scope, and many functionalized BCHones can be reached. The mechanism of this [4 + 1] reaction has been investigated by DFT calculations.",
-   "image": null,
+   "image": "img/10-1021-jacs-6c14586.png",
    "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
-   ],
+   "image_rss": [],
    "topics": [
     "Bioisosteres · sp3"
    ],
