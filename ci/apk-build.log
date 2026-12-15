@@ -1,4 +1,4 @@
-outcome: success  sha: 5a8cc21  run: 3
+outcome: success  release: skipped  sha: 59ca206  run: 4
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 > Task :preBuild UP-TO-DATE
@@ -12,8 +12,8 @@ Daemon will be stopped at the end of the build
 > Task :buildKotlinToolingMetadata
 > Task :checkKotlinGradlePluginConfigurationErrors
 > Task :generateReleaseBuildConfig
-> Task :generateReleaseResValues
 > Task :checkReleaseAarMetadata
+> Task :generateReleaseResValues
 > Task :mapReleaseSourceSetPaths
 > Task :generateReleaseResources
 > Task :packageReleaseResources
@@ -23,23 +23,23 @@ Daemon will be stopped at the end of the build
 > Task :parseReleaseLocalResources
 > Task :processReleaseMainManifest
 > Task :processReleaseManifest
+> Task :processReleaseManifestForPackage
 > Task :javaPreCompileRelease
 > Task :desugarReleaseFileDependencies
 > Task :mergeReleaseStartupProfile
-> Task :processReleaseManifestForPackage
 > Task :mergeReleaseArtProfile
 > Task :mergeReleaseShaders
 > Task :compileReleaseShaders NO-SOURCE
 > Task :generateReleaseAssets UP-TO-DATE
 > Task :mergeReleaseAssets
-> Task :extractReleaseVersionControlInfo
-> Task :compressReleaseAssets
 > Task :processReleaseResources
+> Task :compressReleaseAssets
+> Task :extractReleaseVersionControlInfo
 > Task :collectReleaseDependencies
+> Task :optimizeReleaseResources
 > Task :sdkReleaseDependencyData
 > Task :validateSigningRelease
 > Task :writeReleaseAppMetadata
-> Task :optimizeReleaseResources
 > Task :writeReleaseSigningConfigVersions
 > Task :mergeExtDexRelease
 > Task :compileReleaseKotlin
@@ -53,7 +53,7 @@ Daemon will be stopped at the end of the build
 > Task :packageRelease
 > Task :createReleaseApkListingFileRedirect
 > Task :assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797317859090.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797318361507.json
 
-BUILD SUCCESSFUL in 30s
+BUILD SUCCESSFUL in 22s
 43 actionable tasks: 43 executed
