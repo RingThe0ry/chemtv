@@ -86,22 +86,43 @@ START_JS = r"""
   if (!src) return document.readyState === 'complete' ? 'none' : 'loading';
   var urls = [src];
   if (/\/medium\//.test(src)) urls.unshift(src.replace('/medium/', '/large/'));
+  var errors = [];
+  function fromImg(img) {
+    // The page already shows the graphic; copy its pixels (same-origin, so no network needed).
+    var c = document.createElement('canvas');
+    c.width = img.naturalWidth; c.height = img.naturalHeight;
+    var g = c.getContext('2d');
+    g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+    g.drawImage(img, 0, 0);
+    return c.toDataURL('image/png');
+  }
   window.__ct = { state: 'busy' };
   (async function () {
     for (const u of urls) {
       try {
         const r = await fetch(u, { credentials: 'include' });
-        if (!r.ok) continue;
+        if (!r.ok) { errors.push('HTTP ' + r.status + ' ' + u); continue; }
         const b = await r.blob();
-        if (b.type && !/^image\//.test(b.type)) continue;
+        if (b.type && !/^image\//.test(b.type)) { errors.push('type ' + b.type + ' ' + u); continue; }
         const d = await new Promise(function (res) {
           const fr = new FileReader(); fr.onload = function () { res(fr.result); }; fr.readAsDataURL(b);
         });
         window.__ct = { state: 'done', data: d, src: u };
         return;
-      } catch (e) {}
+      } catch (e) { errors.push(String(e) + ' ' + u); }
     }
-    window.__ct = { state: 'fail', src: src };
+    try {
+      var el = Array.prototype.slice.call(document.images).find(function (i) {
+        return (i.currentSrc || i.src) === src && i.complete && i.naturalWidth > 0;
+      });
+      if (!el) {
+        el = new Image(); el.src = src;
+        await new Promise(function (res, rej) { el.onload = res; el.onerror = function () { rej('img load error'); }; });
+      }
+      window.__ct = { state: 'done', data: fromImg(el), src: src };
+      return;
+    } catch (e) { errors.push('canvas: ' + String(e)); }
+    window.__ct = { state: 'fail', why: errors.join(' | ').slice(0, 300) };
   })();
   return 'started';
 })();
@@ -151,7 +172,7 @@ def grab(win, p):
             data = osa(EXEC_JS, win, "window.__ct.data")
             return base64.b64decode(data.split(",", 1)[1]), "ok"
         if st == "fail":
-            return None, "image fetch refused"
+            return None, "image fetch refused: " + osa(EXEC_JS, win, "window.__ct.why || ''")
     return None, "image fetch timed out"
 
 
