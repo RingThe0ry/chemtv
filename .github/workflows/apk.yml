@@ -55,7 +55,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp app/build/outputs/apk/release/app-release.apk chemtv.apk
+          ls app/build/outputs/apk/release/ | tee -a build.log
+          cp "$(ls app/build/outputs/apk/release/*.apk | head -1)" chemtv.apk
           ls -la chemtv.apk | tee -a build.log
           gh release delete latest --yes --cleanup-tag -R "$GITHUB_REPOSITORY" 2>&1 | tee -a build.log || true
 
