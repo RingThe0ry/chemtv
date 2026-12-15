@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:02:07+00:00",
+ "generated_at": "2026-12-15T07:52:37+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -112,12 +112,9 @@
    ],
    "lab": "Diao Lab · New York University",
    "abstract": "Nickel-catalyzed Miyaura borylation of heteroaromatic substrates, such as pyridines, remains challenging due to catalyst poisoning by substrate coordination and a limited understanding of the mechanistic basis for transmetalation. We report that the ProPhos ligand, 3-(diphenylphosphino)propan-1-ol, enables the nickel-catalyzed Miyaura borylation of heteroaromatic (pseudo)halides at rates 10 times faster than those of previously identified state-of-the-art catalysts. Mechanistic studies support a “boronate pathway” in which coordination of the ProPhos hydroxyl group to the diboron reagent precedes intramolecular halide displacement as the turnover-limiting step, a mechanism distinct from the “nickel-alkoxide pathway” operative in (ProPhos)Ni-promoted Suzuki−Miyaura coupling. This difference is attributed to the use of an organic base under homogeneous, single-phase conditions, which facilitates pre-association of ProPhos with the diboron reagent. A telescoped one-pot Miyaura borylation−Suzuki-Miyaura coupling sequence was successful, employing a (ProPhos)Ni catalyst without the need for catalyst recharge between the two steps, providing bi(hetero)aryl products from two (hetero)aryl halide electrophiles. The method accommodates a broad range of heteroaromatic substrates, including pharmaceutically relevant scaffolds.",
-   "image": null,
+   "image": "img/10-1021-acscatal-6c09390.png",
    "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"
-   ],
+   "image_rss": [],
    "topics": [
     "Cross-coupling · C–N"
    ],
@@ -232,12 +229,9 @@
    ],
    "lab": "Chirik Lab · Princeton University",
    "abstract": "The C(sp2)–C(sp3) Suzuki–Miyaura cross-coupling of arylboroxine nucleophiles with alkyl halide electrophiles using phenoxy(imine) cobalt(II) precatalysts is described. The method leverages the facile dehydration of arylboronic acids to boroxines upon exposure to vacuum to expand the compatible substrate pool of nucleophilic partners for (FI)Co-mediated C(sp2)–C(sp3) Suzuki-Miyaura coupling (SMC). The one-pot method involved generation of KOMe•B(OiPr)3 as a single-component base–borate adduct to facilitate transmetalation of the nucleophile onto the cobalt. The optimized reaction conditions employed 2.5 mol % of (MeFI)cobalt(II) bromide precatalyst and were conducted at 40 °C, a lower barrier for product formation than previously reported cobalt-catalyzed methods. Monitoring the reaction of KOMe•B(OiPr)3 with 4-fluorophenylboroxine by 1H and 19F NMR spectroscopies established formation of a mixture of several activated potassium arylboronate species by transesterification that were more reactive toward transmetalation to the (MeFI)cobalt(II) center than protected neopentyl glycol boronate esters. Evaluation of reaction time courses with 4-fluorophenylboroxine and KOMe•B(OiPr)3 established increased rates of product formation and diminished rates of protodeboronation when compared to cross-coupling of the neopentyl glycol ester of 4-fluorophenyl boronic acid activated by KOMe.",
-   "image": null,
+   "image": "img/10-1021-acscatal-6c06521.png",
    "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"
-   ],
+   "image_rss": [],
    "topics": [
     "Cross-coupling · C–N"
    ],
@@ -299,8 +293,8 @@
    ],
    "lab": "Xiong Lab · Xiamen University",
    "abstract": "The green and facile protocol for the tunable transformation of alicyclic amines is meaningful due to the immense importance of the functionalized azaheterocycles in pharmaceuticals. In this work, electrochemically selective synthesis of α‐cyano amines and cyclic amidines from the reaction of saturated cyclic amines with TMSN3 is developed. Using thiomorpholines as amine substrates, the regioselective cleavage of C(sp3)─S bond, followed by recombination and cyanation, enables the construction of α‐cyano thiazolidines via a ring contraction process. In the presence of sodium sulfinate, alicyclic amines undergo cycloaddition, N2 extrusion, hydride transfer, and sulfonylation to give sulfonyl amidines. Notable features of the methods developed herein include simple and broad tertiary/secondary cyclic amine substrates, diverse novel transformations, catalyst‐free and external oxidant‐free conditions. Importantly, these reaction systems are amenable to the late‐stage functionalization of complex targets containing basic N‐heterocyclic moieties that are prevalent in medicinally active agents. In addition, electrolysis of the N‐aryl sulfonyl amidine triggers further cleavage of the N─S bond and coupling of C(sp2)─N bond to provide fused amines",
-   "image": null,
-   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/c335c26f-021e-494b-9a73-7c234377dc3e/anie75570-gra-0001-m.png",
+   "image": "img/10-1002-anie-9274948.png",
+   "image_remote": null,
    "image_rss": [],
    "topics": [
     "Bioisosteres · sp3",
@@ -353,8 +347,8 @@
    ],
    "lab": "Ngai Lab · Purdue University West Lafayette",
    "abstract": "Nitrogen‐containing molecules are ubiquitous in pharmaceuticals, agrochemicals, and functional materials, making the development of efficient C─N bond‐forming reactions a central goal in synthesis. Cobalt‐catalyzed metal–hydride hydrogen atom transfer (Co─H/MHAT) has emerged as a powerful platform for alkene hydroamination by enabling the controlled generation of carbon‐centered radicals under mild and near‐neutral conditions. This review summarizes the development of Co–MHAT‐enabled C─N bond formation from its origins to recent advances, tracing all transformations to a common Co─H‐initiated radical/organocobalt branch point. Across both reductive Co/photoredox and oxidative Co–MHAT manifolds, a common Co─H‐initiated step generates a shared radical/organocobalt intermediate that can be directed into distinct pathways, including radical–radical coupling (RRC), radical–polar crossover (RPC), and radical ligand transfer (RLT). These complementary reactivity modes enable amination at sterically hindered and electronically unbiased sites. Collectively, Co–MHAT catalysis offers a versatile and conceptually distinct strategy for selective C─N bond construction",
-   "image": null,
-   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/8de7417d-bb61-4ab3-81c2-a8a6a2ed35a3/anie74763-gra-0001-m.png",
+   "image": "img/10-1002-anie-3165931.png",
+   "image_remote": null,
    "image_rss": [],
    "topics": [
     "Cross-coupling · C–N"
@@ -445,12 +439,9 @@
    ],
    "lab": "Yan Lab · Nanjing University",
    "abstract": "Tertiary amines are pervasive in drug molecules and biologically active frameworks, rendering the development of late-stage functionalization methods for this privileged structural motif of high synthetic significance. However, direct transformations that convert ubiquitous tertiary amine C–N bonds to B–N linkages remain elusive. Herein, we report a photoinduced C–N to B–N swap reaction that enables late-stage carboranylation of tertiary amines. The transformation proceeds via an electron donor–acceptor (EDA) complex formed between an acridinium photocatalyst and the nido-carborane substrate, triggering selective B–H bond activation. Coupled with photoinduced C–N bond scission, this process enables site-specific B–N bond formation with exclusive regioselectivity. Operating under mild, metal-free conditions with air as an oxidant, this protocol affords a diverse library of carborane-substituted tertiary amines in high yields. The strategy is readily applicable to drug molecules bearing tertiary amine motifs, enabling one-step construction of carborane-based drug candidates. To showcase synthetic utility, we have leveraged this methodology to construct new boron carriers for boron neutron capture therapy (BNCT) featuring aggregation-induced emission (AIE) properties. This work has established a novel reaction mode of B–H activation, providing a modular entry to boron-enriched amine scaffolds with broad potential in drug discovery and materials design.",
-   "image": null,
+   "image": "img/10-1021-jacs-6c23398.png",
    "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
-   ],
+   "image_rss": [],
    "topics": [
     "Late-stage functionalization"
    ],
@@ -474,12 +465,9 @@
    ],
    "lab": "Gianetti Lab · University of Arizona",
    "abstract": "Long-wavelength photoredox catalysis is constrained by the reduced excited-state redox power available at lower photon energies. Here, we report fluorinated azadioxotriangulenium (2FADOTA+) photocatalysts that combine orange-light absorption with strong excited-state oxidizing power (E*red = +1.76 to +1.89 V vs SCE). These catalysts enable furan-to-pyrrole skeletal editing under 595-nm irradiation across diverse furans and nitrogen nucleophiles, including amino acid esters and complex amines. The reaction is scalable to gram quantities, and Stern–Volmer studies support reductive quenching by the furan substrate. These results establish fluorination as a strategy for expanding long-wavelength organic photoredox catalysis.",
-   "image": null,
+   "image": "img/10-1021-acscatal-6c07634.png",
    "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"
-   ],
+   "image_rss": [],
    "topics": [
     "Bioisosteres · sp3"
    ],
@@ -593,12 +581,9 @@
    ],
    "lab": "Watson Lab · University of Delaware",
    "abstract": "Due to the importance of multi-substituted pyrrolidines and piperidines in bioactive scaffolds, efficient methods for their preparation are needed. We have developed a diastereoselective copper-catalyzed alkynylation of cyclic β-(halo)iminium ions, formed in situ from hemiaminals, to deliver trans-difunctionalized products. β-(Halo)aminal substrates are readily prepared via facile halogenation of cyclic enamine precursors, allowing an efficient route from dihydropyrrolidines and dihydropiperidines to highly functionalized heterocycles. Pyrrolidine and piperidine derivatives with β-bromide, chloride, and fluoride substituents can be prepared with high diastereoselectivity and good functional group tolerance. In addition, high diastereoselectivities are also observed when the halogenation step is replaced by an oxygenation.",
-   "image": null,
+   "image": "img/10-1021-acs-joc-6c02513.png",
    "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
-   ],
+   "image_rss": [],
    "topics": [
     "Bioisosteres · sp3"
    ],
@@ -652,12 +637,9 @@
    ],
    "lab": "Neufeldt Lab · Montana State University",
    "abstract": "Pd-catalyzed Suzuki-Miyaura reactions of bromoaryl triflates can result in selectivity contrary to that of other classes of cross-couplings and of stoichiometric oxidative addition reactions. The anomalous behavior of Suzuki-Miyaura reactions does not fit neatly into the generally accepted mechanism for Pd-catalyzed cross-couplings, in which the nucleophilic coupling partner should not be involved in the oxidative addition step. Here, we reconcile these selectivity differences within the classic cross-coupling mechanism through a series of experiments and computations. We find that, for nearly all bisphosphines examined, the Suzuki-Miyaura reaction’s selectivity diverges from the Kumada coupling under comparable conditions, and this divergence can be attributed at least partially to the formation of bisphosphine mono-oxides under Suzuki-Miyaura conditions. In some cases, the bisphosphine mono-oxide chelates to Pd during oxidative addition, and differences between the bite angles of the bisphosphine and the corresponding mono-oxide account for the anomalous selectivity. In other cases, the selectivity in the Suzuki-Miyaura reaction most likely arises from the high activity of phosphine-ligand-free Pd. Bisphosphine mono-oxides formed in situ may stabilize a reservoir for the “ligand-free” active Pd species. This work demonstrates that bisphosphine oxidation under Suzuki-Miyaura conditions may be more common than was previously appreciated, and it can have significant ramifications on the selectivity of this reaction and the nature of the active catalytic species.",
-   "image": null,
+   "image": "img/10-1021-jacs-6c16859.png",
    "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
-   ],
+   "image_rss": [],
    "topics": [
     "Cross-coupling · C–N"
    ],
@@ -808,12 +790,9 @@
    ],
    "lab": "Noda Lab",
    "abstract": "Aromatic ipso-substitution is a mechanistically distinct yet largely unexplored mode of nitrene reactivity. Herein, we show that alkyl nitrenes generated from isoxazolidin-5-ones can be diverted from intramolecular C(sp2)–H amination to electrophilic aromatic ipso amination through the combination of copper catalysis, substrate electronics, and the solvent HFIP. Whereas rhodium catalysis selectively furnishes C–H amination products, copper catalysis enables ipso-substitution of fluoro- and alkoxy-substituted arenes. Mechanistic experiments suggest that HFIP serves as a formal hydrogen source.",
-   "image": null,
+   "image": "img/10-1021-acs-orglett-6c04281.png",
    "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"
-   ],
+   "image_rss": [],
    "topics": [
     "Cross-coupling · C–N"
    ],
