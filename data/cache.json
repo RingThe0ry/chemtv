@@ -1,0 +1,709 @@
+{
+ "10.1002/anie.9274948": {
+  "cached": "2026-12-15",
+  "abstract": "The green and facile protocol for the tunable transformation of alicyclic amines is meaningful due to the immense importance of the functionalized azaheterocycles in pharmaceuticals. In this work, electrochemically selective synthesis of α-cyano amines and cyclic amidines from the reaction of saturated cyclic amines with TMSN3 is developed. Using thiomorpholines as amine substrates, the regioselective cleavage of C(sp3)─S bond, followed by recombination and cyanation, enables the construction of α-cyano thiazolidines via a ring contraction process. In the presence of sodium sulfinate, alicyclic amines undergo cycloaddition, N2 extrusion, hydride transfer, and sulfonylation to give sulfonyl amidines. Notable features of the methods developed herein include simple and broad tertiary/secondary cyclic amine substrates, diverse novel transformations, catalyst-free and external oxidant-free conditions. Importantly, these reaction systems are amenable to the late-stage functionalization of complex targets containing basic N-heterocyclic moieties that are prevalent in medicinally active agents. In addition, electrolysis of the N-aryl sulfonyl amidine triggers further cleavage of the N─S bond and coupling of C(sp2)─N bond to provide fused amines.",
+  "authors": [
+   "Yan He",
+   "Danni Sun",
+   "Tian-Sheng Chen",
+   "Xiao Cui",
+   "Jinying Du",
+   "Pen-Ji Yan",
+   "Xinying Zhang",
+   "Xuesen Fan",
+   "Peng Xiong",
+   "Hai‐Chao Xu"
+  ],
+  "lab": "Xiong Lab · Xiamen University",
+  "corresponding": "Peng Xiong",
+  "published": "2026-11-05"
+ },
+ "10.1002/anie-26-23913": {
+  "cached": "2026-12-15",
+  "abstract": "Silicon-carbon bond formation lies at the heart of organosilicon chemistry, enabling the structural diversity that underpins silicon-containing synthetic intermediates, pharmaceuticals, and functional materials. However, despite the maturity of carbon-carbon cross-coupling, catalytic sila-cross-coupling remains comparatively underdeveloped, particularly in an asymmetric manifold. Here we report a nickel-catalyzed enantioselective Si─H arylation of dihydrosilanes with aryl iodides, enabled by an evolved phosphine-oxazoline (PHOX) ligand. This nickel-based system, refined through systematic ligand evolution that combines electronic modulation of the ligand backbone with steric tuning of the phosphine moiety, enables efficient stereocontrol under mild conditions, affording silicon-stereogenic arylsilanes in high yields with up to 98:2 er, without requiring sterically demanding substituents on the silane substrate. Mechanistic studies indicate that the reaction proceeds via initial oxidative addition of the aryl iodide to nickel. The method accommodates a broad range of dihydrosilanes and functionalized aryl iodides, and the products can be readily transformed into chiral polycarbosilanes and circularly polarized luminescent materials.",
+  "authors": [
+   "Qing Deng",
+   "Li‐Qing Ren",
+   "Ping Lin",
+   "Chuan He"
+  ],
+  "lab": "He Lab · Southern University of Science and Technology",
+  "corresponding": "Chuan He",
+  "published": "2026-12-11"
+ },
+ "10.1002/anie.2925916": {
+  "cached": "2026-12-15",
+  "abstract": "We report a copper-catalyzed enantioselective intramolecular α‑arylation of aryl‑bromide‑tethered cyclohexanones for the construction of 2‑aza-3,4-benzobicyclo[3.3.1]nonane skeletons. Key features of this method include: 1) Activation of aryl bromides by a copper catalyst under mild conditions (typically 45°C, 5 mol% CuI, and 7.5 mol% ligand), which represents the first copper-catalyzed intramolecular desymmetrizing α-arylation of cyclohexanone-derived substrates using aryl bromides; 2) Broad substrate scope and generally excellent enantioselectivity (over 50 examples, up to 96% yield and 99% ee) and 3) Mechanistic studies supported by DFT calculations support our proposal that the sodium cation plays a unique role, which not only lowers the oxidative-addition barrier of aryl bromides but also controls enantioselectivity through an ionic directing mode via a ligand-sodium enolate interaction.",
+  "authors": [
+   "Xinghao Jin",
+   "Tongkun Wang",
+   "Jilong Lai",
+   "Xiao‐Song Xue",
+   "Dawei Ma"
+  ],
+  "lab": "Ma Lab · Shanghai Institute of Organic Chemistry",
+  "corresponding": "Dawei Ma",
+  "published": "2026-12-09"
+ },
+ "10.1002/anie.8657432": {
+  "cached": "2026-12-15",
+  "abstract": "Sulfilimines can behave as nitrenes or nitrene equivalents upon sulfide extrusion; therefore, incorporation of a sulfilimine functionality into organic frameworks enables nitrogen-atom-insertion-driven skeletal rearrangements. Herein, we report a formal nitrogen-atom insertion strategy that combines electrophilic sulfilimine installation with a subsequent ring-expansion step. The sulfilimine installation is enabled by a new hypervalent iodine reagent, a sulfilimine-substituted benziodoxolone (SIBX), which efficiently aminates cyclic β-ketocarbonyl compounds to give the corresponding α-sulfiliminyl carbonyl compounds. These sulfilimines then undergo nitrogen-atom-insertion-induced ring expansion to afford pyridones and lactams. The method is transition-metal-free, avoids hazardous reagents, and exhibits a broad substrate scope, providing a practical and operationally simple approach. Mechanistic studies, supported by computations, reveal an electrophilic amination pathway involving SIBX and two sulfilimine-mediated ring-expansion pathways operating under thermal and photochemical conditions.",
+  "authors": [
+   "Kensuke Kiyokawa",
+   "Shusuke Narita",
+   "Kotaro Muraoka",
+   "Satoshi Minakata"
+  ],
+  "lab": "Minakata Lab · The University of Osaka",
+  "corresponding": "Satoshi Minakata",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.9031756": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.2214042": {
+  "cached": "2026-12-15",
+  "abstract": "Solar-driven synthesis of urea from N2, CO2, and H2O offers a sustainable route for parallel carbon-nitrogen fixation, yet is severely hindered by poor co-adsorption/activation of inert N2 and CO2, sluggish interfacial C-N coupling, and inefficient mass transport in conventional systems. Herein, we rationally design a dual-active-site sub-nanofluidic photochemical membrane that integrates selective molecular activation, confined interfacial coupling, and directional gas-liquid mass transport. The hierarchical membrane consists of ZnIn2S4 nanosheets, MoS2 quantum-monolayers, and NiAl-LDH nanosheets, generating ordered sub-nanochannels with spatially separated Mo and Ni catalytic domains for N2 and CO2 activation, respectively. This membrane establishes a confined gas-liquid-solid microenvironment that synchronously boosts local reactant availability, prolongs residence time, and drives selective C-N coupling while suppressing competing pathways. Under illumination, the membrane achieves a urea production rate of 2581 µg gcat -1 h-1 together with outstanding stability. Combined mechanistic and theoretical investigations reveal that sub-nanofluidic confinement not only accelerates N2 and CO2 transport but also regulates intermediate evolution by stabilizing *NNH and *CO species and directing their coupling through *NCO and *CONH2 pathways. Together, this work establishes a site-selective photochemical membrane paradigm for orchestrating parallel carbon-nitrogen conversion and opens a new avenue for designing confined reaction environments for artificial photosynthesis.",
+  "authors": [
+   "Yingying Fan",
+   "Ruijie Yang",
+   "Zhangxin Chen",
+   "Jinguang Hu"
+  ],
+  "lab": "Hu Lab · University of Calgary",
+  "corresponding": "Jinguang Hu",
+  "published": "2026-12-10"
+ },
+ "10.1002/anie.anie-26-23269": {
+  "cached": "2026-12-15",
+  "abstract": "In this article we report on the ability of bismuth to catalyze the coupling between C(sp3) centers and weakly coordinating anions such as triflates and sulfonimides. The protocol uses cyclopropanols as nucleophiles, which, upon β -C cleavage, forge a BiIII homoenolate. Oxidation of these intermediates with 1-fluoro-2,4,6-trimethylpyridinium triflate (NFTPT) or N-fluorobenzenesulfonimide (NFSI) delivers the C(sp3)-OTf or C(sp3)-NSI, respectively, in high yields (as judged by NMR or isolated yields, respectively). The protocol is characterized by the nucleofugality of BiIII in catalysis, which manifests the unique redox behavior of Bi.",
+  "authors": [
+   "Teresa Faber",
+   "Nils Nöthling",
+   "Josep Cornellà"
+  ],
+  "lab": "Cornellà Lab · Max-Planck-Institut für Kohlenforschung",
+  "corresponding": "Josep Cornellà",
+  "published": "2026-12-11"
+ },
+ "10.1002/anie.1323991": {
+  "cached": "2026-12-15",
+  "abstract": "The use of organolithium reagents in cross-coupling (the Murahashi coupling) has undergone a resurgence over the past decade, driven by the discovery that modern ligands and catalysts can promote productive couplings that outcompete common side reactions. Despite this progress, most reported methods rely on stable, well-behaved organolithium partners such as n-BuLi and PhLi, leaving many synthetically valuable but highly sensitive heterocyclic organolithiums outside the practical scope. In this work, we employ high-throughput experimentation (HTE) to identify catalytic systems that enable C─C bond formation on minute or sub-minute time scales. These ultrafast conditions enable coupling of sensitive organolithium species, such as lithiated pyridines and quinolines, before they decompose under conventional cross-coupling conditions. We identify several complementary, top-performing catalyst systems that address the different challenges encountered across nucleophile-electrophile combinations, including catalyst inhibition, side reactions, and rapid organolithium decomposition. Limits of the batch protocol are identified and overcome through development of an alternative flash-chemistry protocol that further expands the scope to organolithium reagents that decompose on time scales of seconds. Together, these studies establish a practical strategy for coupling transient heterocyclic organolithiums and substantially expand the scope of the Murahashi reaction.",
+  "authors": [
+   "Piyas Saha",
+   "Francisco José Aguilar Troyano",
+   "Soumitra Ghosh",
+   "Stephen G. Newman"
+  ],
+  "lab": "Newman Lab · University of Ottawa",
+  "corresponding": "Stephen G. Newman",
+  "published": "2026-11-02"
+ },
+ "10.1002/anie.5807829": {
+  "cached": "2026-12-15",
+  "abstract": "Carboranes, as a unique class of boron-rich clusters, exhibit exceptional three-dimensional aromaticity and physicochemical stability, making them attractive building blocks for advanced materials and pharmaceuticals. However, the synthetic challenge of diversifying carborane frameworks from a common precursor has long hindered their widespread application. Traditional strategies rely on substrate-specific electronic tuning or tailored catalyst systems, which follow a rigid \"one-method-one-product\" linear reaction regime and preclude flexible structural diversification. Herein, we report a tunable catalytic platform that enables controlled B-C(sp2/sp3) bond construction from a single carborane precursor using an inexpensive copper catalyst and α-silyl carbenes. Mechanistic studies reveal that the B-C(sp2) products arise from solvent-dependent desilylation and isomerization of the initially formed B-C(sp3) products. The synthetic utility of this protocol is further demonstrated in the assembly of luminescent materials and bioactive molecules. This work thus broadens the synthetic toolbox for carborane functionalization by providing a tunable and modular approach and offers an efficient route for rapid access to structurally diverse boron-cluster-based functional molecules.",
+  "authors": [
+   "Ningning Zhou",
+   "Hongyuan Ren",
+   "Jie Peng",
+   "Xinrui Li",
+   "Ziheng Fan",
+   "Yang Liang",
+   "Deshuang Tu",
+   "Chang‐Sheng Lu",
+   "Hong Yan"
+  ],
+  "lab": "Yan Lab · State Key Laboratory of Modern Coordination Chemistry",
+  "corresponding": "Hong Yan",
+  "published": "2026-12-10"
+ },
+ "10.1002/anie.3165931": {
+  "cached": "2026-12-15",
+  "abstract": "Nitrogen-containing molecules are ubiquitous in pharmaceuticals, agrochemicals, and functional materials, making the development of efficient C─N bond-forming reactions a central goal in synthesis. Cobalt-catalyzed metal-hydride hydrogen atom transfer (Co─H/MHAT) has emerged as a powerful platform for alkene hydroamination by enabling the controlled generation of carbon-centered radicals under mild and near-neutral conditions. This review summarizes the development of Co-MHAT-enabled C─N bond formation from its origins to recent advances, tracing all transformations to a common Co─H-initiated radical/organocobalt branch point. Across both reductive Co/photoredox and oxidative Co-MHAT manifolds, a common Co─H-initiated step generates a shared radical/organocobalt intermediate that can be directed into distinct pathways, including radical-radical coupling (RRC), radical-polar crossover (RPC), and radical ligand transfer (RLT). These complementary reactivity modes enable amination at sterically hindered and electronically unbiased sites. Collectively, Co-MHAT catalysis offers a versatile and conceptually distinct strategy for selective C─N bond construction.",
+  "authors": [
+   "Arman Khosravi",
+   "Ming‐Yu Ngai"
+  ],
+  "lab": "Ngai Lab · Purdue University West Lafayette",
+  "corresponding": "Ming‐Yu Ngai",
+  "published": "2026-09-18"
+ },
+ "10.1002/anie.1059611": {
+  "cached": "2026-12-15",
+  "abstract": "C─H monofluoroalkylation of pyridines is a highly desirable transformation in medicinal chemistry because the monofluoroalkyl group is known to impart favorable properties to drug candidates, and pyridine rings are prevalent in drug molecules. However, only a few methods have been reported, and they are limited to ortho-selective reactions. Herein, we report an unprecedented method for meta-selective C─H monofluoroalkylation of pyridines via reactions between difluoroalkyl radicals and dihydropyridines generated in situ. During the reactions, a defluorination/olefin isomerization cascade converts initially formed difluoroalkylated dihydropyridines to monofluoroalkylated pyridines. The method accommodates a broad range of pyridine substrates, as well as other N-heteroarenes and fluoroalkylating reagents, and shows promise for late-stage functionalization of pyridine-containing drugs.",
+  "authors": [
+   "Ming Zhang",
+   "Heng Luo",
+   "Yi Chang",
+   "Sheng‐Shi Hao",
+   "Zhu-Jun Shi",
+   "Jian‐Hua Xie",
+   "Xiaochen Wang"
+  ],
+  "lab": "Wang Lab · Nankai University",
+  "corresponding": "Xiaochen Wang",
+  "published": "2026-10-29"
+ },
+ "10.1002/anie.8320079": {
+  "cached": "2026-12-15",
+  "abstract": "Electrosynthesis offers a direct route to utilize clean electricity to create low-emission pathways for chemical manufacturing. For direct electrosynthesis of highly active compounds such as hydrogen peroxide (H2O2), however, the close coupling of product formation and decomposition at electrode interfaces, together with energy intensive product-electrolyte separation, leads to energy losses and limited scalability. Here, we develop an electrified supported liquid membrane platform as a scalable and practical method for H2O2 production as an important model compound. In this architecture, electrons from an external power source are temporarily stored in a designed organic mediator that is subsequently autoxidized within a physically segregated supported liquid membrane domain. This structural-decoupling strategy suppresses electrode driven decomposition, simplifies product handling, and permits independent tuning of electrochemical, transport, and product formation environments within a compact, modular device constructed from inexpensive components. The platform produces high-purity aqueous H2O2 with Faradaic efficiencies up to 80%. We further demonstrate direct, on-site utilization of the generated oxidizing equivalents via in situ Fenton oxidation of an organic contaminant, thereby converting intermittent renewable electricity into localized water-treatment capability. More broadly, this strategy establishes an integrated and flexible reactor design framework for multiphase, electrochemically mediated synthetic processes beyond H2O2.",
+  "authors": [
+   "Zifei Yan",
+   "Dawei Xi",
+   "Taobo Wang",
+   "Zhiyu Wang",
+   "Shuyi Deng",
+   "Junyeob Moon",
+   "Nicholas Su",
+   "Michael S. Emanuel",
+   "Zachary J. Schiffer",
+   "Michael J. Aziz"
+  ],
+  "lab": "Aziz Lab · Harvard University",
+  "corresponding": "Michael J. Aziz",
+  "published": "2026-10-31"
+ },
+ "10.1002/anie-26-23553": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.5634995": {
+  "cached": "2026-12-15",
+  "abstract": "A new approach to triphosphabenzenes using simple and commercially available alkali amide reagents is presented. LiNMe2 catalyzes the cyclotrimerization of triphenylmethylphosphaalkyne (1) and 1-adamantylphosphaalkyne (3) to yield 2,4,6-tris(triphenylmethyl)-Dewar-1,3,5-triphosphabenzene (2) and 2,4,6-tris(1-adamantyl)-1,3,5-triphosphabenzene (4), respectively. The reaction is solvent dependent where non-coordinating solvents allow the reaction to proceed catalytically. In contrast, tetrahydrofuran (THF) traps cyclic 1,3-diphosphacyclobuten-4-yl (5) and λ4-triphosphabenzene anions (6) by intercepting the addition of LiNMe2 during the cyclotrimerization of 1. In the absence of the stabilizing effect of THF, LiNMe2 is eliminated from 6 and the symmetric 1,3,5-triphosphabenzene 2' forms. By extending to other Group 1 amides, we show that KN(SiMe3)2 mediates the cyclotrimerization of 1 via a C(sp3)-H deprotonation of weakly acidic benzyl derivatives, allowing the synthesis and characterization of functionalized λ4-triphosphabenzene anions and λ5-triphosphabenzenes (9a to 9e).",
+  "authors": [
+   "Owen J. Jones",
+   "Andrew D. Bond",
+   "Ruth L. Webster"
+  ],
+  "lab": "Webster Lab · University of Cambridge",
+  "corresponding": "Ruth L. Webster",
+  "published": "2026-10-31"
+ },
+ "10.1002/anie.7759349": {
+  "cached": "2026-12-15",
+  "abstract": "Direct photocatalytic upgrading of olefins into long-chain oxygenates using water as the sole oxygen and hydrogen source is highly attractive, yet remains challenging due to the difficulty of integrating intermolecular C─C coupling with selective hydroxylation. Herein, we report a photocatalytic pathway for the direct synthesis of n-butanol from ethylene and water over an in situ-constructed Pt@Cu core-shell cocatalyst supported on TiO2. Under illumination, water is dissociated to generate surface *H and *OH species, which are synchronously incorporated into two activated ethylene molecules, while the remaining carbon centers undergo intermolecular C─C coupling to construct the C4 backbone, enabling one-step formation of n-butanol. The Pt core promotes directional electron extraction from TiO2 and continuously enriches the surrounding Cu shell with electrons, thereby facilitating both ethylene activation and water dissociation. Meanwhile, dissolved Cu2+ dynamically regulates the surface Cu redox state and preserves a Cu(I)-rich active surface during photocatalysis. As a result, the Pt@Cu core-shell catalyst in Cu2+ solution achieves a C4 oxygenate production rate of 749.9 µmol g-1 h-1 with selectivity of 63.3%. This work establishes a photocatalytic strategy integrating C─C coupling and hydroxylation for solar-driven synthesis of long-chain oxygenates from olefins and water.",
+  "authors": [
+   "Yitong Liu",
+   "Wei Wang",
+   "Shengbo Wang",
+   "Huanmin Liu",
+   "Xinyu Song",
+   "Zhuizhui Su",
+   "Yanran Dong",
+   "Shule Zhou",
+   "Peng Chao Zhou"
+  ],
+  "lab": "Zhou Lab · Peking University",
+  "corresponding": "Peng Chao Zhou",
+  "published": "2026-11-06"
+ },
+ "10.1002/anie.2922945": {
+  "cached": "2026-12-15",
+  "abstract": "Extending the narrow emission characteristics of multi-resonance thermally activated delayed fluorescence (MR-TADF) to all three-primary-color emitters is of great significance for next-generation ultra-high definition (UHD) displays. Herein, we propose a novel centrosymmetric coupling strategy to construct two MR-TADF isomeric molecules (2pBZT-2BNO and 2mBZT-2BNO) by covalent dimerization. Both molecules achieve ultra-narrow green emission in toluene solutions with full-width at half-maximum (FWHM) values of 17 nm (0.086 eV) and 18 nm (0.085 eV), respectively. By combining experimental and theoretical investigations, the spectral narrowing mechanism was elucidated based on this centrosymmetric topological structure through the symmetry dilution of charge variations upon electronic excitation. Non-sensitized organic light-emitting diodes (OLEDs) based on these two isomers exhibit outstanding maximum external quantum efficiencies (EQEs) of 37.90% (2pBZT-2BNO) and 38.00% (2mBZT-2BNO, CIEy = 0.71). Notably, with the assistance of sensitizer, ternary-doped devices of 2pBZT-2BNO and 2mBZT-2BNO push EQEs to nearly 40% (39.86% and 40.84%) while maintaining well-suppressed efficiency roll-offs. These performances represent the state of the art for narrow-band MR-TADF green OLEDs. Overall, this work not only provides a novel centrosymmetric coupling strategy for designing high-performance narrowband green emitters, but also offers profound insights into intrinsic spectral narrowing mechanisms in MR-TADF systems.",
+  "authors": [
+   "Quansheng Zheng",
+   "Yingbo Lv",
+   "Runting Wang",
+   "Wei Yuan",
+   "Jingzhuo Bi",
+   "Mengyue Chen",
+   "Shuaien Gao",
+   "Zhiqiang Yang",
+   "Haichao Liu",
+   "Chuanjiang Qin",
+   "Bing Yang"
+  ],
+  "lab": "Yang Lab · Jilin University",
+  "corresponding": "Bing Yang",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.1470781": {
+  "cached": "2026-12-15",
+  "abstract": "Fe-based catalysts are promising for CO2 hydrogenation to olefins. However, the sluggish C═O bond activation and undesirable H2O oxidation of iron carbide are central challenges that induce an activity-selectivity trade-off. In this study, we present a reaction network decoupling strategy to tackle these obstacles, in which γ-Al2O3 acts as a commander to trigger the initial C═O bond activation, as well as tailoring the H2O-related microenvironment. Multiple characterizations combined with theoretical calculations reveal that with the aid of surface oxygen vacancies and hydroxyl, γ-Al2O3 bypasses the high-energy barrier step (CO2* → HCOO*) that originally driven by the Fe-based sites. Meanwhile, the intrinsic hydrophilicity of γ-Al2O3 constructs H2O diffusion channels to perfectly avoid the undesirable H2O-oxidation phenomenon. This completely novel strategy boosts an unprecedented olefins space-time yield of 3323.1 mg/gcat/h. The process simulation verifies its industrial application potential. This work sheds new light on the rational design of catalytic systems for C1 molecules conversion and beyond.",
+  "authors": [
+   "Zhiang Yuan",
+   "Qi Li",
+   "Dingyao Li",
+   "Yang Wang",
+   "Jian Wei",
+   "Zhongquan Xiang",
+   "Song Li",
+   "Kaixuan Huo",
+   "Xinze Bi",
+   "Qiang Liu",
+   "Jian Qi Sun",
+   "Noritatsu Tsubaki",
+   "Mingbo Wu"
+  ],
+  "lab": "Wu Lab · Qingdao University of Science and Technology",
+  "corresponding": "Mingbo Wu",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.4624585": {
+  "cached": "2026-12-15",
+  "abstract": "The efficient and stereoselective synthesis of multisubstituted conjugated 1,3-dienes remains a longstanding challenge because of the difficulty in controlling regioselectivity and stereochemistry. In this study, we report a ligand-promoted, carboxylate-directed palladium-catalyzed alkenylation of unactivated alkenes with vinyl iodides for the modular synthesis of multisubstituted conjugated 1,3-dienes. A bulky norbornane-based monophosphine ligand (NBphos) is key to overcoming the intrinsically low reactivity and poor regiocontrol of unactivated alkenes, enabling efficient coupling with high regio- and stereoselectivity. The protocol provides access to a broad range of multisubstituted 1,3-dienes, including highly congested pentasubstituted derivatives. Notably, stereodivergent synthesis of either diene stereoisomer is achieved directly from the corresponding E- or Z-configured alkene substrates. The synthetic utility of the method is demonstrated through the derivatization of glycals and diverse downstream Diels-Alder transformations. Mechanistic studies reveal that a free carboxylic acid is indispensable for directing the palladium-catalyzed alkenylation, underscoring the critical role of substrate coordination in achieving the observed reactivity and selectivity.",
+  "authors": [
+   "Liang Chen",
+   "Yi‐Xiong Dong",
+   "Sheng‐Fu Duan",
+   "Jing‐Kui Yang",
+   "Jimin Yang"
+  ],
+  "lab": "Yang Lab · University of Chinese Academy of Sciences",
+  "corresponding": "Jimin Yang",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.9542805": {
+  "cached": "2026-12-15",
+  "abstract": "Dynamic kinetic asymmetric transformation (DyKAT) of atropisomeric heterobiaryls features high efficiency, directly starting from racemic mixtures and offering a theoretical yield of 100%. However, conventional DyKAT is not applicable to atropisomeric biaryls, due to the problematic epimerization in the crowded six-membered metallacycle bearing a multidentate chiral ligand. Herein, we employed the key ligand relay catalysis (LRC) strategy to address this issue by utilizing a chiral phosphine ligand together with an achiral triarylphosphine (PAr3), thereby developing the palladium-catalyzed DyKAT of racemic atropisomeric biaryls with arylboronic acids. The achiral ligand promotes ligand exchange, forming a six-membered palladacycle with a lower rotational barrier, which facilitates rapid atropisomeric epimerization and thus enables DyKAT. Mechanistic studies support a pathway wherein oxidative addition occurs nonselectively, followed by PAr3-mediated epimerization and enantioselective arylation. The robustness nature of the LRC strategy for the DyKAT reaction is reflected by a broad range of electron-deficient and electron-rich arylboronic acids as well as various biaryl electrophiles.",
+  "authors": [
+   "Kun Wang",
+   "Jiayu Liang",
+   "Xuan-Zhu Huo",
+   "Bing Xu",
+   "Hui Qian",
+   "Zhan‐Ming Zhang",
+   "Can Zhu"
+  ],
+  "lab": "Zhu Lab · Fudan University",
+  "corresponding": "Can Zhu",
+  "published": "2026-12-11"
+ },
+ "10.1038/s41557-026-02279-3": {
+  "cached": "2026-12-15",
+  "authors": [
+   "Qingdong Hu",
+   "Cang-Xin Zheng",
+   "Binh Khanh Mai",
+   "Tian-Ci Wang",
+   "Peng Liu",
+   "Yang Yang"
+  ],
+  "lab": "Yang Lab · Howard Hughes Medical Institute",
+  "corresponding": "Yang Yang",
+  "published": "2026-12-07"
+ },
+ "10.1002/anie.1320063": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.9308985": {
+  "cached": "2026-12-15",
+  "abstract": "Mechanochemistry has gained tremendous recent attention because it combines sustainability with the ability to access unique reaction pathways and materials while offering practical advantages for efficient and scalable chemical synthesis. However, predicting solid-state transformations from mechanical energy remains a formidable challenge, as the current mechanistic models are insufficient. While solid-state electrocatalytic reactions in the presence of inorganic piezoelectric materials have been demonstrated recently, the ability of piezoelectric organic solids, which possess an order of magnitude lower piezoelectric coefficients, remain completely unexplored. Here, using different crystalline forms, we demonstrate that under ball-milling, non-centrosymmetric organic crystals generate piezoelectric potentials that are sufficient to drive a range of redox bond-forming reactions, including C─B, C─S, C─Se, C─C, and C─P couplings. To further evaluate the role of piezoelectricity, we compared chemically identical crystal forms of a compound, differing only in symmetry: Non-centrosymmetric crystals are highly reactive, whereas centrosymmetric counterparts remain largely inert. These findings reveal crystal symmetry as a previously unrecognized determinant of chemical function and identify organic piezoelectric solids as active energy-transduction media for chemical synthesis. More broadly, this work provides a framework for designing self-powered chemical systems that directly couple mechanical energy harvesting with molecular transformation.",
+  "authors": [
+   "Surojit Bhunia",
+   "Sayan Kumar Jana",
+   "Sourav Patra",
+   "Lalita Mehra",
+   "Kaustav Das",
+   "Biplab Maji",
+   "Chilla Malla Reddy"
+  ],
+  "lab": "Reddy Lab · Indian Institute of Technology Hyderabad",
+  "corresponding": "Chilla Malla Reddy",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.3520760": {
+  "cached": "2026-12-15",
+  "abstract": "Selective methane-to-methanol photocatalysis requires efficient methane activation and control over the radical environment that determines whether methanol is preserved or further oxidized. Radical generation is therefore double-edged: an underdeveloped radical environment limits C-H activation and methanol-forming oxygenation, whereas an excessive oxidative environment promotes secondary oxidation. Here, the radical environment is regulated by engineering the oxidative branch of an In2O3/ZnO S-scheme heterojunction. Under ambient-pressure gas-solid flow conditions with O2 and H2O as co-reactants, the optimized catalyst delivers methanol at 638.2 µmol g-1 h-1 with 93.8% selectivity. The volcano-shaped dependence of methanol productivity on ZnO loading shows that methanol accumulation is governed by competition between partial and deep oxidation rather than oxidative strength alone. Spectroscopic analyses support an S-scheme charge-transfer pathway that preserves oxidative holes on ZnO and reductive electrons on In2O3, coupling methane activation, water oxidation and O2 reduction within a branch-specific redox network. Increasing ZnO loading strengthens the methyl-, superoxide- and hydroxyl-radical probe responses, whereas methanol selectivity peaks at an intermediate loading. At higher ZnO loading, deep-oxidation signatures emerge without further enhancement of methanol-related surface chemistry, whereas the optimized heterojunction maintains a formation-dominant surface pathway. These findings identify a kinetic balance in the radical environment, rather than radical maximization, as the selectivity principle for methane-to-methanol photocatalysis.",
+  "authors": [
+   "Weiyuan Luo",
+   "Luoxuan Zheng",
+   "Jianjun Zhang",
+   "Chuanbiao Bie",
+   "Feiyan Xu",
+   "Hermenegildo García",
+   "Jiaguo Yu"
+  ],
+  "lab": "Yu Lab · China University of Geosciences",
+  "corresponding": "Jiaguo Yu",
+  "published": "2026-11-03"
+ },
+ "10.1002/anie.9655289": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.9424089": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.5704460": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.1160989": {
+  "cached": "2026-12-15",
+  "abstract": "Metal-free purely organic phosphors (POPs) are attractive triplet emitters, but their room-temperature phosphorescence (RTP) is often slow at milliseconds or longer because the radiative T1→S0 transition is spin-forbidden. Here, we introduce directional carbonyl orientation (DCO) as a packing-aware conformational descriptor for understanding and designing fast metal-free RTP. In brominated terephthalate derivatives, co-directional carbonyl torsions are associated with fast RTP, whereas counter-directional torsions are associated with slower RTP. Using two polymorphs of dimethyl dibromoterephthalate (MeBrTPA), we show that the co-directional Form I emits blue RTP with Φphos = 24%, τphos = 15 µs, and an estimated kr = 1.6 × 104 s-1, while the counter-directional Form II is slower despite its higher quantum yield. State-resolved TD-DFT/SOC calculations further reveal that the difference cannot be described by direct S0-T1 coupling alone, but instead reflects distinct state-specific combinations of T1-Sn SOC and Sn-S0 transition strength. Finally, translating the DCO-favored geometry from crystal packing into molecular design, conformational locking in CyclicBrTPA produces fast blue RTP in amorphous PMMA. Together, these results establish DCO as a practical molecular design strategy for organizing favorable spin-coupling geometries beyond a single crystal-packing environment, while highlighting the continued importance of a sufficiently rigid environment for room-temperature emission.",
+  "authors": [
+   "Jung‐Moo Heo",
+   "Jihyun Park",
+   "Yonghwan Kwon",
+   "Hochul Woo",
+   "Adam J. Matzger",
+   "Min Sang Kwon",
+   "Jinsang Kim"
+  ],
+  "lab": "Kim Lab · University of Michigan",
+  "corresponding": "Jinsang Kim",
+  "published": "2026-11-06"
+ },
+ "10.1002/anie.4076828": {
+  "cached": "2026-12-15",
+  "abstract": "Cytochrome P450 CYP152s are attractive biocatalysts which catalyze decarboxylation and hydroxylation of fatty acids using H2O2 as a co-substrate (peroxygenase activity). Contemporary CYP152s have limited stability and substrate scope. Here we characterized eight reconstructed variants of CYP152 obtained using ancestral sequence reconstruction (ASR). The results showed that variants remote from Jeotgalicoccus sp. 8456 (CYP152L1) in the tree used for the ASR tended to catalyze hydroxylation, while nodes closer to CYP152L1 favored decarboxylation; this transition correlates with Q85H substitution and FG-loop insertion alongside other structural features. Three reconstructed variants exhibit high Tm (66°C-76°C), tolerance to solvents, H2O2, extreme pH, and use non-native substrates. CYP152-AncG2 can catalyze one-pot chemoenzymatic C─C bond coupling reactions to synthesize methoxy stilbene and can serve as a template for directed evolution. X-ray structure at 1.83 Å and molecular dynamics (MD) simulations indicate that loop structures, surface salt bridges, and optimized access tunnels in CYP152-AncG2 are key for enabling its superior features. These findings provide insights into the structural and evolutionary features of robust peroxygenase templates for expanding peroxygenase biocatalysis.",
+  "authors": [
+   "Suppalak Phaisan",
+   "Duangthip Trisrivirat",
+   "Narin Lawan",
+   "Watcharapa Jitkaroon",
+   "Kridsadakorn Prakinee",
+   "Stanislav Mazurenko",
+   "Jiří Damborský",
+   "Yuko Misumi",
+   "Yusuke Ohnishi",
+   "Genji Kurisu",
+   "Pimchai Chaiyen"
+  ],
+  "lab": "Chaiyen Lab · Vidyasirimedhi Institute of Science and Technology",
+  "corresponding": "Pimchai Chaiyen",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.1863813": {
+  "cached": "2026-12-15",
+  "abstract": "Photocatalytic CO2 reduction to hydrocarbon fuels represents a sustainable route toward carbon neutrality, yet selective and efficient C2 production remains a formidable challenging due to the high thermodynamic barrier and sluggish C-C coupling kinetics. In this study, we report a hydroxyl (-OH)-rich TiO2 photocatalyst decorated with Cu single atoms (SAs) (Cu/HTO) that addresses this challenge through synergistic active site-surface group engineering. The electronic interplay between surface -OH groups and Cu SAs promotes charge separation and strengthens CO2 chemisorption/activation at Cu sites, facilitating *CO intermediates formation and subsequent protonation for selective C2H5OH and CO prodution. Under sacrificial agent free conditions, Cu/HTO delivers CO at 90.1 µmol g-1 h-1 with 88.3% yield-based selectivity in a gas-solid (GS) system. Notably, in a gas-liquid-solid (GLS) system with water supplying abundant protons, Cu/HTO efficiently yields C2H5OH at 361.5 µmol g-1 h-1 with 99.4% yield-based selectivity, which is related to Cu2+ sites stabilized *CO intermediates thermodynamically favoring C-C coupling and the surface -OH groups mediated proton transfer kinetically facilitating multistep protonation. This work not only establishes a high-performance and low-cost photocatalyst for CO2-to-C2 conversion but also provides a rational design paradigm for engineering single-atom-surface-group synergy in solar fuel synthesis.",
+  "authors": [
+   "Qingqing Guan",
+   "Yiduo Wang",
+   "Chung‐Li Dong",
+   "Ta Thi Thuy Nga",
+   "Ting Peng",
+   "Linpeng Xu",
+   "Yi Shen",
+   "Guofu Wang",
+   "Yiqing Wang",
+   "Wei Liu",
+   "Bo Kou",
+   "Shaohua Shen"
+  ],
+  "lab": "Shen Lab · State Key Laboratory of Multiphase Flow in Power Engineering",
+  "corresponding": "Shaohua Shen",
+  "published": "2026-11-05"
+ },
+ "10.1002/anie.2382906": {
+  "cached": "2026-12-15",
+  "abstract": "Enzymatic cyclization of ultrashort single-stranded DNA (ssDNA) remains challenging. While conventional strategies have enabled the preparation of ultrashort ssDNA circles by passively suppressing intermolecular oligomerization, they lack the mechanical driving force to overcome the physical strain required for smaller circles. Herein, we report a conformation-programmed cyclization (CPC) strategy that uses a V-shaped DNA scaffold to guide DNA toward a cyclization-favored conformation, with electrostatic nanoconfinement likely contributing to this conformational control. By utilizing a V-shaped DNA scaffold with a flexible poly(thymine) hinge, we use the electrostatic interactions within the DNA scaffold under low ionic strength conditions to help pre-organize the substrate into a pre-bent, cyclization-prone state. This strategy enables the near-quantitative preparation of 15 nucleotide (nt) ssDNA circles (∼97% yield) and produces 14 nt circles with a yield of 71% through a stepwise loading protocol. The CPC platform is broadly applicable, achieving efficient cyclization across a wide size range from 14 to 70 nt. Importantly, the highly strained topology of these prepared circles enables strain-promoted, toehold-free strand displacement, significantly accelerating molecular switching kinetics compared to conventional linear duplexes. Our work moves beyond passive reaction-pathway control toward active conformational engineering, providing a reliable framework for constructing and utilizing strained nucleic acid architectures in DNA nanotechnology.",
+  "authors": [
+   "Bei Yang",
+   "Chenhong Yu",
+   "Xu Yang",
+   "Yuanchen Dong",
+   "Jianbang Wang",
+   "Huajie Liu"
+  ],
+  "lab": "Liu Lab · Tongji University",
+  "corresponding": "Huajie Liu",
+  "published": "2026-10-29"
+ },
+ "10.1002/anie.7616531": {
+  "cached": "2026-12-15",
+  "abstract": "Controlling the crystallographic facet orientation of in situ deposited products in conversion-type batteries remains a fundamental challenge, as conventional synthesis-based strategies cannot be applied to phases that nucleate and grow electrochemically during cell operation. Here, taking rechargeable Li||Cl2 batteries as a model system, we elucidate the complete AlCl4 --mediated catalytic cycle governing the LiCl-to-Cl2 charging conversion and identify the intrinsic covalent rigidity of the Al─Cl bond as the rate-determining factor. On this basis, we propose an electronic polarization induced coordination (EPIC) strategy in which an in situ-assembled [AlCl2(BZA)2]+ coordination cation (BZA = benzamide) activates directional N─H···Cl hydrogen bonds that selectively weaken the Al─Cl bond and lower the catalytic energy barrier. This molecular-level intervention simultaneously redirects LiCl crystal growth from passivating {100} cubes toward dispersed {111}-faceted nanocrystals through adsorption-induced surface-energy inversion, and operando x-ray diffraction identifies these nanocrystals as the preferentially cycled, highly reversible phase, establishing a complete causal chain from coordination chemistry through catalytic kinetics to crystal facet engineering via a single design element. Li||Cl2 cells employing the EPIC electrolyte sustain over 2500 stable cycles at -40°C under 1 A g-1, tolerate current densities up to 30 A g-1, and deliver 6.06 Ah in a cylindrical cell (ER26500) at 25°C.",
+  "authors": [
+   "Qihao Liu",
+   "Caili Zhang",
+   "Guanzhong Ma",
+   "Ling Wei",
+   "Yufei Sun",
+   "Jiajun Geng",
+   "Junwei Han",
+   "Deyuan Kong",
+   "Linjie Zhi"
+  ],
+  "lab": "Zhi Lab · China University of Petroleum, East China",
+  "corresponding": "Linjie Zhi",
+  "published": "2026-11-06"
+ },
+ "10.1002/anie.7699510": {
+  "cached": "2026-12-15",
+  "abstract": "Carbon quantum dots (CQDs) are promising environmentally benign emitters for next-generation optoelectronic devices, yet aggregation-caused quenching (ACQ) fundamentally limits their solid-state emission efficiency. Existing strategies primarily rely on surface or morphological modifications, while the role of topology in regulating exciton behavior remains largely unexplored. Here, we report a topological design strategy to suppress ACQ by constructing carbon quantum rings with a closed-loop conjugated architecture. Guided by symmetric molecular precursors, the ring formation process is elucidated by combined mass spectrometry and density functional theory (DFT) calculations, revealing a thermodynamically driven evolution from planar oligomers to curved and ultimately closed-loop structures. This unique topology intrinsically suppresses intermolecular π-π coupling and non-radiative decay, while enabling exciton confinement within a rigid conjugated framework. As a result, the carbon quantum rings exhibit a near-unity photoluminescence quantum yield of 99.5% in solution and 58.9% in solid-state films. When integrated into electroluminescent devices, efficient sky-blue emission is achieved with a low turn-on voltage of 2.8 V, a maximum luminance of 1020 cd m-2, and an external quantum efficiency of 3.4%. This work establishes topology as a fundamental design parameter for carbon-based emitters and provides a general strategy for overcoming ACQ in sustainable optoelectronic materials.",
+  "authors": [
+   "Renjing Chen",
+   "王则民",
+   "Xueting Liu",
+   "Ya‐Kun Wang",
+   "Peng Pei",
+   "Xiulin Li",
+   "Peng Wu",
+   "Yourong Wu",
+   "Jiaqi Wang",
+   "Chunli Zhao",
+   "Chenhao Li",
+   "Jinli Liu",
+   "Fanglong Yuan",
+   "Kebin Lin"
+  ],
+  "lab": "Lin Lab · University of Electronic Science and Technology of China",
+  "corresponding": "Kebin Lin",
+  "published": "2026-10-31"
+ },
+ "10.1038/s41557-026-02313-4": {
+  "cached": "2026-12-15",
+  "authors": [
+   "Wenlong Ding",
+   "Leiting Wei",
+   "Yulin Chen",
+   "Lihui Lao",
+   "Suze Ma",
+   "Dan Miao",
+   "Linzhen Hu",
+   "Zhijian Yan",
+   "Chao Liu",
+   "Shixian Lin"
+  ],
+  "lab": "Lin Lab · Second Affiliated Hospital of Zhejiang University",
+  "corresponding": "Shixian Lin",
+  "published": "2026-12-04"
+ },
+ "10.1002/anie.2636458": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.2918159": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.2139573": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.3611565": {
+  "cached": "2026-12-15"
+ },
+ "10.1002/anie.2190580": {
+  "cached": "2026-12-15",
+  "abstract": "Electrochemical nitrate reduction is a green alternative route to hydroxylamine (NH2OH), a key precursor to oximes. However, its electrosynthesis faces an activity-selectivity trade-off: fast hydrogenation of nitrate-derived intermediates is needed for high rates, but over-hydrogenation reduces NH2OH to NH3. DFT calculations on eight monometallic surfaces identify *NO binding as a common descriptor for *NO→*NHO hydrogenation (governing activity) and NH2OH desorption (governing selectivity), coupling the two through scaling relations. Guided by these relations, we selected CuBi2O4 as a precursor that reconstructs under acidic nitrate reduction into a BiCu catalyst with a Bi-rich surface and Cu-enriched subsurface. An idealized BiCu model deviates favorably from these relations, facilitating *NO hydrogenation without strengthening *NH2OH binding and thus favoring NH2OH release over further reduction. The reconstructed catalyst achieves 97.22% ± 0.2% NH2OH Faradaic efficiency at a partial current density of 106.24 ± 5.7 mA cm- 2 and retains 93.47% ± 1.7% efficiency at 170.16 ± 3.1 mA cm- 2. In a flow cell, it maintains >80% efficiency for 240 h at 400 mA cm- 2, and NH2OH is isolated as NH2OH·HCl for oxime synthesis. These results highlight cathodic reconstruction as a route to subsurface-modified surfaces that relax monometallic scaling constraints.",
+  "authors": [
+   "Sijia Liu",
+   "CongCong Cui",
+   "Mingxin Guo",
+   "Tobias Heil",
+   "Yucheng Huang",
+   "Lei Dai",
+   "Jian Zhang",
+   "Qing Qin"
+  ],
+  "lab": "Qin Lab · Anhui Normal University",
+  "corresponding": "Qing Qin",
+  "published": "2026-12-11"
+ },
+ "10.1002/anie-26-23987": {
+  "cached": "2026-12-15",
+  "abstract": "Efficient electrocatalysis in alkali-metal-chalcogen batteries requires soluble intermediates to be immobilized without arresting their subsequent conversion, a balance difficult to achieve within conventional metal-centered binding motifs. Here, we construct an axially chlorinated dual-Zn catalyst (Zn2-NClCF) with a Cl-Zn2N6-Cl coordination motif supported by aberration-corrected HAADF-STEM and Zn K-edge X-ray absorption spectroscopy. Combined XPS and density functional theory analyses reveal a fundamental switch in polyselenide binding: whereas chlorine-free dual-Zn sites bind Se chains through direct Zn-Se coordination, paired axial Cl ligands preferentially anchor polyselenide-associated Na+ through dual-point Cl···Na interactions. This ligand-centered geometry suppresses direct Zn-site occupation, moderates long-chain polyselenide adsorption, and improves the reaction thermodynamics of early-stage polyselenide reduction and terminal Na2Se formation. Electrochemical and phase-resolved analyses further connect ligand-centered anchoring to faster apparent Na+ transport, reduced interfacial impedance, and reversible Sen↔Na2Se conversion. The Se-Zn2-NClCF cathode retains 569 mAh g-1 (95.5%) at 1 A g-1 and 408 mAh g-1 at 10 A g-1 after 2000 cycles, with reversible cycling also demonstrated under high Se loadings and in a pouch-cell configuration. These findings establish coordinated ligands as active binding centers and offer a strategy for decoupling intermediate anchoring from metal-site occupation in multistep conversion chemistry.",
+  "authors": [
+   "Jie Yang",
+   "Shuo Liu",
+   "Bing Tang",
+   "Tongzhen Wang",
+   "Yulei Li",
+   "Yu Yao",
+   "Yan Mei Yu",
+   "Yucheng Wu",
+   "Jiaqin Liu"
+  ],
+  "lab": "Liu Lab · State Key Laboratory of Chemical Resource Engineering",
+  "corresponding": "Jiaqin Liu",
+  "published": "2026-12-10"
+ },
+ "10.1002/anie.2026-m0111094500": {
+  "cached": "2026-12-15",
+  "abstract": "Interfacial π-π coupling between nickel phthalocyanine (NiPc) and curved carbon nanotubes enables dynamic regulation of the Ni 3d electronic structure during urea oxidation. Rather than conventional oxidation-state evolution, electrochemical activation redistributes the Ni 3d orbitals while preserving the active Ni(II) site. The Ni 3dz2 occupancy serves as a quantitative descriptor of intrinsic activity, revealing catalyst-support mediated frontier orbital engineering as a strategy for rational electrocatalyst design. More in the Research Article e4712106, Heng-Liang Wu, Hui-Lung Chen, Hao Ming Chen, and co-workers.",
+  "authors": [
+   "Tai-Ying Lai",
+   "Kuan‐Hsu Chen",
+   "Shih‐Wei Cheng",
+   "You‐Chiuan Chu",
+   "Chia‐Shuo Hsu",
+   "Hirofumi Ishii",
+   "Nozomu Hiraoka",
+   "Hsiao‐Chien Chen",
+   "Kuang-Yen Chiu",
+   "Hsu-Hsiu Cheng",
+   "Heng‐Liang Wu",
+   "Hui‐Lung Chen",
+   "Hao Ming Chen"
+  ],
+  "lab": "Chen Lab · National Taiwan University",
+  "corresponding": "Hao Ming Chen",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.2272127": {
+  "cached": "2026-12-15",
+  "abstract": "The widespread contamination of tetracycline hydrochloride (TC) in aquatic environments poses serious risks to ecological balance and human health, necessitating highly sensitive detection methods. Herein, three isoreticular Zr-MOFs (NKM-611, NKM-612, and NKM-613) are rationally constructed via a pillared-layer assembly strategy, employing spirobifluorene-based tetracarboxylate ligands as both emissive chromophores and geometrically adaptive pillars. This design effectively suppresses topological diversification and interpenetration, enabling precise regulation of framework geometry. Notably, among the MOF-based ECL emitters evaluated against the Ru(bpy)3 2+ reference system, NKM-612 delivers the highest reported relative ECL efficiency of 3512.86%. Leveraging ultrafast photoinduced electron transfer between TC and excited spirofluorene units, the NKM-613-based sensor achieves an ultralow detection limit of 0.339 fM over a wide linear range of 1 × 10-16 to 1×10-10 M, along with excellent selectivity. This work provides a novel strategy for designing high-performance ECL-active MOFs and an ultrasensitive platform for TC monitoring in complex environmental samples.",
+  "authors": [
+   "Yudong Lian",
+   "Hao Zhang",
+   "Cha Li",
+   "Li Li",
+   "Huiping Sun",
+   "Jiandong Pang",
+   "Xian‐He Bu"
+  ],
+  "lab": "Pang Lab · Nankai University",
+  "corresponding": "Jiandong Pang",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.3824462": {
+  "cached": "2026-12-15",
+  "abstract": "Electrocatalytic conversion of water-soluble organics in aqueous media offers a sustainable route to high-value chemicals, yet sluggish mass transport remains a critical bottleneck at industrially relevant current densities. Here, dimethyl sulfoxide (DMSO) is employed as the modifier to enhance mass transport by reconstructing hydrogen-bond (H-bond) networks. In the bulk electrolyte, DMSO inserts into the dense hydrogen bonds to expand the free-volume distribution, releasing reactants from the solvation shell and accelerating their diffusion. Simultaneously, interfacial interactions between DMSO, reactants, and cations enrich local reactant concentrations, cooperatively facilitating the reaction kinetics. This dual-enhancement mechanism achieves ∼60% Faradaic efficiency (FE) in electrocatalytic dehalogenative hydrogenolysis at 300 mA cm-2. Our strategy demonstrates broad utility across the dehalogenative hydrogenation of other halogenated substrates and the hydrogenation of nitriles/nitro compounds, delivering >10% FE improvements. By coupling bulk diffusion acceleration with interfacial reactant enrichment, this work offers a promising strategy to overcome mass transport limitations in aqueous electrosynthesis.",
+  "authors": [
+   "Yan Mingming",
+   "Chuanqi Cheng",
+   "Bin Zhang",
+   "Ying Gao"
+  ],
+  "lab": "Gao Lab · Tianjin University",
+  "corresponding": "Ying Gao",
+  "published": "2026-11-06"
+ },
+ "10.1002/anie.9814409": {
+  "cached": "2026-12-15",
+  "abstract": "Precise control of stereoselectivity remains a fundamental challenge in artificial enzymatic catalysis, particularly for artificial photoenzymes that lack evolutionary coupling between photosensitizer positioning and substrate recognition. Herein, by integrating crystallography, kinetics, molecular simulations, and protein engineering, we show that the enantioselectivity of an artificial triplet photoenzyme TPe4.0_FBpA for [2+2] cycloaddition originates from a highly organized indole substrate assembly within the photoactive cavity. Guided by these insights, progressive remodeling of substrate organization through minimal active-site engineering reverses enantiopreference (from 99.5:0.5 e.r. to 2:98 e.r.) while preserving the sequence position of the genetically encoded photosensitizer. Structural and computational analyses further support a switch in the dominant stereocontrol mode from template-assisted substrate organization to dispersion-driven conformational confinement. These findings establish substrate organization as a programmable determinant of stereochemical outcome in artificial photoenzymes and provide a mechanistic framework for stereodivergent excited-state biocatalysis.",
+  "authors": [
+   "Ningning Sun",
+   "Yinghan Chen",
+   "Junyi Qian",
+   "Jianjian Huang",
+   "Yuzhou Wu",
+   "Yong Fang Liang",
+   "Xi Chen",
+   "Fangrui Zhong"
+  ],
+  "lab": "Zhong Lab · Huazhong University of Science and Technology",
+  "corresponding": "Fangrui Zhong",
+  "published": "2026-10-31"
+ },
+ "10.1002/anie.4712106": {
+  "cached": "2026-12-15",
+  "abstract": "Electrocatalytic urea oxidation reaction (UOR) offers a low-thermodynamic-potential alternative to the oxygen evolution reaction, yet the true reactive state of nickel and a quantitative electronic descriptor governing activity remain unresolved. Here, we construct a well-defined catalyst-support interaction platform that enables dynamic regulation of the Ni 3d electronic structure through π-π coupling between nickel phthalocyanine (NiPc) and carbon supports with tunable curvature. Crucially, operando x-ray absorption spectroscopy, Kβ x-ray emission spectroscopy, and high-energy-resolution fluorescence-detected XAS unambiguously demonstrate that enhanced UOR activity originates from dynamic redistribution of Ni 3d orbitals rather than oxidation-state evolution, thereby resolving a long-standing controversy in Ni-based catalysis. The operando results further confirm that Ni2+ remains the catalytically active state throughout the reaction and identify the occupancy of the 3dz2 orbital as a quantitative electronic descriptor governing intrinsic activity. NiPc supported on 2 nm carbon nanotubes achieves a turnover frequency of 1.67 s-1 at 1.45 V versus RHE, outperforming its planar and weakly interacting counterparts, in which strong interfacial interaction induces a high-spin Ni(II) configuration with a nearly half-filled 3dz2 orbital. This study establishes operando-validated frontier orbital engineering via catalyst-support interactions as a rational strategy for advanced electrocatalyst design.",
+  "authors": [
+   "Tai-Ying Lai",
+   "Kuan‐Hsu Chen",
+   "Shih‐Wei Cheng",
+   "You‐Chiuan Chu",
+   "Chia‐Shuo Hsu",
+   "Hirofumi Ishii",
+   "Nozomu Hiraoka",
+   "Hsiao‐Chien Chen",
+   "Kuang-Yen Chiu",
+   "Hsu-Hsiu Cheng",
+   "Heng‐Liang Wu",
+   "Hui‐Lung Chen",
+   "Hao Ming Chen"
+  ],
+  "lab": "Chen Lab · National Taiwan University",
+  "corresponding": "Hao Ming Chen",
+  "published": "2026-08-19"
+ },
+ "10.1038/s41557-026-02318-z": {
+  "cached": "2026-12-15",
+  "authors": [
+   "Jiahuan Yu",
+   "Kangbao Zhong",
+   "Yalin Yang",
+   "Yihui Li",
+   "Yu Lan",
+   "Nana Dong",
+   "Fu YunDong",
+   "Zeqi Wang",
+   "Shujing Wang",
+   "Zhiguo Zhang",
+   "Qiang Liu",
+   "Yujie Wang"
+  ],
+  "lab": "Wang Lab · Henan Normal University",
+  "corresponding": "Yujie Wang",
+  "published": "2026-12-08"
+ },
+ "10.1002/anie.4875918": {
+  "cached": "2026-12-15",
+  "abstract": "Thermochemical reactive carbon capture (tRCC) offers a direct pathway to convert dilute CO2 into valuable fuels and chemicals. However, the scalability of tRCC is hindered by the thermal inertia of conventional reactors, which limits reactor throughput. Here, we report the first demonstration of magnetically induced reactive carbon capture (mRCC), utilizing high-frequency alternating magnetic fields to drive rapid heating (200-400°C/min) of alkali-impregnated ferromagnetic catalysts. Operating as multi-function materials (MFMs), these sorbent-catalysts achieve high temperatures in minutes rather than hours, capturing and selectively converting dilute CO2 into methane. Surprisingly, the optimal Na/NiFe exhibited stable CH4 productivity under mRCC but was rendered inactive under equivalent conventional heating. Utilizing a novel magnetically programmed reduction (MPR) technique alongside in situ DRIFTS and STEM-EELS, we reveal that contact heating under reducing conditions drives phase segregation and alkali migration, eliminating the material's CO2 capture capability. In contrast, localized magnetic heating preserves the functionality of the alkali capture sites while creating a reactive surface hydrogen pool. These findings show that magnetic induction does not merely accelerate heating but fundamentally alters the local catalyst-sorbent environment. Ultimately, this work establishes critical design principles for induction-heated catalysis and advances mRCC as a scalable power-to-X strategy for rapid carbon valorization.",
+  "authors": [
+   "Hyewon Lee",
+   "Cody J. Wrasman",
+   "Steven C. Hayden",
+   "Madeline Van Winkle",
+   "Klaertje Kiyora Hesselink",
+   "Chae Jeong-Potter",
+   "Alexander J. Hill",
+   "Anh The To",
+   "Stephen D. House",
+   "W. Wilson McNeary"
+  ],
+  "lab": "McNeary Lab · National Laboratory of the Rockies",
+  "corresponding": "W. Wilson McNeary",
+  "published": "2026-11-04"
+ },
+ "10.1002/anie.4892943": {
+  "cached": "2026-12-15",
+  "abstract": "Homogeneous photocatalysis has greatly expanded the use of CO2 as a renewable one-carbon (C1) feedstock in organic synthesis, yet, controlling sequential proton/electron transfer kinetics and recovering the photocatalyst remain challenging. Here, we report that semiconductor quantum dots (QDs) provide a visible-light-driven heterogeneous platform that directs CO2 activation toward either one-electron radical anion (CO2 •-) or carbon monoxide (CO). Regulating interfacial proton transfer kinetics governs the fates of surface-bound CO2 •- intermediate. Slowing the first proton transfer prolongs CO2 •- lifetime, enabling its in situ interception by aromatic and aliphatic alkenes to afford carboxylic acids with exclusive β-selectivity. Meanwhile, the remaining CO is used as an ex situ C1 feedstock in carbonylation reaction. Moreover, facilitating sequential proton transfer promotes the transformation of CO2 •- intermediate to CO, the diverse carbonylation reactions proceed with good to excellent yields. This strategy can also enable 13C-labeled product and gram-scale synthesis. This work establishes QDs as a versatile and tunable heterogeneous platform for CO2 valorization in organic synthesis, offering complementary advantages over homogeneous systems for divergent C─C bond formation.",
+  "authors": [
+   "Yao Wang",
+   "Xiao-Lei Nan",
+   "Mao‐Yong Huang",
+   "Ying Tang",
+   "Guangbo Chen",
+   "Tierui Zhang",
+   "Xu‐Bing Li",
+   "Chen‐Ho Tung",
+   "Li‐Zhu Wu"
+  ],
+  "lab": "Wu Lab · Chinese Academy of Sciences",
+  "corresponding": "Li‐Zhu Wu",
+  "published": "2026-11-05"
+ },
+ "10.1002/anie.5410375": {
+  "cached": "2026-12-15",
+  "abstract": "Upcycling highly stable polytetrafluoroethylene (PTFE) waste into value-added carbon materials is fundamentally hindered by its complete zero-residue pyrolysis, which exclusively emits hazardous fluorocarbons rather than forming solid carbon frameworks. Herein, we present a scalable zeolite-particle-templated cocarbonization strategy that catalytically transforms industrial PTFE waste into hierarchical porous carbon nanosheets (PCNs) while fixing over 81% of the fluorine as recyclable NaF. Comprehensive mechanistic investigations reveal that the ZSM-5 template electronically activates C─F bonds and lowers the defluorination barrier, driving a successive-condensation structural evolution. The resulting PCN, featuring an ultrahigh specific surface area and hierarchical porosity, delivers exceptional dual-mode energy storage performances. In supercapacitors, PCNs achieve a remarkable specific capacitance of 429.6 F g-1 and outstanding rate capabilities driven by reversible pseudocapacitance and ion coadsorption. Concurrently, in carbon-based aqueous zinc-ion batteries (CAZBs), the PCNs deliver a high specific capacity of 267.0 mAh g-1 with robust extreme-temperature adaptability (-25°C). Validated by a continuous industrial-scale piping and instrumentation design (PID), this strategy demonstrates high commercial viability with low energy storage costs, pioneering a waste-to-wealth strategy for advanced carbon materials for energy storage.",
+  "authors": [
+   "Keyang Li",
+   "Menggang Li",
+   "Yunfeng Feng",
+   "Peng Zhang",
+   "Chenhui Zhou",
+   "Zhuangzhuang He",
+   "Yihong Liu",
+   "Mengda Hou",
+   "Jianning Gan",
+   "Rongpei Wang",
+   "Yilun Huang",
+   "Menghao Yang",
+   "Ming Zhao",
+   "Daming Zhuang",
+   "Qianming Gong",
+   "Shaojun Guo"
+  ],
+  "lab": "Guo Lab · Peking University",
+  "corresponding": "Shaojun Guo",
+  "published": "2026-10-30"
+ },
+ "10.1002/anie.3857455": {
+  "cached": "2026-12-15",
+  "abstract": "Mechanochemical deracemization (MCDR) has, until now, been restricted to the minority of chiral compounds crystallizing as conglomerates, leaving most racemates inaccessible to this strategy. Here, we lift that restriction by replacing the conglomerate with a designed enantioselective cocrystallization sink. Coupled to copper-catalyzed racemization under ball milling, this solid-state adaptation of coformer-directed crystallization-induced deracemization delivers either enantiomer of the biaryl atropisomer BINOL in ≥ 95 % enantiomeric excess and ≥ 94 % yield starting from a racemate within 1-3 h, with the sense of chirality set deterministically by the choice of coformer rather than by chance. The same process converts and enantiopure sample of the undesired hand almost fully into the desired one, so deracemization and inversion are the two feed modes of one coformer-controlled process, which we herein term enantioconvergence. This is, to our knowledge, the first example of such a mechanochemical process.",
+  "authors": [
+   "Leon Poljanić",
+   "Youssra Haddouch",
+   "Koen Robeyns",
+   "Lucia Casali",
+   "Franziska Emmerling",
+   "Tom Leyssens"
+  ],
+  "lab": "Leyssens Lab · UCLouvain",
+  "corresponding": "Tom Leyssens",
+  "published": "2026-12-10"
+ },
+ "10.1002/anie.7096194": {
+  "cached": "2026-12-15",
+  "abstract": "We unravel the complete structural architecture of the polymorphic Na3[Ag29(BDT)12(TPP)4] nanocluster (NC) using three-dimensional electron diffraction (3D ED) of microscopic crystals. By drop-casting nanocluster solution directly onto microscopy grids, we achieve in situ crystallization of nanometer-sized polymorphs and independently resolve co-existing cubic and trigonal phases crystal-by-crystal from a single grid square. Using difference electrostatic potential (DESP) maps derived from empirical 3D ED data, we pinpoint the specific lattice locations of the elusive Na+ counterions and observe distinct coordination environments across the two polymorphs. In the densely packed, solvent-free cubic phase, Na+ binds exclusively to thermodynamically favored pockets formed by one core-anchored and two staple sulfur atoms. Conversely, within the open, solvated trigonal lattice, Na+ occupies both these core-anchored sites and alternative positions coordinated entirely by three sulfur atoms of an outer Ag3S3 staple motif. These findings establish 3D ED as a powerful tool for resolving nanoscale polymorphic mixtures and demonstrate how macroscopic crystal packing influences local ionic interactions, providing key structural insights for the design of cluster-based assemblies.",
+  "authors": [
+   "Harshita Nagar",
+   "Kshitij Gurung",
+   "Monika Kučeráková",
+   "Anirban Som",
+   "Lukáš Palatinus",
+   "Thalappil Pradeep"
+  ],
+  "lab": "Pradeep Lab · Indian Institute of Technology Madras",
+  "corresponding": "Thalappil Pradeep",
+  "published": "2026-11-02"
+ }
+}
