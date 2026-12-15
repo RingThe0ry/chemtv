@@ -111,12 +111,12 @@ class Slide(private val ctx: Context, stage: FrameLayout) {
         bottom.addView(abstract, LinearLayout.LayoutParams(0, MATCH, 1f).margins(l = 56))
         val qrCol = LinearLayout(ctx).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER_HORIZONTAL }
         val qrBox = FrameLayout(ctx).apply { background = rounded(Color.WHITE, 10f); setPadding(10, 10, 10, 10) }
-        qrBox.addView(qr, FrameLayout.LayoutParams(132, 132))
-        qrCol.addView(qrBox)
+        qrBox.addView(qr, FrameLayout.LayoutParams(MATCH, MATCH))
+        qrCol.addView(qrBox, LinearLayout.LayoutParams(160, 160))
         qrCol.addView(TextView(ctx).apply {
             text = "Scan for paper"; px(14f); setTextColor(Tok.MUTED); typeface = Fonts.sans(ctx, 400)
         }, LinearLayout.LayoutParams(WRAP, WRAP).margins(t = 10))
-        bottom.addView(qrCol, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 56))
+        bottom.addView(qrCol, LinearLayout.LayoutParams(160, WRAP).margins(l = 56))
         content.addView(bottom, LinearLayout.LayoutParams(MATCH, 0, 1f).margins(t = 30))
 
         // Progress line: fills over each paper's dwell time.
@@ -152,8 +152,12 @@ class Slide(private val ctx: Context, stage: FrameLayout) {
             card.visibility = View.GONE
         }
         authors.text = authorText(p)
+        // Without a graphic the abstract gets the whole lower area, so let it run larger.
+        abstract.maxSize = if (bitmap != null) 19f else 26f
+        abstract.minSize = if (bitmap != null) 15f else 18f
+        authors.px(if (bitmap != null) 18f else 20f)
         abstract.text = p.abstract.ifBlank { "Abstract not available in the feed. Scan the code to open the paper." }
-        qr.setImageBitmap(qrBitmap(p.url, 264))
+        qr.setImageBitmap(qrBitmap(p.url, 280))
     }
 
     private fun authorText(p: Paper): CharSequence {
@@ -189,12 +193,14 @@ class ScreensaverController(private val ctx: Context) {
     private var papers: List<Paper> = emptyList()
     private var index = prefs.getInt("index", 0)
     private var refreshJob: Job? = null
+    private var graphicsJob: Job? = null
+    private var web: WebGraphics? = null
     private var progressAnim: ObjectAnimator? = null
     private val advanceRunnable = Runnable { advance() }
 
     fun start() {
         papers = repo.cached()
-        if (papers.isEmpty()) slide.showEmpty() else showCurrent(animate = false)
+        if (papers.isEmpty()) slide.showEmpty() else { showCurrent(animate = false); backfillGraphics() }
         refreshJob?.cancel()
         refreshJob = scope.launch {
             while (isActive) {
@@ -213,19 +219,41 @@ class ScreensaverController(private val ctx: Context) {
         val wasEmpty = papers.isEmpty()
         papers = fresh
         if (wasEmpty && papers.isNotEmpty()) { index = 0; showCurrent(animate = true) }
+        backfillGraphics()
         return true
     }
 
     fun refreshAsync() { scope.launch { refreshNow() } }
 
+    /** Fetch missing graphics one at a time through a hidden browser view. */
+    private fun backfillGraphics() {
+        if (graphicsJob?.isActive == true) return
+        graphicsJob = scope.launch {
+            delay(5_000)
+            val todo = papers.filter { repo.needsGraphic(it) }
+            if (todo.isEmpty()) return@launch
+            val w = web ?: WebGraphics(ctx, view.stage).also { web = it }
+            for (p in todo) {
+                if (!isActive) break
+                repo.markTried(p)
+                val bytes = w.fetch(p) ?: continue
+                val saved = withContext(Dispatchers.IO) { repo.saveGraphic(p, bytes) }
+                android.util.Log.i(FeedRepository.TAG, "graphic ${if (saved) "saved" else "invalid"} for ${p.doi}")
+            }
+        }
+    }
+
     fun stop() {
         handler.removeCallbacks(advanceRunnable)
         progressAnim?.cancel()
         refreshJob?.cancel()
+        graphicsJob?.cancel()
     }
 
     fun destroy() {
         stop()
+        web?.destroy()
+        web = null
         scope.cancel()
     }
 

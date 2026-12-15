@@ -79,10 +79,24 @@ class FeedRepository(context: Context) {
     /** Local file name for a paper's graphic (from the repo, or fetched from the publisher). */
     private fun fileName(p: Paper): String? =
         p.image?.substringAfterLast('/')
-            ?: if (p.imageRemote != null || p.imageRss.isNotEmpty())
-                "r-" + p.doi.lowercase().replace(Regex("[^a-z0-9]+"), "-") + ".img" else null
+            ?: ("r-" + p.doi.lowercase().replace(Regex("[^a-z0-9]+"), "-") + ".img")
 
     fun imageFile(p: Paper): File? = fileName(p)?.let { File(dir, it) }?.takeIf { it.exists() && it.length() > 0 }
+
+    /** True if we have no graphic yet and haven't tried the browser route in the last 12 h. */
+    fun needsGraphic(p: Paper): Boolean =
+        imageFile(p) == null && System.currentTimeMillis() - prefs.getLong("try:${p.doi}", 0L) > 12 * 3600_000L
+
+    fun markTried(p: Paper) = prefs.edit().putLong("try:${p.doi}", System.currentTimeMillis()).apply()
+
+    fun saveGraphic(p: Paper, bytes: ByteArray): Boolean {
+        val ok = try { BitmapFactory.decodeByteArray(bytes, 0, bytes.size) != null } catch (e: Exception) { false }
+        if (!ok) return false
+        val name = fileName(p) ?: return false
+        val tmp = File(dir, "$name.part")
+        tmp.writeBytes(bytes)
+        return tmp.renameTo(File(dir, name))
+    }
 
     fun loadBitmap(p: Paper): Bitmap? = imageFile(p)?.let {
         try { BitmapFactory.decodeFile(it.path) } catch (e: Exception) { null }
