@@ -85,7 +85,7 @@ class FeedRepository(context: Context) {
 
     /** True if we have no graphic yet and haven't tried the browser route in the last 12 h. */
     fun needsGraphic(p: Paper): Boolean =
-        imageFile(p) == null && System.currentTimeMillis() - prefs.getLong("try:${p.doi}", 0L) > 12 * 3600_000L
+        imageFile(p) == null && System.currentTimeMillis() - prefs.getLong("try:${p.doi}", 0L) > 2 * 3600_000L
 
     fun markTried(p: Paper) = prefs.edit().putLong("try:${p.doi}", System.currentTimeMillis()).apply()
 

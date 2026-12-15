@@ -235,10 +235,15 @@ class ScreensaverController(private val ctx: Context) {
             val w = web ?: WebGraphics(ctx, view.stage).also { web = it }
             for (p in todo) {
                 if (!isActive) break
+                android.util.Log.i(FeedRepository.TAG, "graphic: trying ${p.doi}")
+                val bytes = w.fetch(p)
                 repo.markTried(p)
-                val bytes = w.fetch(p) ?: continue
+                if (bytes == null) {
+                    android.util.Log.i(FeedRepository.TAG, "graphic: none for ${p.doi}")
+                    continue
+                }
                 val saved = withContext(Dispatchers.IO) { repo.saveGraphic(p, bytes) }
-                android.util.Log.i(FeedRepository.TAG, "graphic ${if (saved) "saved" else "invalid"} for ${p.doi}")
+                android.util.Log.i(FeedRepository.TAG, "graphic: ${if (saved) "saved" else "invalid"} ${bytes.size} bytes for ${p.doi}")
             }
         }
     }
