@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:18:10+00:00",
+ "generated_at": "2026-12-16T04:46:29+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -474,37 +474,6 @@
    "url": "https://doi.org/10.1021/acscatal.6c07634"
   },
   {
-   "doi": "10.1021/acs.joc.6c02338",
-   "title": "Late-Stage α- and β-Functionalization of Tricyclic Scaffolds for Potent Influenza Therapeutics",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-01",
-   "authors": [
-    "Upasana Mukherjee",
-    "Yu‐hong Lam",
-    "H. Marie Loughran",
-    "Mark W. Embrey",
-    "Brendan M. Crowley",
-    "Michael A. Plotkin",
-    "Michael T. Pirnot"
-   ],
-   "lab": "Pirnot Lab",
-   "abstract": "Influenza remains a critical global health concern, resulting in substantial morbidity and mortality every year across the world. Described herein is the development of several late-stage functionalization methodologies enabling precise modification of a complex tricyclic core identified through the Merck & Co., Inc., Rahway, NJ, USA (hereinafter “MSD”) drug discovery program as exhibiting potent activity against influenza. Our approaches include Csp2−Csp3 bond formation through (i) palladium-catalyzed cross coupling with alkyl trifluoroboronate salts and (ii) Ni-catalyzed cross coupling with alkyl halides by employing high throughput screening. Additionally, a computationally guided strategy involving ortho-directed lithiation followed by reaction with a broad range of electrophiles allowed for β-functionalization. This development of complementary late-stage modification strategies enabled rapid exploration of the 4-pyridone chemical space for this architecture.",
-   "image": null,
-   "image_remote": null,
-   "image_rss": [
-    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah",
-    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"
-   ],
-   "topics": [
-    "Late-stage functionalization"
-   ],
-   "score": 70,
-   "why": "Late-stage α/β functionalization of a complex tricyclic antiviral scaffold.",
-   "highlights": [],
-   "url": "https://doi.org/10.1021/acs.joc.6c02338"
-  },
-  {
    "doi": "10.1021/acs.orglett.6c04971",
    "title": "Visible-Light-Induced Bromine Radical-Mediated Reductive Coupling of Hydrocarbons with Imines and (Hetero)aryl Nitriles",
    "journal": "Org. Lett.",
@@ -887,6 +856,32 @@
    "why": "NHC-catalyzed SNAr acylation of dichlorotriazines and quinazolines.",
    "highlights": [],
    "url": "https://doi.org/10.1021/acs.joc.6c02155"
+  },
+  {
+   "doi": "10.1021/jacs.6c18929",
+   "title": "Cationic Selenuranes Enable Direct Linchpin Formation in Arenes",
+   "journal": "J. Am. Chem. Soc.",
+   "abbrev": "JACS",
+   "published": "2026-12-05",
+   "authors": [
+    "Kirill Zhiliaev",
+    "Till Schreyer",
+    "Mihai V. Popescu",
+    "Javier Mateos"
+   ],
+   "lab": "Mateos Lab · University of Vienna",
+   "abstract": "The formation of linchpins is a powerful strategy for increasing molecular complexity. Chalcogenonium salts have become valuable intermediates for molecular diversification, owing to their exceptional chemoselectivity in arene C–H functionalization and a synthetic versatility comparable to that of halides and pseudohalides. Sulfonium group introduction through an isohypsic process from S(IV) precursors requires activation with strong acids or anhydrides. Here, we report the direct synthesis of selenonium salts from bench-stable Se(III) cationic selenuranes using a simple “mix-and-stir” protocol. The transformation proceeds under air at ambient temperature and requires no exogenous activators. Mechanistic investigations reveal high sensitivity to electronic effects (ρ = −10), whereas site selectivity is determined by the rate-limiting deprotonation step (kH/kD = 2.3). The method is scalable to 10.0 mmol (&gt;6.2 g) and provides direct access to selenonium salts derived from complex molecules. The resulting selenonium salts serve as versatile linchpins for photochemical, nucleophilic, and transition-metal-catalyzed transformations, enabling late-stage molecular diversification.",
+   "image": null,
+   "image_remote": null,
+   "image_rss": [
+    "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat",
+    "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"
+   ],
+   "topics": [],
+   "score": 55,
+   "why": "Cationic selenuranes as arene C–H linchpins for diversification.",
+   "highlights": [],
+   "url": "https://doi.org/10.1021/jacs.6c18929"
   }
  ]
 }
