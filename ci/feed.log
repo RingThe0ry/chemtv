@@ -1,3 +1,4 @@
+backfill: 1556 ChemASAP articles, 538 graphic links added for our papers
 ok   JACS                    23 items  https://pubs.acs.org/rss/jacsat/asap.xml
 ok   JACS                   203 items  crossref:1520-5126
 FAIL ACIE https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss: HTTP 403
@@ -14,4 +15,4 @@ ok   ACS Med. Chem. Lett.     4 items  https://pubs.acs.org/rss/amclct/asap.xml
 ok   ACS Med. Chem. Lett.    18 items  crossref:1948-5875
 538 papers in feeds, 538 within 14 days
 shortlisted 80 papers -> data/candidates.json
-feed.json: 30 papers (6 with graphics), ranked by claude
+feed.json: 30 papers (30 with graphics), ranked by claude
