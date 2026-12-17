@@ -58,7 +58,7 @@ object Fonts {
         return tf
     }
 
-    fun sans(ctx: Context, weight: Int = 400) = load(ctx, "Inter.ttf", weight, Typeface.SANS_SERIF)
+    fun sans(ctx: Context, weight: Int = 400) = load(ctx, "Outfit.ttf", weight, Typeface.SANS_SERIF)
     fun serif(ctx: Context, weight: Int = 600) = load(ctx, "SourceSerif4.ttf", weight, Typeface.SERIF)
     fun mono(ctx: Context) = load(ctx, "JetBrainsMono.ttf", 400, Typeface.MONOSPACE)
 }
@@ -83,11 +83,11 @@ fun rounded(color: Int, radius: Float) = GradientDrawable().apply {
     cornerRadius = radius
 }
 
-fun qrBitmap(text: String, sizePx: Int): Bitmap {
+fun qrBitmap(text: String, sizePx: Int, fg: Int = Tok.BG, bg: Int = Color.WHITE): Bitmap {
     val m = QRCodeWriter().encode(text, BarcodeFormat.QR_CODE, 0, 0, mapOf(EncodeHintType.MARGIN to 0))
     val small = Bitmap.createBitmap(m.width, m.height, Bitmap.Config.ARGB_8888)
     for (y in 0 until m.height) for (x in 0 until m.width) {
-        small.setPixel(x, y, if (m.get(x, y)) Tok.BG else Color.WHITE)
+        small.setPixel(x, y, if (m.get(x, y)) fg else bg)
     }
     return Bitmap.createScaledBitmap(small, sizePx, sizePx, false)
 }

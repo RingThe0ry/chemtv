@@ -30,7 +30,7 @@ jobs:
         run: |
           mkdir -p app/src/main/assets/fonts
           cd app/src/main/assets/fonts
-          curl -fsSL -o Inter.ttf "https://github.com/google/fonts/raw/main/ofl/inter/Inter%5Bopsz,wght%5D.ttf" || echo "font download failed (app falls back to system fonts)"
+          curl -fsSL -o Outfit.ttf "https://github.com/google/fonts/raw/main/ofl/outfit/Outfit%5Bwght%5D.ttf" || echo "font download failed (app falls back to system fonts)"
           curl -fsSL -o SourceSerif4.ttf "https://github.com/google/fonts/raw/main/ofl/sourceserif4/SourceSerif4%5Bopsz,wght%5D.ttf" || echo "font download failed (app falls back to system fonts)"
           curl -fsSL -o JetBrainsMono.ttf "https://github.com/google/fonts/raw/main/ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf" || echo "font download failed (app falls back to system fonts)"
           ls -la

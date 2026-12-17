@@ -4,6 +4,7 @@ import android.animation.ObjectAnimator
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Color
+import android.graphics.drawable.GradientDrawable
 import android.os.Handler
 import android.os.Looper
 import android.text.SpannableStringBuilder
@@ -34,98 +35,102 @@ import kotlin.random.Random
 private const val MATCH = android.view.ViewGroup.LayoutParams.MATCH_PARENT
 private const val WRAP = android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 
-/** The "B · Gallery" layout, built at 1920×1080 design px. */
-class Slide(private val ctx: Context, stage: FrameLayout) {
+/** The "Flow" layout from the Round 2 mockups, built at 1920×1080 design px. */
+class Slide(private val ctx: Context, private val stage: FrameLayout) {
     val content = LinearLayout(ctx).apply {
         orientation = LinearLayout.VERTICAL
         setPadding(96, 56, 96, 56)
     }
-    private val title = FitTextView(ctx, 40f, 32f, 3).apply {
-        typeface = Fonts.serif(ctx, 600)
-        setTextColor(Tok.TITLE)
-        setLineSpacing(0f, 1.2f)
+    private var theme: Theme = Theme.NIGHT
+    private var paper: Paper? = null
+
+    private val title = FitTextView(ctx, 40f, 30f, 2).apply {
+        typeface = Fonts.sans(ctx, 600)
+        setLineSpacing(0f, 1.18f)
         includeFontPadding = false
+        letterSpacing = -0.01f
     }
-    private val journal = TextView(ctx).apply {
-        px(18f); setTextColor(Tok.ACCENT); typeface = Fonts.sans(ctx, 600); letterSpacing = 0.04f
+    private val badge = TextView(ctx).apply {
+        px(15f); typeface = Fonts.sans(ctx, 700); letterSpacing = 0.06f
+        setPadding(10, 4, 10, 4); includeFontPadding = false; isAllCaps = true
     }
-    private val date = TextView(ctx).apply {
-        px(18f); setTextColor(Tok.MUTED); typeface = Fonts.sans(ctx, 400)
+    private val date = TextView(ctx).apply { px(17f); typeface = Fonts.sans(ctx, 400) }
+    private val tags = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+    private val clock = TextClock(ctx).apply {
+        format12Hour = "h:mm"; format24Hour = "H:mm"
+        px(64f); typeface = Fonts.sans(ctx, 300); includeFontPadding = false; fontFeatureSettings = "tnum"
     }
-    private val pills = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL }
-    private val card = FrameLayout(ctx).apply {
-        background = rounded(Color.WHITE, 18f)
-        setPadding(120, 34, 120, 34)
+    private val clockDate = TextClock(ctx).apply {
+        format12Hour = "EEEE, MMMM d"; format24Hour = "EEEE, MMMM d"
+        px(18f); typeface = Fonts.sans(ctx, 400)
     }
-    private val graphic = ImageView(ctx).apply { scaleType = ImageView.ScaleType.FIT_CENTER }
+    private val body = FlowBody(ctx)
     private val authors = TextView(ctx).apply {
-        px(18f); setTextColor(Tok.SOFT); typeface = Fonts.sans(ctx, 400); setLineSpacing(0f, 1.5f)
-        maxLines = 9; ellipsize = android.text.TextUtils.TruncateAt.END
+        px(16f); typeface = Fonts.sans(ctx, 400); setLineSpacing(0f, 1.45f)
+        maxLines = 6; ellipsize = android.text.TextUtils.TruncateAt.END
     }
-    private val abstract = TwoColumnTextView(ctx).apply { paint.typeface = Fonts.sans(ctx, 400) }
     private val qr = ImageView(ctx)
-    val progress = View(ctx).apply {
-        background = rounded(Tok.ACCENT, 2f)
-        pivotX = 0f
-        scaleX = 0f
-    }
+    private val qrBox = FrameLayout(ctx).apply { setPadding(10, 10, 10, 10) }
+    private val track = FrameLayout(ctx)
+    val progress = View(ctx).apply { pivotX = 0f; scaleX = 0f }
     private val empty = TextView(ctx).apply {
-        px(30f); setTextColor(Tok.MUTED); typeface = Fonts.sans(ctx, 400); gravity = Gravity.CENTER
+        px(30f); typeface = Fonts.sans(ctx, 400); gravity = Gravity.CENTER
         setLineSpacing(0f, 1.5f)
         text = "ChemTV\nWaiting for the first paper feed…"
         visibility = View.GONE
     }
 
     init {
-        // Header: title + meta on the left, clock on the right.
         val header = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL }
         val left = LinearLayout(ctx).apply { orientation = LinearLayout.VERTICAL }
         left.addView(title, LinearLayout.LayoutParams(MATCH, WRAP))
         val meta = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        meta.addView(journal)
+        meta.addView(badge)
         meta.addView(date, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 16))
-        meta.addView(pills, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 28))
-        left.addView(meta, LinearLayout.LayoutParams(MATCH, WRAP).margins(t = 16))
+        meta.addView(tags, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 22))
+        left.addView(meta, LinearLayout.LayoutParams(MATCH, WRAP).margins(t = 14))
         header.addView(left, LinearLayout.LayoutParams(0, WRAP, 1f))
-
         val clockCol = LinearLayout(ctx).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.END }
-        clockCol.addView(TextClock(ctx).apply {
-            format12Hour = "h:mm"; format24Hour = "H:mm"
-            px(64f); setTextColor(Tok.TEXT); typeface = Fonts.sans(ctx, 300); includeFontPadding = false
-            fontFeatureSettings = "tnum"
-        })
-        clockCol.addView(TextClock(ctx).apply {
-            format12Hour = "EEEE, MMMM d"; format24Hour = "EEEE, MMMM d"
-            px(18f); setTextColor(Tok.MUTED); typeface = Fonts.sans(ctx, 400)
-        }, LinearLayout.LayoutParams(WRAP, WRAP).margins(t = 6))
+        clockCol.addView(clock)
+        clockCol.addView(clockDate, LinearLayout.LayoutParams(WRAP, WRAP).margins(t = 6))
         header.addView(clockCol, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 72))
         content.addView(header, LinearLayout.LayoutParams(MATCH, WRAP))
 
-        // Graphic card.
-        card.addView(graphic, FrameLayout.LayoutParams(MATCH, MATCH))
-        content.addView(card, LinearLayout.LayoutParams(MATCH, 420).margins(t = 30))
+        // Authors + QR block (bottom-right of the flow body).
+        val block = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.BOTTOM }
+        block.addView(authors, LinearLayout.LayoutParams(0, WRAP, 1f))
+        qrBox.addView(qr, FrameLayout.LayoutParams(116, 116))
+        block.addView(qrBox, LinearLayout.LayoutParams(136, 136).margins(l = 20))
+        body.block = block
+        content.addView(body, LinearLayout.LayoutParams(MATCH, 0, 1f).margins(t = 28))
 
-        // Authors | two-column abstract | QR.
-        val bottom = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL }
-        bottom.addView(authors, LinearLayout.LayoutParams(380, MATCH))
-        bottom.addView(abstract, LinearLayout.LayoutParams(0, MATCH, 1f).margins(l = 56))
-        val qrCol = LinearLayout(ctx).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER_HORIZONTAL }
-        val qrBox = FrameLayout(ctx).apply { background = rounded(Color.WHITE, 10f); setPadding(10, 10, 10, 10) }
-        qrBox.addView(qr, FrameLayout.LayoutParams(MATCH, MATCH))
-        qrCol.addView(qrBox, LinearLayout.LayoutParams(160, 160))
-        qrCol.addView(TextView(ctx).apply {
-            text = "Scan for paper"; px(14f); setTextColor(Tok.MUTED); typeface = Fonts.sans(ctx, 400)
-        }, LinearLayout.LayoutParams(WRAP, WRAP).margins(t = 10))
-        bottom.addView(qrCol, LinearLayout.LayoutParams(160, WRAP).margins(l = 56))
-        content.addView(bottom, LinearLayout.LayoutParams(MATCH, 0, 1f).margins(t = 30))
-
-        // Progress line: fills over each paper's dwell time.
-        val track = FrameLayout(ctx).apply { background = rounded(Tok.TRACK, 2f) }
         track.addView(progress, FrameLayout.LayoutParams(MATCH, MATCH))
-        content.addView(track, LinearLayout.LayoutParams(MATCH, 3).margins(t = 30))
+        content.addView(track, LinearLayout.LayoutParams(MATCH, 3).margins(t = 28))
 
         stage.addView(content, FrameLayout.LayoutParams(MATCH, MATCH))
         stage.addView(empty, FrameLayout.LayoutParams(MATCH, MATCH))
+        applyTheme(theme)
+    }
+
+    fun applyTheme(t: Theme) {
+        theme = t
+        stage.background = t.grid?.let { GridDrawable(t.bg, it) } ?: android.graphics.drawable.ColorDrawable(t.bg)
+        title.setTextColor(t.title)
+        badge.setTextColor(t.text)
+        badge.background = GradientDrawable().apply { cornerRadius = 6f; setStroke(2, t.text) }
+        date.setTextColor(t.muted)
+        clock.setTextColor(t.text)
+        clockDate.setTextColor(t.muted)
+        body.text.paint.color = t.body
+        body.text.paint.typeface = Fonts.sans(ctx, 400)
+        body.text.invalidate()
+        body.image.colorFilter = t.graphicFilter()
+        authors.setTextColor(t.text)
+        qrBox.background = rounded(t.qrBg, 10f)
+        track.background = rounded(t.track, 2f)
+        progress.background = rounded(t.accent, 2f)
+        empty.setTextColor(t.muted)
+        paper?.let { bindTags(it); authors.text = authorText(it); qr.setImageBitmap(qrBitmap(it.url, 290, t.qrFg, t.qrBg)) }
     }
 
     fun showEmpty(message: String? = null) {
@@ -135,30 +140,42 @@ class Slide(private val ctx: Context, stage: FrameLayout) {
     }
 
     fun bind(p: Paper, bitmap: Bitmap?) {
+        paper = p
         empty.visibility = View.GONE
         content.visibility = View.VISIBLE
-        title.text = p.title
-        journal.text = p.abbrev
+        title.text = clean(p.title)
+        badge.text = p.abbrev
         date.text = formatDate(p.published)
-        pills.removeAllViews()
-        p.topics.take(2).forEachIndexed { i, t ->
-            pills.addView(pill(ctx, t), LinearLayout.LayoutParams(WRAP, WRAP).margins(l = if (i == 0) 0 else 10))
-        }
+        bindTags(p)
         if (bitmap != null) {
-            graphic.setImageBitmap(bitmap)
-            card.visibility = View.VISIBLE
+            body.image.setImageBitmap(bitmap)
+            body.aspect = bitmap.width.toFloat() / bitmap.height
         } else {
-            graphic.setImageDrawable(null)
-            card.visibility = View.GONE
+            body.image.setImageDrawable(null)
+            body.aspect = null
         }
         authors.text = authorText(p)
-        // Without a graphic the abstract gets the whole lower area, so let it run larger.
-        abstract.maxSize = if (bitmap != null) 19f else 26f
-        abstract.minSize = if (bitmap != null) 15f else 18f
-        authors.px(if (bitmap != null) 18f else 20f)
-        abstract.text = p.abstract.ifBlank { "Abstract not available in the feed. Scan the code to open the paper." }
-        qr.setImageBitmap(qrBitmap(p.url, 280))
+        body.text.text = clean(p.abstract).ifBlank { "Abstract not available in the feed. Scan the code to open the paper." }
+        qr.setImageBitmap(qrBitmap(p.url, 290, theme.qrFg, theme.qrBg))
     }
+
+    private fun bindTags(p: Paper) {
+        tags.removeAllViews()
+        p.topics.take(2).forEachIndexed { i, topic ->
+            val dot = View(ctx).apply {
+                background = GradientDrawable().apply { shape = GradientDrawable.OVAL; setColor(theme.topicColor(topic)) }
+            }
+            val label = TextView(ctx).apply {
+                text = topic; px(17f); typeface = Fonts.sans(ctx, 400); setTextColor(theme.text)
+            }
+            tags.addView(dot, LinearLayout.LayoutParams(10, 10).margins(l = if (i == 0) 0 else 22))
+            tags.addView(label, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 8))
+        }
+    }
+
+    private fun clean(s: String): String =
+        android.text.Html.fromHtml(s, android.text.Html.FROM_HTML_MODE_LEGACY).toString()
+            .replace(Regex("\\s+"), " ").trim()
 
     private fun authorText(p: Paper): CharSequence {
         val a = p.authors
@@ -172,13 +189,13 @@ class Slide(private val ctx: Context, stage: FrameLayout) {
             if (sb.isNotEmpty()) sb.append("\n")
             val start = sb.length
             sb.append(p.lab)
-            sb.setSpan(ForegroundColorSpan(Tok.MUTED), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            sb.setSpan(ForegroundColorSpan(theme.muted), start, sb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
         }
         return sb
     }
 
     private fun formatDate(iso: String): String = try {
-        "Published " + LocalDate.parse(iso.take(10)).format(DateTimeFormatter.ofPattern("MMM d, yyyy", Locale.US))
+        LocalDate.parse(iso.take(10)).format(DateTimeFormatter.ofPattern("MMM d, yyyy", Locale.US))
     } catch (e: Exception) { "" }
 }
 
@@ -198,8 +215,18 @@ class ScreensaverController(private val ctx: Context) {
     private var web: WebGraphics? = null
     private var progressAnim: ObjectAnimator? = null
     private val advanceRunnable = Runnable { advance() }
+    val settings = Settings(ctx)
+    private var shownTheme: Theme? = null
+
+    /** Re-read settings now (after the panel changes them). */
+    fun applySettings() {
+        val t = settings.currentTheme()
+        if (t != shownTheme) { shownTheme = t; slide.applyTheme(t) }
+        if (papers.isNotEmpty()) showCurrent(animate = false)
+    }
 
     fun start() {
+        shownTheme = settings.currentTheme().also { slide.applyTheme(it) }
         papers = repo.cached()
         if (papers.isEmpty()) slide.showEmpty() else { showCurrent(animate = false); backfillGraphics() }
         refreshJob?.cancel()
@@ -283,7 +310,10 @@ class ScreensaverController(private val ctx: Context) {
         scope.launch {
             val bmp = withContext(Dispatchers.IO) { repo.loadBitmap(p) }
             val content = slide.content
+            val dwell = settings.secondsPerPaper * 1000L
             val bind = {
+                val t = settings.currentTheme()
+                if (t != shownTheme) { shownTheme = t; slide.applyTheme(t) }
                 slide.bind(p, bmp)
                 // Small random drift each slide to spread static pixels (burn-in care).
                 content.translationX = Random.nextInt(-10, 11).toFloat()
@@ -301,17 +331,16 @@ class ScreensaverController(private val ctx: Context) {
             progressAnim?.cancel()
             slide.progress.scaleX = 0f
             progressAnim = ObjectAnimator.ofFloat(slide.progress, "scaleX", 0f, 1f).apply {
-                duration = DWELL_MS
+                duration = dwell
                 interpolator = LinearInterpolator()
                 start()
             }
-            handler.postDelayed(advanceRunnable, DWELL_MS)
+            handler.postDelayed(advanceRunnable, dwell)
         }
     }
 
     companion object {
         const val WEB_GRAPHICS = false
-        const val DWELL_MS = 45_000L
         const val FADE_MS = 600L
         const val REFRESH_MS = 3 * 60 * 60 * 1000L
         const val CHECK_MS = 30 * 60 * 1000L
