@@ -46,7 +46,11 @@ def strip_html(s):
         return ""
     s = re.sub(r"(?is)<(script|style).*?</\1>", " ", s)
     s = TAG_RE.sub(" ", s)
-    s = html.unescape(s)
+    for _ in range(3):  # some feeds escape entities twice ("&amp;gt;")
+        u = html.unescape(s)
+        if u == s:
+            break
+        s = u
     return re.sub(r"\s+", " ", s).strip()
 
 

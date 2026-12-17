@@ -2,6 +2,7 @@
 import datetime as dt
 import io
 import re
+from html import unescape
 
 from PIL import Image
 
@@ -56,6 +57,9 @@ def fetch_image(p):
                 im = im.resize((MAX_W, round(im.height * MAX_W / im.width)), Image.LANCZOS)
             if im.width < 120 or im.height < 60:
                 continue  # logos/spacers, not a graphic
+            if not 0.6 <= im.width / im.height <= 12:
+                print(f"  image rejected (odd shape {im.width}x{im.height}) {u}")
+                continue
             IMG.mkdir(parents=True, exist_ok=True)
             im.save(path, "PNG")
             return f"img/{name}"
@@ -96,6 +100,9 @@ def main():
     papers.sort(key=lambda p: -p["score"])
     chosen = [p for p in papers if p["score"] > 0][:n]
 
+    for p in chosen:  # older pipeline runs may have stored text with leftover entities
+        for k in ("title", "abstract"):
+            p[k] = re.sub(r"\s+", " ", unescape(unescape(p.get(k) or ""))).strip()
     out = []
     for p in chosen:
         img = fetch_image(p)
