@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:33:20+00:00",
+ "generated_at": "2026-12-17T06:09:05+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -206,7 +206,7 @@
     "Luca Dell’Amico"
    ],
    "lab": "Dell’Amico Lab · University of Padua",
-   "abstract": "We report an organocatalytic enantioselective [2π + 2σ] cycloaddition mediated by visible-light for the dearomatization of indoles. The transformation provides rapid access to complex and sp3-rich indoline-based polycycles with high levels of diastereocontrol and enantiocontrol (up to &gt; 20:1 d.r. and 95% ee), through the triplet-state reactivity of a chiral iminium ion. Central to the development of this process was the identification of a suitable chiral primary amine organocatalyst, together with the generation and spectroscopic characterization of the corresponding triplet excited state by time-resolved electron paramagnetic resonance (EPR) spectroscopy. The methodology displays broad substrate scope (31 examples) across diverse indoles, bicyclobutanes, and exocyclic alkenes, providing efficient access to highly functionalized bicyclo[2.1.1]hexanes and valuable spirocyclic indoline architectures.",
+   "abstract": "We report an organocatalytic enantioselective [2π + 2σ] cycloaddition mediated by visible-light for the dearomatization of indoles. The transformation provides rapid access to complex and sp3-rich indoline-based polycycles with high levels of diastereocontrol and enantiocontrol (up to > 20:1 d.r. and 95% ee), through the triplet-state reactivity of a chiral iminium ion. Central to the development of this process was the identification of a suitable chiral primary amine organocatalyst, together with the generation and spectroscopic characterization of the corresponding triplet excited state by time-resolved electron paramagnetic resonance (EPR) spectroscopy. The methodology displays broad substrate scope (31 examples) across diverse indoles, bicyclobutanes, and exocyclic alkenes, providing efficient access to highly functionalized bicyclo[2.1.1]hexanes and valuable spirocyclic indoline architectures.",
    "image": "img/10-1021-acscatal-6c08469.png",
    "image_remote": null,
    "image_rss": [],
@@ -531,35 +531,6 @@
    "url": "https://doi.org/10.1021/acs.joc.6c02016"
   },
   {
-   "doi": "10.1021/acs.orglett.6c04489",
-   "title": "Stereoselective Access to C -Benzyl Glycosides through Nitrogen-Atom Deletion",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-05",
-   "authors": [
-    "Zhichao Zhang",
-    "Ting Chen",
-    "Yaoyao Liu",
-    "Pan Fang",
-    "Wei‐Jun Kong"
-   ],
-   "lab": "Kong Lab · Tongji University",
-   "abstract": "C-glycosides are biologically and pharmaceutically important scaffolds. Herein, we report a skeletal-editing strategy for the stereoselective synthesis of C-benzyl glycosides via nitrogen atom deletion of N-benzyl glycosides using commercially available O-(2,4-dinitrophenyl)hydroxylamine (N4) under mild, transition-metal-free conditions. This method furnishes diverse C-benzylpyranosides and furanosides with excellent functional group tolerance, enabling the rapid synthesis of the bioactive C-benzyl analogue of dapagliflozin 2N.",
-   "image": "img/10-1021-acs-orglett-6c04489.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3"
-   ],
-   "score": 62,
-   "why": "Nitrogen deletion converts N-benzyl glycosides into stable C-glycoside drug analogues.",
-   "highlights": [
-    "skeletal-editing strategy",
-    "nitrogen atom deletion"
-   ],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04489"
-  },
-  {
    "doi": "10.1021/acs.joc.6c02513",
    "title": "Diastereoselective Difunctionalization of Cyclic Enamides via Copper-Catalyzed Alkynylations of β-(Halo)iminium Ions",
    "journal": "J. Org. Chem.",
@@ -702,7 +673,7 @@
     "Yan‐Jun Xu"
    ],
    "lab": "Xu Lab · Sichuan Normal University",
-   "abstract": "We disclosed a Pd(II)/MnO2 dual catalytic system that enabled the direct, stereoretentive oxidative Heck arylation of chiral α,β-unsaturated lactams with arylboronic acids. This base-free protocol delivered privileged 4-aryl-5,6-dihydropyridin-2-one scaffolds as key pharmacophores of FXIa inhibitors with &gt;99% ee retention, overcoming the classical limitations of base-induced racemization and poor chemoselectivity. The process leveraged a synergistic Pd(0)/Pd(II) cycle modulated by phenanthroline ligands and MnO2-mediated aerobic reoxidation, allowing catalytic turnover under an O2 atmosphere. With broad substrate scope, gram-scale feasibility, and compatibility with amino acid functionalities, this method facilitated the rapid diversification of bioactive cores. It has been successfully applied to the synthesis of a series of FXIa inhibitor candidates, among which compound H exhibited promising activity (IC50 = 2.0 μM). This work established a general and sustainable platform for the expedited discovery of anticoagulant therapeutics.",
+   "abstract": "We disclosed a Pd(II)/MnO2 dual catalytic system that enabled the direct, stereoretentive oxidative Heck arylation of chiral α,β-unsaturated lactams with arylboronic acids. This base-free protocol delivered privileged 4-aryl-5,6-dihydropyridin-2-one scaffolds as key pharmacophores of FXIa inhibitors with >99% ee retention, overcoming the classical limitations of base-induced racemization and poor chemoselectivity. The process leveraged a synergistic Pd(0)/Pd(II) cycle modulated by phenanthroline ligands and MnO2-mediated aerobic reoxidation, allowing catalytic turnover under an O2 atmosphere. With broad substrate scope, gram-scale feasibility, and compatibility with amino acid functionalities, this method facilitated the rapid diversification of bioactive cores. It has been successfully applied to the synthesis of a series of FXIa inhibitor candidates, among which compound H exhibited promising activity (IC50 = 2.0 μM). This work established a general and sustainable platform for the expedited discovery of anticoagulant therapeutics.",
    "image": "img/10-1021-acs-joc-6c00795.png",
    "image_remote": null,
    "image_rss": [],
@@ -844,7 +815,7 @@
     "Javier Mateos"
    ],
    "lab": "Mateos Lab · University of Vienna",
-   "abstract": "The formation of linchpins is a powerful strategy for increasing molecular complexity. Chalcogenonium salts have become valuable intermediates for molecular diversification, owing to their exceptional chemoselectivity in arene C–H functionalization and a synthetic versatility comparable to that of halides and pseudohalides. Sulfonium group introduction through an isohypsic process from S(IV) precursors requires activation with strong acids or anhydrides. Here, we report the direct synthesis of selenonium salts from bench-stable Se(III) cationic selenuranes using a simple “mix-and-stir” protocol. The transformation proceeds under air at ambient temperature and requires no exogenous activators. Mechanistic investigations reveal high sensitivity to electronic effects (ρ = −10), whereas site selectivity is determined by the rate-limiting deprotonation step (kH/kD = 2.3). The method is scalable to 10.0 mmol (&gt;6.2 g) and provides direct access to selenonium salts derived from complex molecules. The resulting selenonium salts serve as versatile linchpins for photochemical, nucleophilic, and transition-metal-catalyzed transformations, enabling late-stage molecular diversification.",
+   "abstract": "The formation of linchpins is a powerful strategy for increasing molecular complexity. Chalcogenonium salts have become valuable intermediates for molecular diversification, owing to their exceptional chemoselectivity in arene C–H functionalization and a synthetic versatility comparable to that of halides and pseudohalides. Sulfonium group introduction through an isohypsic process from S(IV) precursors requires activation with strong acids or anhydrides. Here, we report the direct synthesis of selenonium salts from bench-stable Se(III) cationic selenuranes using a simple “mix-and-stir” protocol. The transformation proceeds under air at ambient temperature and requires no exogenous activators. Mechanistic investigations reveal high sensitivity to electronic effects (ρ = −10), whereas site selectivity is determined by the rate-limiting deprotonation step (kH/kD = 2.3). The method is scalable to 10.0 mmol (>6.2 g) and provides direct access to selenonium salts derived from complex molecules. The resulting selenonium salts serve as versatile linchpins for photochemical, nucleophilic, and transition-metal-catalyzed transformations, enabling late-stage molecular diversification.",
    "image": "img/10-1021-jacs-6c18929.png",
    "image_remote": null,
    "image_rss": [],
@@ -914,6 +885,38 @@
     "fluoro- and alkoxy-substituted arenes"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c04281"
+  },
+  {
+   "doi": "10.1021/acs.joc.6c02232",
+   "title": "Copper Triflate as a Bifunctional Catalyst Enables the Mannich Reaction of Aza-Achmatowicz Rearrangement Products with 1,3-Dicarbonyl Compounds",
+   "journal": "J. Org. Chem.",
+   "abbrev": "JOC",
+   "published": "2026-12-07",
+   "authors": [
+    "Shixiu Hu",
+    "Shiji Chen",
+    "Shujun You",
+    "Jialong Li",
+    "Yuxiao Li",
+    "Wanxi Fu",
+    "Rongbiao Tong",
+    "Lixin Liang"
+   ],
+   "lab": "Liang Lab · Guangxi University",
+   "abstract": "The aza-Achmatowicz rearrangement is a powerful transformation that provides an easy access to functionalized piperidines. However, direct functionalization methods for Aza-Achmatowicz rearrangement products are quite limited due to their intrinsic instability and facile aromatization. Herein, we report the first Cu(OTf)2-catalyzed Mannich reaction of aza-Achmatowicz products with 1,3-dicarbonyl compounds, which delivers C2-malonate-substituted piperidinones (22 examples, up to 98% yield) or piperidine-fused [6,5]-bicyclic products (19 examples, up to 94% yield). The latter were derived from a Mannich reaction and concomitant oxa-Michael cyclization. This protocol demonstrates broad substrate scope, gram-scale scalability, and versatile product derivatizations. It thereby offers a new and straightforward entry to 2-substituted piperidines and bicyclic piperidine-fused dihydrofurans. This method greatly extends the synthetic utility of the aza-Achmatowicz rearrangement beyond its classic domain.",
+   "image": "img/10-1021-acs-joc-6c02232.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 48,
+   "why": "Copper catalysis functionalizes Achmatowicz products to give substituted piperidinones.",
+   "highlights": [
+    "2-substituted piperidines",
+    "broad substrate scope, gram-scale scalability"
+   ],
+   "url": "https://doi.org/10.1021/acs.joc.6c02232"
   }
  ]
 }
