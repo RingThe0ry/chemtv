@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:41:15+00:00",
+ "generated_at": "2026-12-17T16:38:53+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -922,32 +922,35 @@
    "url": "https://doi.org/10.1021/jacs.6c20965"
   },
   {
-   "doi": "10.1021/acs.orglett.6c04267",
-   "title": "Boronyl Radical-Catalyzed Cycloaddition for the Synthesis of Monofluorocyclopentenes and Monofluorocyclopentadienes",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-14",
+   "doi": "10.1021/acs.joc.6c02016",
+   "title": "Non-Nucleophilic Catalytic Pd(II) Enables Arylation of Biologically Significant 2-Arylbenzazoles via C− X ( X = F/Cl) Bond Cleavage",
+   "journal": "J. Org. Chem.",
+   "abbrev": "JOC",
+   "published": "2026-12-09",
    "authors": [
-    "Yingying Wang",
-    "Saima Perveen",
-    "Zhengwei Ding",
-    "Pengfei Li"
+    "Mohit Maingle",
+    "Saigal Saigal",
+    "Ritwick Khanra",
+    "Nishant Sharma",
+    "Suraj Prajapati",
+    "Mansi Pawar",
+    "Kapileswar Seth"
    ],
-   "lab": "",
-   "abstract": "Monofluorocyclopentenes are valuable fluorinated motifs in medicinal chemistry, but their modular syntheses remain challenging. Herein, we report an effective method for the synthesis of monofluorocyclopentenes via boronyl radical-catalyzed (3+2) cycloaddition of difluorocyclopropyl ketones with alkenes. The method can be extended to the synthesis of monofluorocyclopentadienes. This strategy enables the step-efficient construction of diverse five-membered ring molecules with pharmacologically relevant fluorinated motifs as well as bioisosteres of amide bonds.",
-   "image": "img/10-1021-acs-orglett-6c04267.png",
+   "lab": "Seth Lab · National Institute of Pharmaceutical Education and Research",
+   "abstract": "A non-nucleophilic Pd(II) center is reported as a new catalyst system for the Suzuki−Miyaura cross-coupling of 2-arylbenzazoles through directed/non-directed C−F/C−Cl bond cleavage. Catalytic 1,1,1-trifluoroethanol plays a pivotal role in regulating the catalytic activity of the Pd(II) center. A broad substrate scope with variations of 2-arylbenzazoles and arylboronic acids, plus challenging sequential bis-arylation, allows scope of diversity creation. The electronic properties of the benzazole and bond strength play a decisive role in competitive C−F vs C−Cl and C−F vs C−H bond activation, displaying a high degree of chemo/regioselective outcomes.",
+   "image": "img/10-1021-acs-joc-6c02016.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
-    "Bioisosteres · sp3"
+    "Cross-coupling · C–N"
    ],
    "score": 52,
-   "why": "Radical cycloaddition gives monofluorocyclopentenes, proposed amide-bond bioisosteres.",
+   "why": "Suzuki coupling through C–F/C–Cl cleavage on benzazoles gives selective arylation of heteroaryl cores.",
    "highlights": [
-    "bioisosteres of amide bonds",
-    "boronyl radical-catalyzed (3+2) cycloaddition"
+    "Suzuki−Miyaura cross-coupling of 2-arylbenzazoles",
+    "directed/non-directed C−F/C−Cl bond cleavage"
    ],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04267"
+   "url": "https://doi.org/10.1021/acs.joc.6c02016"
   }
  ]
 }
