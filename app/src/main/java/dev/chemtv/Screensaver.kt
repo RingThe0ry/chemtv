@@ -35,6 +35,23 @@ import kotlin.random.Random
 private const val MATCH = android.view.ViewGroup.LayoutParams.MATCH_PARENT
 private const val WRAP = android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 
+/**
+ * Pads a single-line, all-caps label so the capital letters sit exactly centred:
+ * the font's ascent/descent space is uneven around caps, so compensate per side.
+ */
+fun capCenteredPadding(tv: TextView, horizontal: Int, vertical: Int) {
+    val fm = tv.paint.fontMetrics
+    val bounds = android.graphics.Rect()
+    tv.paint.getTextBounds("H", 0, 1, bounds)
+    val capH = -bounds.top.toFloat()
+    val above = -fm.ascent - capH      // space inside the line box above cap height
+    val below = fm.descent             // space inside the line box below the baseline
+    val top = (vertical - above).coerceAtLeast(0f)
+    val bottom = (vertical - below).coerceAtLeast(0f)
+    val extra = maxOf(above + top, below + bottom)
+    tv.setPadding(horizontal, (extra - above).toInt(), horizontal, (extra - below).toInt())
+}
+
 /** The "Flow" layout from the Round 2 mockups, built at 1920×1080 design px. */
 class Slide(private val ctx: Context, private val stage: FrameLayout) {
     val content = LinearLayout(ctx).apply {
@@ -51,10 +68,11 @@ class Slide(private val ctx: Context, private val stage: FrameLayout) {
         letterSpacing = -0.01f
     }
     private val badge = TextView(ctx).apply {
-        px(15f); typeface = Fonts.sans(ctx, 700); letterSpacing = 0.06f
-        setPadding(10, 4, 10, 4); includeFontPadding = false; isAllCaps = true
+        px(19f); typeface = Fonts.sans(ctx, 600); letterSpacing = 0.06f
+        includeFontPadding = false; isAllCaps = true
+        capCenteredPadding(this, horizontal = 14, vertical = 8)
     }
-    private val date = TextView(ctx).apply { px(17f); typeface = Fonts.sans(ctx, 400) }
+    private val date = TextView(ctx).apply { px(20f); typeface = Fonts.sans(ctx, 400); includeFontPadding = false }
     private val tags = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
     private val clock = TextClock(ctx).apply {
         format12Hour = "h:mm"; format24Hour = "H:mm"
@@ -66,8 +84,8 @@ class Slide(private val ctx: Context, private val stage: FrameLayout) {
     }
     private val body = FlowBody(ctx)
     private val authors = TextView(ctx).apply {
-        px(16f); typeface = Fonts.sans(ctx, 400); setLineSpacing(0f, 1.45f)
-        maxLines = 6; ellipsize = android.text.TextUtils.TruncateAt.END
+        px(21f); typeface = Fonts.sans(ctx, 400); setLineSpacing(0f, 1.35f)
+        maxLines = 5; ellipsize = android.text.TextUtils.TruncateAt.END
     }
     private val qr = ImageView(ctx)
     private val qrBox = FrameLayout(ctx).apply { setPadding(10, 10, 10, 10) }
@@ -86,9 +104,9 @@ class Slide(private val ctx: Context, private val stage: FrameLayout) {
         left.addView(title, LinearLayout.LayoutParams(MATCH, WRAP))
         val meta = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
         meta.addView(badge)
-        meta.addView(date, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 16))
-        meta.addView(tags, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 22))
-        left.addView(meta, LinearLayout.LayoutParams(MATCH, WRAP).margins(t = 14))
+        meta.addView(date, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 20))
+        meta.addView(tags, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 28))
+        left.addView(meta, LinearLayout.LayoutParams(MATCH, WRAP).margins(t = 18))
         header.addView(left, LinearLayout.LayoutParams(0, WRAP, 1f))
         val clockCol = LinearLayout(ctx).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.END }
         clockCol.addView(clock)
@@ -99,8 +117,8 @@ class Slide(private val ctx: Context, private val stage: FrameLayout) {
         // Authors + QR block (bottom-right of the flow body).
         val block = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.BOTTOM }
         block.addView(authors, LinearLayout.LayoutParams(0, WRAP, 1f))
-        qrBox.addView(qr, FrameLayout.LayoutParams(116, 116))
-        block.addView(qrBox, LinearLayout.LayoutParams(136, 136).margins(l = 20))
+        qrBox.addView(qr, FrameLayout.LayoutParams(130, 130))
+        block.addView(qrBox, LinearLayout.LayoutParams(150, 150).margins(l = 24))
         body.block = block
         content.addView(body, LinearLayout.LayoutParams(MATCH, 0, 1f).margins(t = 28))
 
@@ -166,10 +184,10 @@ class Slide(private val ctx: Context, private val stage: FrameLayout) {
                 background = GradientDrawable().apply { shape = GradientDrawable.OVAL; setColor(theme.topicColor(topic)) }
             }
             val label = TextView(ctx).apply {
-                text = topic; px(17f); typeface = Fonts.sans(ctx, 400); setTextColor(theme.text)
+                text = topic; px(20f); typeface = Fonts.sans(ctx, 400); setTextColor(theme.text); includeFontPadding = false
             }
-            tags.addView(dot, LinearLayout.LayoutParams(10, 10).margins(l = if (i == 0) 0 else 22))
-            tags.addView(label, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 8))
+            tags.addView(dot, LinearLayout.LayoutParams(12, 12).margins(l = if (i == 0) 0 else 28))
+            tags.addView(label, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 10))
         }
     }
 

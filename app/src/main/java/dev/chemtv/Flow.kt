@@ -56,18 +56,36 @@ class FlowBody(ctx: Context) : ViewGroup(ctx) {
         if (a == null || a <= 0f) {
             iw = 0; ih = 0
         } else {
-            val maxW = w * 0.65f
-            val maxH = h * (if (a < 1.2f) 0.85f else 0.6f)
+            val maxW = w * 0.7f
+            val maxH = h * (if (a < 1.2f) 0.85f else 0.62f)
             if (a >= maxW / maxH) { iw = maxW.roundToInt(); ih = (maxW / a).roundToInt() }
             else { ih = maxH.roundToInt(); iw = (maxH * a).roundToInt() }
         }
-        bw = min(560, max(380, w - (if (iw > 0) iw + gapH else 0)))
-        image.measure(MeasureSpec.makeMeasureSpec(iw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(ih, MeasureSpec.EXACTLY))
+        bw = min(600, max(420, w - (if (iw > 0) iw + gapH else 0)))
         block?.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(h, MeasureSpec.AT_MOST))
         val bh = block?.measuredHeight ?: 0
-        text.region = FlowText.Region(w, h,
+        fun region() = FlowText.Region(w, h,
             leftW = if (iw > 0) iw + gapH else 0, leftFromY = h - ih - gapV,
             rightW = if (bh > 0) bw + gapH else 0, rightFromY = h - bh - gapV)
+
+        var laid = text.prepare(region())
+        // If the abstract ends well above the graphic, grow the graphic into the empty space.
+        if (a != null && a > 0f && laid != null) {
+            val free = (h - ih - gapV) - laid.height
+            if (free > 24) {
+                val maxIw = min(w * 0.82f, (w - 420 - gapH).toFloat())
+                var nh = min(h * 0.85f, (ih + free - 8).toFloat())
+                var nw = nh * a
+                if (nw > maxIw) { nw = maxIw; nh = nw / a }
+                if (nh > ih) {
+                    iw = nw.roundToInt(); ih = nh.roundToInt()
+                    bw = min(600, max(420, w - iw - gapH))
+                    block?.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(h, MeasureSpec.AT_MOST))
+                    laid = text.prepare(region())
+                }
+            }
+        }
+        image.measure(MeasureSpec.makeMeasureSpec(iw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(ih, MeasureSpec.EXACTLY))
         text.measure(MeasureSpec.makeMeasureSpec(w, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(h, MeasureSpec.EXACTLY))
         setMeasuredDimension(w, h)
     }
@@ -89,8 +107,8 @@ class FlowText(ctx: Context) : View(ctx) {
     var text: CharSequence = ""
         set(v) { field = v; laid = null; invalidate() }
     val paint = TextPaint(TextPaint.ANTI_ALIAS_FLAG)
-    var maxSize = 34f
-    var minSize = 19f
+    var maxSize = 27f
+    var minSize = 20f
     var lineMult = 1.5f
     private var laid: StaticLayout? = null
 
@@ -130,6 +148,12 @@ class FlowText(ctx: Context) : View(ctx) {
             }
             size -= 1f
         }
+    }
+
+    /** Lay the text out for [r] now (used by FlowBody to size the graphic). */
+    fun prepare(r: Region): StaticLayout? {
+        region = r
+        return laid ?: build(r).also { laid = it }
     }
 
     override fun onDraw(canvas: Canvas) {
