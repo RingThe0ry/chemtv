@@ -1,4 +1,4 @@
-outcome: success  release: success  sha: 5a75826  run: 10
+outcome: success  release: success  sha: fdb004e  run: 11
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 > Task :preBuild UP-TO-DATE
@@ -12,19 +12,19 @@ Daemon will be stopped at the end of the build
 > Task :buildKotlinToolingMetadata
 > Task :checkKotlinGradlePluginConfigurationErrors
 > Task :generateReleaseBuildConfig
-> Task :generateReleaseResValues
 > Task :checkReleaseAarMetadata
+> Task :generateReleaseResValues
 > Task :mapReleaseSourceSetPaths
 > Task :generateReleaseResources
-> Task :packageReleaseResources
 > Task :mergeReleaseResources
+> Task :packageReleaseResources
 > Task :createReleaseCompatibleScreenManifests
 > Task :extractDeepLinksRelease
+> Task :parseReleaseLocalResources
 > Task :processReleaseMainManifest
 > Task :processReleaseManifest
-> Task :parseReleaseLocalResources
-> Task :desugarReleaseFileDependencies
 > Task :javaPreCompileRelease
+> Task :desugarReleaseFileDependencies
 > Task :mergeReleaseStartupProfile
 > Task :processReleaseManifestForPackage
 > Task :mergeReleaseArtProfile
@@ -32,17 +32,20 @@ Daemon will be stopped at the end of the build
 > Task :compileReleaseShaders NO-SOURCE
 > Task :generateReleaseAssets UP-TO-DATE
 > Task :mergeReleaseAssets
-> Task :extractReleaseVersionControlInfo
 > Task :compressReleaseAssets
+> Task :extractReleaseVersionControlInfo
 > Task :processReleaseResources
 > Task :collectReleaseDependencies
 > Task :sdkReleaseDependencyData
 > Task :validateSigningRelease
 > Task :writeReleaseAppMetadata
-> Task :optimizeReleaseResources
 > Task :writeReleaseSigningConfigVersions
+> Task :optimizeReleaseResources
 > Task :mergeExtDexRelease
+
 > Task :compileReleaseKotlin
+w: file:///home/runner/work/chemtv/chemtv/app/src/main/java/dev/chemtv/Flow.kt:84:21 The value 'text.prepare(region())' assigned to 'var laid: StaticLayout? defined in dev.chemtv.FlowBody.onMeasure' is never used
+
 > Task :compileReleaseJavaWithJavac
 > Task :dexBuilderRelease
 > Task :mergeReleaseGlobalSynthetics
@@ -53,10 +56,10 @@ Daemon will be stopped at the end of the build
 > Task :packageRelease
 > Task :createReleaseApkListingFileRedirect
 > Task :assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797487914682.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797488581785.json
 
-BUILD SUCCESSFUL in 28s
+BUILD SUCCESSFUL in 27s
 43 actionable tasks: 43 executed
 chemtv-release.apk
 output-metadata.json
--rw-r--r-- 1 runner runner 1959448 Dec 17 06:12 chemtv.apk
+-rw-r--r-- 1 runner runner 1959788 Dec 17 06:23 chemtv.apk
