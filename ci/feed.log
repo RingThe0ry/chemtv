@@ -1,11 +1,18 @@
-ok   JACS                   213 items  crossref:1520-5126
-ok   ACIE                   169 items  https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss
+ok   JACS                    23 items  https://pubs.acs.org/rss/jacsat/asap.xml
+ok   JACS                   203 items  crossref:1520-5126
+FAIL ACIE https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss: HTTP 403
 ok   Nat. Chem.               8 items  https://www.nature.com/nchem.rss
-ok   Org. Lett.             115 items  crossref:1523-7052
-ok   JOC                     74 items  crossref:1520-6904
-ok   ACS Catal.              83 items  crossref:2155-5435
-ok   J. Med. Chem.           51 items  crossref:1520-4804
-ok   ACS Med. Chem. Lett.    17 items  crossref:1948-5875
-730 papers in feeds, 730 within 14 days
+ok   Org. Lett.               6 items  https://pubs.acs.org/rss/orlef7/asap.xml
+ok   Org. Lett.             109 items  crossref:1523-7052
+ok   JOC                     11 items  https://pubs.acs.org/rss/joceah/asap.xml
+ok   JOC                     72 items  crossref:1520-6904
+ok   ACS Catal.              23 items  https://pubs.acs.org/rss/accacs/asap.xml
+ok   ACS Catal.              75 items  crossref:2155-5435
+ok   J. Med. Chem.            6 items  https://pubs.acs.org/rss/jmcmar/asap.xml
+ok   J. Med. Chem.           49 items  crossref:1520-4804
+ok   ACS Med. Chem. Lett.     4 items  https://pubs.acs.org/rss/amclct/asap.xml
+ok   ACS Med. Chem. Lett.    18 items  crossref:1948-5875
+538 papers in feeds, 538 within 14 days
 shortlisted 80 papers -> data/candidates.json
-feed.json: 30 papers (6 with graphics), ranked by claude
+  image failed https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c08573/1/cs-2026-08573g_0007.svg?Expires=2147483647&amp;Signature=uwDlM4USScZEu5qE4~zHgeDG1a7dcQNkpSuhwPrTlHbNPo8R5ese6NnqchHRPrF0VIWEz7E1UT5ydfQyat712jue1-10K-h5QXHc6GhvGu1E-n1X7JymX6Bd5e9CW0GKCAJVfmMJy6qpYu6gjkHBcmm4f0VLatxn8YDoT5yu8Tqt82YlF9YkTI0qpmcPD2Hn5KVAy8bTNfok6RYM9Lf7P8vrmfBl4ScX7NXQGpCStlbKiFfuLarZEKnz143RJMBT0QxL20Kf55CLahe2b~lK5t9ig7KIJj1MzMM5rrkAcuh25joJ4lb9dASNGjp~kGIPUWq9VoXl8t5nFRMFaziMmw__&amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA: cannot identify image file <_io.BytesIO object at 0x7fbae3c95d50>
+feed.json: 30 papers (5 with graphics), ranked by claude
