@@ -40,6 +40,12 @@ class FlowBody(ctx: Context) : ViewGroup(ctx) {
     private val gapH = 72
     private val gapV = 36
 
+    companion object {
+        const val BLOCK_MIN = 440
+        const val TEXT_BASE = 27f
+        const val TEXT_MAX = 31f
+    }
+
     init {
         addView(text)
         addView(image)
@@ -61,7 +67,8 @@ class FlowBody(ctx: Context) : ViewGroup(ctx) {
             if (a >= maxW / maxH) { iw = maxW.roundToInt(); ih = (maxW / a).roundToInt() }
             else { ih = maxH.roundToInt(); iw = (maxH * a).roundToInt() }
         }
-        bw = min(600, max(420, w - (if (iw > 0) iw + gapH else 0)))
+        bw = min(600, max(BLOCK_MIN, w - (if (iw > 0) iw + gapH else 0)))
+        text.maxSize = TEXT_BASE
         block?.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(h, MeasureSpec.AT_MOST))
         val bh = block?.measuredHeight ?: 0
         fun region() = FlowText.Region(w, h,
@@ -73,16 +80,27 @@ class FlowBody(ctx: Context) : ViewGroup(ctx) {
         if (a != null && a > 0f && laid != null) {
             val free = (h - ih - gapV) - laid.height
             if (free > 24) {
-                val maxIw = min(w * 0.82f, (w - 420 - gapH).toFloat())
+                val maxIw = min(w * 0.82f, (w - BLOCK_MIN - gapH).toFloat())
                 var nh = min(h * 0.85f, (ih + free - 8).toFloat())
                 var nw = nh * a
                 if (nw > maxIw) { nw = maxIw; nh = nw / a }
                 if (nh > ih) {
                     iw = nw.roundToInt(); ih = nh.roundToInt()
-                    bw = min(600, max(420, w - iw - gapH))
+                    bw = min(600, max(BLOCK_MIN, w - iw - gapH))
                     block?.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(h, MeasureSpec.AT_MOST))
                     laid = text.prepare(region())
                 }
+            }
+        }
+        // Still a gap (a wide graphic that hit its width limit)? Let the abstract grow a little to close it.
+        if (a != null && a > 0f) {
+            while (laid != null && text.maxSize < TEXT_MAX) {
+                val freeNow = (h - ih - gapV) - laid.height
+                if (freeNow < text.paint.textSize * 1.6f) break
+                text.maxSize += 1f
+                val next = text.prepare(region())
+                if (next == null || next.height > h - ih - gapV) { text.maxSize -= 1f; laid = text.prepare(region()); break }
+                laid = next
             }
         }
         image.measure(MeasureSpec.makeMeasureSpec(iw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(ih, MeasureSpec.EXACTLY))
@@ -108,6 +126,7 @@ class FlowText(ctx: Context) : View(ctx) {
         set(v) { field = v; laid = null; invalidate() }
     val paint = TextPaint(TextPaint.ANTI_ALIAS_FLAG)
     var maxSize = 27f
+        set(v) { if (v != field) { field = v; laid = null } }
     var minSize = 20f
     var lineMult = 1.5f
     private var laid: StaticLayout? = null

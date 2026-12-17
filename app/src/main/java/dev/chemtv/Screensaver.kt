@@ -88,6 +88,9 @@ class Slide(private val ctx: Context, private val stage: FrameLayout) {
         maxLines = 5; ellipsize = android.text.TextUtils.TruncateAt.END
     }
     private val qr = ImageView(ctx)
+    private val scanLabel = TextView(ctx).apply {
+        text = "Scan for paper"; px(19f); typeface = Fonts.sans(ctx, 400); includeFontPadding = false
+    }
     private val qrBox = FrameLayout(ctx).apply { setPadding(10, 10, 10, 10) }
     private val track = FrameLayout(ctx)
     val progress = View(ctx).apply { pivotX = 0f; scaleX = 0f }
@@ -114,11 +117,14 @@ class Slide(private val ctx: Context, private val stage: FrameLayout) {
         header.addView(clockCol, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 72))
         content.addView(header, LinearLayout.LayoutParams(MATCH, WRAP))
 
-        // Authors + QR block (bottom-right of the flow body).
-        val block = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.BOTTOM }
-        block.addView(authors, LinearLayout.LayoutParams(0, WRAP, 1f))
+        // Authors above, QR + "Scan for paper" below (bottom-right of the flow body).
+        val block = LinearLayout(ctx).apply { orientation = LinearLayout.VERTICAL }
+        block.addView(authors, LinearLayout.LayoutParams(MATCH, WRAP))
+        val qrRow = LinearLayout(ctx).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
         qrBox.addView(qr, FrameLayout.LayoutParams(130, 130))
-        block.addView(qrBox, LinearLayout.LayoutParams(150, 150).margins(l = 24))
+        qrRow.addView(qrBox, LinearLayout.LayoutParams(150, 150))
+        qrRow.addView(scanLabel, LinearLayout.LayoutParams(WRAP, WRAP).margins(l = 20))
+        block.addView(qrRow, LinearLayout.LayoutParams(MATCH, WRAP).margins(t = 18))
         body.block = block
         content.addView(body, LinearLayout.LayoutParams(MATCH, 0, 1f).margins(t = 28))
 
@@ -144,6 +150,7 @@ class Slide(private val ctx: Context, private val stage: FrameLayout) {
         body.text.invalidate()
         body.image.colorFilter = t.graphicFilter()
         authors.setTextColor(t.text)
+        scanLabel.setTextColor(t.muted)
         qrBox.background = rounded(t.qrBg, 10f)
         track.background = rounded(t.track, 2f)
         progress.background = rounded(t.accent, 2f)
