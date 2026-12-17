@@ -56,7 +56,12 @@ def clean_doi(s):
     m = DOI_RE.search(s)
     if not m:
         return None
-    return m.group(0).rstrip(".,;)").lower()
+    doi = m.group(0).rstrip(".,;)").lower()
+    # ACS/Nature/Wiley DOIs have no "/" after the prefix; article URLs append more path after them.
+    prefix, _, rest = doi.partition("/")
+    if prefix in ("10.1021", "10.1038", "10.1002"):
+        doi = prefix + "/" + rest.split("/")[0]
+    return doi
 
 
 def slug(doi):

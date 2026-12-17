@@ -42,14 +42,14 @@ penalty_keywords: [polymer, perovskite, battery, metal–organic framework, meta
                    phosphorescence, luminescen, single-atom, single atom, nanofluidic, zeolite, solar, membrane,
                    photocatalytic water, ammonia synthesis, urea, methane, ethylene production, piezoelectric, ssdna]
 
-# ACS blocks RSS requests from cloud servers, so ACS journals come from the Crossref API.
-# image_rss: the TV (on your home network) reads these to find each ACS paper's TOC graphic.
+# ACS (now on Silverchair) publishes ASAP feeds at /rss/<code>/asap.xml with permanent TOC-graphic links;
+# Crossref fills in anything the feed misses or if the feed is unavailable.
 journals:
-  - {name: "J. Am. Chem. Soc.", abbrev: "JACS", crossref_issn: ["1520-5126", "0002-7863"], image_rss: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jacsat", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jacsat"]}
+  - {name: "J. Am. Chem. Soc.", abbrev: "JACS", crossref_issn: ["1520-5126", "0002-7863"], urls: ["https://pubs.acs.org/rss/jacsat/asap.xml"]}
   - {name: "Angew. Chem. Int. Ed.", abbrev: "ACIE", urls: ["https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss"]}
   - {name: "Nature Chemistry", abbrev: "Nat. Chem.", urls: ["https://www.nature.com/nchem.rss"]}
-  - {name: "Org. Lett.", abbrev: "Org. Lett.", crossref_issn: ["1523-7052", "1523-7060"], image_rss: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=orlef7", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=orlef7"]}
-  - {name: "J. Org. Chem.", abbrev: "JOC", crossref_issn: ["1520-6904", "0022-3263"], image_rss: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=joceah", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=joceah"]}
-  - {name: "ACS Catal.", abbrev: "ACS Catal.", crossref_issn: ["2155-5435"], image_rss: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=accacs", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=accacs"]}
-  - {name: "J. Med. Chem.", abbrev: "J. Med. Chem.", crossref_issn: ["1520-4804", "0022-2623"], image_rss: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=jmcmar", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=jmcmar"]}
-  - {name: "ACS Med. Chem. Lett.", abbrev: "ACS Med. Chem. Lett.", crossref_issn: ["1948-5875"], image_rss: ["https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=amclct", "https://pubs.acs.org/action/showFeed?type=etoc&feed=rss&jc=amclct"]}
+  - {name: "Org. Lett.", abbrev: "Org. Lett.", crossref_issn: ["1523-7052", "1523-7060"], urls: ["https://pubs.acs.org/rss/orlef7/asap.xml"]}
+  - {name: "J. Org. Chem.", abbrev: "JOC", crossref_issn: ["1520-6904", "0022-3263"], urls: ["https://pubs.acs.org/rss/joceah/asap.xml"]}
+  - {name: "ACS Catal.", abbrev: "ACS Catal.", crossref_issn: ["2155-5435"], urls: ["https://pubs.acs.org/rss/accacs/asap.xml"]}
+  - {name: "J. Med. Chem.", abbrev: "J. Med. Chem.", crossref_issn: ["1520-4804", "0022-2623"], urls: ["https://pubs.acs.org/rss/jmcmar/asap.xml"]}
+  - {name: "ACS Med. Chem. Lett.", abbrev: "ACS Med. Chem. Lett.", crossref_issn: ["1948-5875"], urls: ["https://pubs.acs.org/rss/amclct/asap.xml"]}

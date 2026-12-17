@@ -7,6 +7,7 @@ import datetime as dt
 import re
 import sys
 import time
+from urllib.parse import quote
 
 import feedparser
 
@@ -129,7 +130,6 @@ def crossref_journal(journal, cutoff, log):
                         "link": it.get("URL") or f"https://doi.org/{doi}", "published": published,
                         "authors": [a for a in authors if a],
                         "rss_text": abstract if len(abstract) > 250 else "", "image_url": None,
-                        "image_rss": journal.get("image_rss", []),
                     })
                 cursor = msg.get("next-cursor")
                 if len(items) < 500 or not cursor:
@@ -139,6 +139,16 @@ def crossref_journal(journal, cutoff, log):
         except Exception as ex:
             log.append(f"FAIL {journal['abbrev']} crossref:{issn}: {ex}")
     return []
+
+
+def springer_figure(doi):
+    """Nature-family papers: Figure 1 on Springer's static CDN, derived from the DOI."""
+    m = re.match(r"10\.1038/s(\d{5})-(\d{3})-(\d{5})-\w$", doi)
+    if not m:
+        return None
+    j, yr, num = m.groups()
+    return (f"https://static-content.springer.com/image/art%3A{quote(doi, safe='')}/MediaObjects/"
+            f"{j}_{2000 + int(yr) % 1000}_{int(num)}_Fig1_HTML.png")
 
 
 def openalex(doi):
@@ -215,12 +225,20 @@ def main():
     papers = {}
     for j in cfg["journals"]:
         found = []
+        for url in j.get("urls", []):          # publisher feed first: it carries the TOC graphic
+            found += parse_feed(j, url, log)
         if j.get("crossref_issn"):
             found += crossref_journal(j, cutoff, log)
-        for url in j.get("urls", []):
-            found += parse_feed(j, url, log)
         for p in found:
-            papers.setdefault(p["doi"], p)
+            have = papers.get(p["doi"])
+            if have is None:
+                papers[p["doi"]] = p
+            else:
+                for k in ("image_url", "rss_text", "published"):
+                    if not have.get(k) and p.get(k):
+                        have[k] = p[k]
+    for p in papers.values():
+        p["image_url"] = p.get("image_url") or springer_figure(p["doi"])
     print("\n".join(log))
 
     for doi, p in papers.items():
