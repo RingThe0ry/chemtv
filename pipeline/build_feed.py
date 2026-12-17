@@ -42,7 +42,11 @@ def fetch_image(p):
             if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image"):
                 print(f"  image HTTP {r.status_code} {u}")
                 continue
-            im = Image.open(io.BytesIO(r.content))
+            data = r.content
+            if "svg" in r.headers.get("content-type", "") or u.split("?")[0].endswith(".svg"):
+                import cairosvg  # ACS often serves the TOC graphic as SVG
+                data = cairosvg.svg2png(bytestring=data, output_width=MAX_W, background_color="white")
+            im = Image.open(io.BytesIO(data))
             im = im.convert("RGBA") if im.mode in ("P", "LA", "RGBA") else im.convert("RGB")
             if im.mode == "RGBA":  # TOC art goes on a white card
                 bg = Image.new("RGB", im.size, "white")

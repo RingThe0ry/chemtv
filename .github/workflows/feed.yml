@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install feedparser pyyaml pillow requests
+      - run: pip install feedparser pyyaml pillow requests cairosvg
 
       - name: Decide whether to re-fetch journals
         id: mode

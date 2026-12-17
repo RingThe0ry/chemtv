@@ -3,6 +3,7 @@
 Writes data/candidates.json: the shortlist Claude ranks each morning.
 """
 import calendar
+import html
 import datetime as dt
 import re
 import sys
@@ -70,7 +71,7 @@ def parse_feed(journal, url, log):
         all_html = " ".join([c.get("value", "") for c in e.get("content", [])] + [e.get("summary", "") or ""])
         m = IMG_RE.search(all_html or body_html or "")
         if m:
-            img = m.group(1)
+            img = html.unescape(m.group(1))
             if img.startswith("/"):
                 img = "https://pubs.acs.org" + img if "acs.org" in url else img
         text = strip_html(body_html)
@@ -237,8 +238,13 @@ def main():
                 for k in ("image_url", "rss_text", "published"):
                     if not have.get(k) and p.get(k):
                         have[k] = p[k]
+    # Feeds only list the newest few days, so remember every graphic link we have ever seen.
+    images = load_json(DATA / "images.json", {})
     for p in papers.values():
-        p["image_url"] = p.get("image_url") or springer_figure(p["doi"])
+        if p.get("image_url"):
+            images[p["doi"]] = {"url": p["image_url"], "seen": TODAY}
+        p["image_url"] = (p.get("image_url") or (images.get(p["doi"]) or {}).get("url")
+                          or springer_figure(p["doi"]))
     print("\n".join(log))
 
     for doi, p in papers.items():
@@ -280,6 +286,7 @@ def main():
 
     keep_after = (NOW - dt.timedelta(days=window + 21)).date().isoformat()
     save_json(DATA / "seen.json", {d: s for d, s in seen.items() if s >= keep_after})
+    save_json(DATA / "images.json", {d: v for d, v in images.items() if v.get("seen", TODAY) >= keep_after})
     save_json(DATA / "cache.json", {d: c for d, c in cache.items() if c.get("cached", TODAY) >= keep_after})
     print(f"shortlisted {len(out)} papers -> data/candidates.json")
     if not out:
