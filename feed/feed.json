@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:17:12+00:00",
+ "generated_at": "2026-12-17T05:21:25+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -606,8 +606,8 @@
    ],
    "lab": "",
    "abstract": "Fluorinated quaternary carbon centers are highly attractive motifs in medicinal chemistry because they combine the beneficial fluorine effect with the conformational rigidity of quaternary carbon centers. Monofluoroalkylation represents an efficient and convergent approach to these structures through C−C bond formation. However, existing methods are largely restricted to the construction of activated fluorinated quaternary carbon centers, particularly α-carbonyl-substituted products, whereas the synthesis of unactivated tertiary alkyl fluorides remains a longstanding challenge due to the low reactivity of unactivated sites and competing β-elimination pathways. Herein, we report chelating-group-bearing α-fluorinated tertiary alkyl bromides as monofluoroalkylating reagents that address this limitation. Through catalyst-controlled formation of C(sp 3 )−C(sp 3 ), C(sp 3 )−C(sp 2 ), and C(sp 3 )−C(sp) bonds, these reagents enable the efficient synthesis of both unactivated and activated tertiary alkyl fluorides under mild conditions with broad substrate scope, good functional-group tolerance, and applicability to the late-stage modification of pharmaceuticals and natural-product derivatives. This work establishes a platform for monofluoroalkylation and substantially expands access to fluorinated quaternary carbon centers",
-   "image": null,
-   "image_remote": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c08573/1/cs-2026-08573g_0007.svg?Expires=2147483647&amp;Signature=uwDlM4USScZEu5qE4~zHgeDG1a7dcQNkpSuhwPrTlHbNPo8R5ese6NnqchHRPrF0VIWEz7E1UT5ydfQyat712jue1-10K-h5QXHc6GhvGu1E-n1X7JymX6Bd5e9CW0GKCAJVfmMJy6qpYu6gjkHBcmm4f0VLatxn8YDoT5yu8Tqt82YlF9YkTI0qpmcPD2Hn5KVAy8bTNfok6RYM9Lf7P8vrmfBl4ScX7NXQGpCStlbKiFfuLarZEKnz143RJMBT0QxL20Kf55CLahe2b~lK5t9ig7KIJj1MzMM5rrkAcuh25joJ4lb9dASNGjp~kGIPUWq9VoXl8t5nFRMFaziMmw__&amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+   "image": "img/10-1021-acscatal-6c08573.png",
+   "image_remote": null,
    "image_rss": [],
    "topics": [
     "Bioisosteres · sp3"
