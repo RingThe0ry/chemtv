@@ -1,4 +1,4 @@
-outcome: success  release: success  sha: b56ead2  run: 9
+outcome: success  release: success  sha: 5a75826  run: 10
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 > Task :preBuild UP-TO-DATE
@@ -12,19 +12,19 @@ Daemon will be stopped at the end of the build
 > Task :buildKotlinToolingMetadata
 > Task :checkKotlinGradlePluginConfigurationErrors
 > Task :generateReleaseBuildConfig
-> Task :checkReleaseAarMetadata
 > Task :generateReleaseResValues
+> Task :checkReleaseAarMetadata
 > Task :mapReleaseSourceSetPaths
 > Task :generateReleaseResources
 > Task :packageReleaseResources
 > Task :mergeReleaseResources
 > Task :createReleaseCompatibleScreenManifests
 > Task :extractDeepLinksRelease
-> Task :parseReleaseLocalResources
 > Task :processReleaseMainManifest
 > Task :processReleaseManifest
-> Task :javaPreCompileRelease
+> Task :parseReleaseLocalResources
 > Task :desugarReleaseFileDependencies
+> Task :javaPreCompileRelease
 > Task :mergeReleaseStartupProfile
 > Task :processReleaseManifestForPackage
 > Task :mergeReleaseArtProfile
@@ -33,13 +33,13 @@ Daemon will be stopped at the end of the build
 > Task :generateReleaseAssets UP-TO-DATE
 > Task :mergeReleaseAssets
 > Task :extractReleaseVersionControlInfo
-> Task :processReleaseResources
 > Task :compressReleaseAssets
+> Task :processReleaseResources
 > Task :collectReleaseDependencies
 > Task :sdkReleaseDependencyData
 > Task :validateSigningRelease
-> Task :optimizeReleaseResources
 > Task :writeReleaseAppMetadata
+> Task :optimizeReleaseResources
 > Task :writeReleaseSigningConfigVersions
 > Task :mergeExtDexRelease
 > Task :compileReleaseKotlin
@@ -53,10 +53,10 @@ Daemon will be stopped at the end of the build
 > Task :packageRelease
 > Task :createReleaseApkListingFileRedirect
 > Task :assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797320617435.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797487914682.json
 
-BUILD SUCCESSFUL in 29s
+BUILD SUCCESSFUL in 28s
 43 actionable tasks: 43 executed
 chemtv-release.apk
 output-metadata.json
--rw-r--r-- 1 runner runner 2345451 Dec 15 07:44 chemtv.apk
+-rw-r--r-- 1 runner runner 1959448 Dec 17 06:12 chemtv.apk
