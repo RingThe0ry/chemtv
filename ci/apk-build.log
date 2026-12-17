@@ -1,4 +1,4 @@
-outcome: success  release: success  sha: fdb004e  run: 11
+outcome: success  release: success  sha: 731c26f  run: 12
 To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 > Task :preBuild UP-TO-DATE
@@ -16,35 +16,35 @@ Daemon will be stopped at the end of the build
 > Task :generateReleaseResValues
 > Task :mapReleaseSourceSetPaths
 > Task :generateReleaseResources
-> Task :mergeReleaseResources
 > Task :packageReleaseResources
+> Task :mergeReleaseResources
 > Task :createReleaseCompatibleScreenManifests
 > Task :extractDeepLinksRelease
 > Task :parseReleaseLocalResources
 > Task :processReleaseMainManifest
 > Task :processReleaseManifest
-> Task :javaPreCompileRelease
 > Task :desugarReleaseFileDependencies
+> Task :javaPreCompileRelease
 > Task :mergeReleaseStartupProfile
-> Task :processReleaseManifestForPackage
 > Task :mergeReleaseArtProfile
 > Task :mergeReleaseShaders
+> Task :processReleaseManifestForPackage
 > Task :compileReleaseShaders NO-SOURCE
 > Task :generateReleaseAssets UP-TO-DATE
 > Task :mergeReleaseAssets
-> Task :compressReleaseAssets
 > Task :extractReleaseVersionControlInfo
 > Task :processReleaseResources
+> Task :compressReleaseAssets
 > Task :collectReleaseDependencies
 > Task :sdkReleaseDependencyData
+> Task :optimizeReleaseResources
 > Task :validateSigningRelease
 > Task :writeReleaseAppMetadata
 > Task :writeReleaseSigningConfigVersions
-> Task :optimizeReleaseResources
 > Task :mergeExtDexRelease
 
 > Task :compileReleaseKotlin
-w: file:///home/runner/work/chemtv/chemtv/app/src/main/java/dev/chemtv/Flow.kt:84:21 The value 'text.prepare(region())' assigned to 'var laid: StaticLayout? defined in dev.chemtv.FlowBody.onMeasure' is never used
+w: file:///home/runner/work/chemtv/chemtv/app/src/main/java/dev/chemtv/Flow.kt:102:88 The value 'text.prepare(region())' assigned to 'var laid: StaticLayout? defined in dev.chemtv.FlowBody.onMeasure' is never used
 
 > Task :compileReleaseJavaWithJavac
 > Task :dexBuilderRelease
@@ -56,10 +56,10 @@ w: file:///home/runner/work/chemtv/chemtv/app/src/main/java/dev/chemtv/Flow.kt:8
 > Task :packageRelease
 > Task :createReleaseApkListingFileRedirect
 > Task :assembleRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797488581785.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797489133282.json
 
-BUILD SUCCESSFUL in 27s
+BUILD SUCCESSFUL in 28s
 43 actionable tasks: 43 executed
 chemtv-release.apk
 output-metadata.json
--rw-r--r-- 1 runner runner 1959788 Dec 17 06:23 chemtv.apk
+-rw-r--r-- 1 runner runner 1960040 Dec 17 06:32 chemtv.apk
