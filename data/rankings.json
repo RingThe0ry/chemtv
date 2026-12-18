@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:40:52Z",
-  "candidates_generated_at": "2026-12-17T06:08:47+00:00",
+  "generated_at": "2026-12-18T12:39:27Z",
+  "candidates_generated_at": "2026-12-17T16:38:31+00:00",
   "rankings": [
     {
       "doi": "10.1021/jacs.6c14586",
@@ -8,7 +8,7 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Skeletal editing turns readily made BCPs into BCH benzene bioisosteres, giving a new route to trisubstituted mimics.",
+      "why": "Converts easy-to-make BCPs into BCH benzene bioisosteres, giving direct access to underexplored substitution patterns.",
       "highlights": [
         "skeletal editing strategy to convert vinyl BCPs into vinyl BCHones",
         "Rh-catalyzed [4 + 1] reaction of vinyl BCPs with CO"
@@ -18,9 +18,10 @@
       "doi": "10.1021/jacs.6c14544",
       "score": 86,
       "topics": [
-        "Cross-coupling · C–N"
+        "Cross-coupling · C–N",
+        "Late-stage functionalization"
       ],
-      "why": "Metal-free C–N coupling of heteroaryl halides with only base and solvent, including drug-derived halides.",
+      "why": "Metal-free aryl halide amination using only KOtBu, demonstrated on drug-derived and heteroaryl halides.",
       "highlights": [
         "directly from commercially available aryl and heteroaryl halides with only a base and solvent",
         "complex halides derived from drug molecules"
@@ -28,51 +29,14 @@
     },
     {
       "doi": "10.1002/anie.6356450",
-      "score": 84,
-      "topics": [
-        "Bioisosteres · sp3"
-      ],
-      "why": "Enantioenriched diazabicycloheptanes give rigid chiral 3D replacements for piperazines, demonstrated on drug-derived substrates.",
-      "highlights": [
-        "enantioenriched 1,4‐diazabicyclo[3.1.1]heptanes",
-        "including drug‐ and natural‐product‐derived substrates"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c05029",
       "score": 80,
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Mild, broad-scope route to spiro aza-BCHs, rigid pyrrolidine bioisosteres for 3D drug-like scaffolds.",
+      "why": "Enantioenriched rigid diazabicycloheptanes serve as 3D piperazine replacements, including drug-derived examples.",
       "highlights": [
-        "2-aza-bicyclo[2.1.1]hexanes (2-aza-BCHs) have emerged as valuable pyrrolidine bioisosteres",
-        "Sc(OTf)3-catalyzed [2π+2σ] cycloaddition"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c04107",
-      "score": 78,
-      "topics": [
-        "Bioisosteres · sp3"
-      ],
-      "why": "Direct access to N,S-heteroatom bicyclohexanes from bicyclobutanes expands the saturated bioisostere toolbox.",
-      "highlights": [
-        "palladium-catalyzed strain-release cyclization of bicyclo[1.1.0]butanes (BCBs) with N-sulfinylamines",
-        "N,S-diheteroatom-containing BCHs"
-      ]
-    },
-    {
-      "doi": "10.1021/acscatal.6c07170",
-      "score": 76,
-      "topics": [
-        "Cross-coupling · C–N",
-        "Late-stage functionalization"
-      ],
-      "why": "Scalable flow C(sp3)–H arylation with heteroaryl bromides, including late-stage examples on bioactive molecules.",
-      "highlights": [
-        "TBADT/nickel dual-catalytic platform",
-        "late-stage functionalization of complex bioactive molecules"
+        "enantioenriched 1,4‐diazabicyclo[3.1.1]heptanes",
+        "chiral three‐dimensional complements to these classical motifs"
       ]
     },
     {
@@ -81,57 +45,69 @@
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Catalytic enantioselective oxidation of cyclic amines to lactams, proven at multi-kilogram scale.",
+      "why": "Kilogram-scale enantioselective oxidation of cyclic amines to chiral lactams for pharmaceutical intermediates.",
       "highlights": [
-        "chiral oxoammonium catalysts",
-        "multi-kilogram scale for the synthesis of pharmaceutical intermediates"
+        "direct asymmetric C–H activation of cyclic amines via hydride abstraction",
+        "multi-kilogram scale"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04672",
-      "score": 74,
-      "topics": [
-        "Bioisosteres · sp3",
-        "Cross-coupling · C–N"
-      ],
-      "why": "Practical enantioselective N-allylation of azetidines, working directly from their hydrochloride salts.",
-      "highlights": [
-        "palladium-catalyzed enantioselective N-alkylation of azetidines",
-        "azetidine hydrochloride salts are directly compatible"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c04834",
-      "score": 74,
-      "topics": [
-        "Cross-coupling · C–N",
-        "Late-stage functionalization"
-      ],
-      "why": "Couples carboxylic acids directly with C–H bonds to build sp3-rich motifs, including late-stage examples.",
-      "highlights": [
-        "oxidative alkyl–alkyl cross-coupling of C(sp3)–H bonds with carboxylic acids",
-        "late-stage functionalization of biologically relevant molecules"
-      ]
-    },
-    {
-      "doi": "10.1021/acscatal.6c08469",
+      "doi": "10.1021/acs.orglett.6c04107",
       "score": 74,
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Enantioselective dearomative cycloaddition gives BCH-containing sp3-rich indolines and spirocycles.",
+      "why": "New N,S-diheteroatom bicyclohexanes from BCBs add unexplored 3D saturated scaffolds for analog design.",
       "highlights": [
-        "functionalized bicyclo[2.1.1]hexanes",
-        "sp3-rich indoline-based polycycles"
+        "palladium-catalyzed strain-release cyclization of bicyclo[1.1.0]butanes (BCBs) with N-sulfinylamines",
+        "N,S-diheteroatom-containing BCHs"
       ]
     },
     {
-      "doi": "10.1021/acscatal.6c07634",
+      "doi": "10.1021/acs.orglett.6c05029",
       "score": 72,
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Visible-light furan-to-pyrrole editing with complex amines, a handy heteroaryl scaffold hop.",
+      "why": "Mild Sc-catalyzed route to spiro aza-BCHs, pyrrolidine bioisosteres, with broad scope.",
+      "highlights": [
+        "Sc(OTf)3-catalyzed [2π+2σ] cycloaddition",
+        "2-aza-bicyclo[2.1.1]hexanes (2-aza-BCHs) have emerged as valuable pyrrolidine bioisosteres"
+      ]
+    },
+    {
+      "doi": "10.1021/acscatal.6c07170",
+      "score": 72,
+      "topics": [
+        "Cross-coupling · C–N",
+        "Late-stage functionalization"
+      ],
+      "why": "Scalable flow Ni/HAT arylation with heteroaryl bromides, including late-stage functionalization of bioactive molecules.",
+      "highlights": [
+        "allylic C(sp 3 )−H arylation of unactivated cyclic alkenes with (hetero)aryl bromides",
+        "enabling a 50 mmol-scale synthesis"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04834",
+      "score": 70,
+      "topics": [
+        "Cross-coupling · C–N",
+        "Late-stage functionalization"
+      ],
+      "why": "Couples carboxylic acids with C(sp3)–H bonds to build sp3-rich motifs, including late-stage examples.",
+      "highlights": [
+        "direct oxidative alkyl–alkyl cross-coupling of C(sp3)–H bonds with carboxylic acids",
+        "late-stage functionalization of biologically relevant molecules"
+      ]
+    },
+    {
+      "doi": "10.1021/acscatal.6c07634",
+      "score": 70,
+      "topics": [
+        "Bioisosteres · sp3"
+      ],
+      "why": "Furan-to-pyrrole skeletal editing with complex amines under orange light, scalable to gram quantities.",
       "highlights": [
         "furan-to-pyrrole skeletal editing",
         "amino acid esters and complex amines"
@@ -139,135 +115,113 @@
     },
     {
       "doi": "10.1021/acs.joc.6c02295",
-      "score": 72,
+      "score": 70,
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "New ligand gives highly regioselective Ir C–H borylation of heteroarenes, shown on clopidogrel.",
+      "why": "New ligand gives highly regioselective heteroarene C–H borylation, shown on clopidogrel and ticlopidine.",
       "highlights": [
-        "2-pyridyl-dimethylamino triazine (2-PDMAT) ligand",
+        "Ir-catalyzed highly regio-selective C−H borylation of (hetero)arenes",
         "late-stage C−H borylation of pharmaceutically relevant molecules"
       ]
     },
     {
+      "doi": "10.1021/acs.orglett.6c04672",
+      "score": 68,
+      "topics": [
+        "Bioisosteres · sp3",
+        "Cross-coupling · C–N"
+      ],
+      "why": "Practical enantioselective N-allylation of azetidines that even works directly with hydrochloride salts.",
+      "highlights": [
+        "palladium-catalyzed enantioselective N-alkylation of azetidines",
+        "azetidine hydrochloride salts are directly compatible"
+      ]
+    },
+    {
       "doi": "10.1002/anie.4328281",
-      "score": 70,
+      "score": 68,
       "topics": [
         "Cross-coupling · C–N",
         "Late-stage functionalization"
       ],
-      "why": "Installs CD3 groups on aryl boronates using D2O, handy for deuterated drug analogs.",
+      "why": "Practical Pd-catalyzed CD3 installation on aryl boronates using D2O, broad drug-like scope.",
       "highlights": [
-        "trideuteromethylation of arylboron esters",
+        "Pd‐catalyzed trideuteromethylation of arylboron esters",
         "D2O serving as the sole deuterium source"
       ]
     },
     {
-      "doi": "10.1021/acscatal.6c08573",
-      "score": 68,
+      "doi": "10.1002/anie.2410017",
+      "score": 66,
       "topics": [
-        "Cross-coupling · C–N"
+        "Bioisosteres · sp3"
       ],
-      "why": "New reagents install unactivated fluorinated quaternary centers by cross-coupling, a valued med-chem motif.",
+      "why": "Pd-catalyzed synthesis of strained indole-fused azetidines, gram-scale and drug-containing substrates.",
       "highlights": [
-        "chelating-group-bearing α-fluorinated tertiary alkyl bromides",
-        "Fluorinated quaternary carbon centers"
+        "indole‐fused azetidines",
+        "di‐t‐butyldiaziridinone as a unique oxidant"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.9987201",
+      "score": 65,
+      "topics": [
+        "Bioisosteres · sp3"
+      ],
+      "why": "Iron-catalyzed nitrogen insertion ring-expands cyclobutanes into pyrrolines, a skeletal-editing route to N-heterocycles.",
+      "highlights": [
+        "iron‐catalyzed C(sp3)─C(sp3) bond amination via nitrene insertion",
+        "nitrogenative ring‐expansion of densely substituted cyclobutyl azides"
       ]
     },
     {
       "doi": "10.1021/acs.orglett.6c04738",
-      "score": 66,
+      "score": 64,
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Simple iron photocatalysis makes tertiary allylamine drugs directly from amino acids.",
+      "why": "Simple iron photocatalysis makes tertiary allylamines from amino acids, demonstrated on approved drugs.",
       "highlights": [
         "iron-photocatalyzed decarboxylative vinylation of tertiary α-amino acids",
         "five approved drugs"
       ]
     },
     {
-      "doi": "10.1021/jacs.6c23398",
+      "doi": "10.1021/acscatal.6c08573",
       "score": 62,
       "topics": [
-        "Late-stage functionalization"
+        "Cross-coupling · C–N"
       ],
-      "why": "Late-stage swap of tertiary amine C–N bonds to carborane B–N bonds offers unusual 3D analogs of drugs.",
+      "why": "New reagents build unactivated fluorinated quaternary centers via cross-coupling, a med-chem-relevant motif.",
       "highlights": [
-        "late-stage carboranylation of tertiary amines",
-        "photoinduced C–N to B–N swap reaction"
+        "chelating-group-bearing α-fluorinated tertiary alkyl bromides",
+        "Fluorinated quaternary carbon centers are highly attractive motifs in medicinal chemistry"
       ]
     },
     {
-      "doi": "10.1002/anie.9987201",
+      "doi": "10.1021/acscatal.6c08469",
       "score": 62,
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Iron-catalyzed ring expansion converts cyclobutyl azides into substituted pyrrolines, a route to N-heterocycles.",
+      "why": "Enantioselective dearomative BCB cycloaddition gives sp3-rich indoline-fused bicyclo[2.1.1]hexanes.",
       "highlights": [
-        "nitrogenative ring‐expansion of densely substituted cyclobutyl azides",
-        "iron‐catalyzed C(sp3)─C(sp3) bond amination"
+        "enantioselective [2π + 2σ] cycloaddition",
+        "sp3-rich indoline-based polycycles",
+        "highly functionalized bicyclo[2.1.1]hexanes"
       ]
     },
     {
       "doi": "10.1021/acs.orglett.6c05301",
-      "score": 62,
+      "score": 60,
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Converts aminopyridines into triazines, an unusual multi-atom heteroaryl scaffold hop.",
+      "why": "Unprecedented four-atom pyridine-to-triazine skeletal edit enables heteroarene scaffold hopping.",
       "highlights": [
         "four-atom CCCC-to-CNCN transmutation",
         "1,3,5-triazine from 4-aminopyridine"
-      ]
-    },
-    {
-      "doi": "10.1021/jacs.6c18929",
-      "score": 62,
-      "topics": [
-        "Late-stage functionalization"
-      ],
-      "why": "Mix-and-stir arene C–H selenonium salts serve as halide-like handles for later coupling.",
-      "highlights": [
-        "selenonium salts from bench-stable Se(III) cationic selenuranes",
-        "mix-and-stir"
-      ]
-    },
-    {
-      "doi": "10.1002/anie.2410017",
-      "score": 60,
-      "topics": [
-        "Bioisosteres · sp3"
-      ],
-      "why": "Pd route to strained indole-fused azetidines on gram scale, useful as 3D N-heterocycle precursors.",
-      "highlights": [
-        "indole‐fused azetidines",
-        "di‐t‐butyldiaziridinone"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.joc.6c00795",
-      "score": 60,
-      "topics": [
-        "Cross-coupling · C–N"
-      ],
-      "why": "Base-free oxidative Heck arylation of chiral lactams without racemization, applied to FXIa inhibitor cores.",
-      "highlights": [
-        "stereoretentive oxidative Heck arylation",
-        "4-aryl-5,6-dihydropyridin-2-one scaffolds"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c04825",
-      "score": 58,
-      "topics": [
-        "Cross-coupling · C–N"
-      ],
-      "why": "Photochemical amination of thiophenes with diverse alkylamines, including biologically relevant amines.",
-      "highlights": [
-        "dearomative hydroamination of thiophenes",
-        "β-scission ring-opening/recyclization strategy"
       ]
     },
     {
@@ -276,10 +230,34 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Electrochemical strain-release cascade makes 3D bis-spirocycles without chemical oxidants.",
+      "why": "Electrochemical BCB strain-release dearomatization builds 3D bis-spirocycles without oxidants.",
       "highlights": [
-        "strain-release reactivity of bicyclo[1.1.0]butanes (BCBs)",
-        "three-dimensional bis-spirocyclic structures"
+        "functionalized bis-spirocycles",
+        "strain-release reactivity of bicyclo[1.1.0]butanes (BCBs)"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c22193",
+      "score": 58,
+      "topics": [
+        "Late-stage functionalization"
+      ],
+      "why": "Inserts amino acids into amide bonds of peptides and pharmaceuticals, a new late-stage editing tool.",
+      "highlights": [
+        "site-selective insertion of amino acids and related molecules into amides",
+        "N-nitrosamide activation"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c23398",
+      "score": 55,
+      "topics": [
+        "Late-stage functionalization"
+      ],
+      "why": "Late-stage carborane installation on tertiary amine drugs offers an unusual boron-cluster phenyl isostere.",
+      "highlights": [
+        "photoinduced C–N to B–N swap reaction",
+        "late-stage carboranylation of tertiary amines"
       ]
     },
     {
@@ -288,34 +266,22 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Diastereoselective difunctionalization delivers β-halo pyrrolidines and piperidines, common saturated amine building blocks.",
+      "why": "Diastereoselective route to trans-difunctionalized pyrrolidines and piperidines bearing halogens, including fluoride.",
       "highlights": [
-        "copper-catalyzed alkynylation of cyclic β-(halo)iminium ions",
-        "Pyrrolidine and piperidine derivatives"
+        "diastereoselective copper-catalyzed alkynylation of cyclic β-(halo)iminium ions",
+        "β-bromide, chloride, and fluoride substituents"
       ]
     },
     {
-      "doi": "10.1021/acs.joc.6c02155",
-      "score": 55,
-      "topics": [
-        "Late-stage functionalization"
-      ],
-      "why": "Metal-free acylation of chlorotriazines and chloroquinazolines, with late-stage examples on pharmaceuticals.",
-      "highlights": [
-        "N-heterocyclic carbene (NHC)-catalyzed SNAr reaction",
-        "late-stage functionalization of pharmaceuticals"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c04359",
+      "doi": "10.1021/acs.orglett.6c04825",
       "score": 55,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Modular three-component Ni coupling builds substituted dihydroquinolines and quinolines.",
+      "why": "Photochemical dearomative hydroamination of thiophenes accepts diverse alkylamines including bioactive motifs.",
       "highlights": [
-        "nickel-catalyzed three-component coupling of N-sulfonyl amines, alkynes, and arylboronic acids",
-        "2,3,4-substituted 1,2-dihydroquinolines"
+        "dearomative hydroamination of thiophenes",
+        "broad range of alkylamines"
       ]
     },
     {
@@ -324,130 +290,106 @@
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Simple α-amination of amides with nitroarenes gives α-arylamino amides in one pot.",
+      "why": "Operationally simple α-amination of amides using nitroarenes as the nitrogen source.",
       "highlights": [
         "direct amination of the α-C of simple amides with nitroarenes",
-        "C(sp3)–N bond"
+        "operationally simple procedure"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04971",
+      "doi": "10.1021/jacs.6c18929",
       "score": 55,
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Bromide-catalyzed C–H coupling makes hindered α-tertiary amines with operational simplicity.",
+      "why": "Mix-and-stir arene C–H selenonium salt formation creates versatile linchpins for diversification.",
       "highlights": [
-        "sterically hindered α-tertiary secondary amines",
-        "native C(sp3)–H bonds"
+        "direct synthesis of selenonium salts from bench-stable Se(III) cationic selenuranes",
+        "“mix-and-stir” protocol"
       ]
     },
     {
-      "doi": "10.1021/jacs.6c20965",
+      "doi": "10.1021/acs.joc.6c00795",
       "score": 52,
       "topics": [
-        "Bioisosteres · sp3"
+        "Late-stage functionalization"
       ],
-      "why": "Nickel-catalyzed C–C rearrangement builds hindered acyclic quaternary centers found in drug scaffolds.",
+      "why": "Stereoretentive oxidative Heck to 4-aryl dihydropyridinones applied directly to FXIa inhibitor candidates.",
       "highlights": [
-        "nickel-catalyzed dyotropic rearrangement",
-        "acyclic all-carbon quaternary centers"
+        "stereoretentive oxidative Heck arylation",
+        "FXIa inhibitor candidates"
       ]
     },
     {
-      "doi": "10.1021/acs.joc.6c02016",
-      "score": 52,
+      "doi": "10.1021/acs.joc.6c02155",
+      "score": 50,
       "topics": [
-        "Cross-coupling · C–N"
+        "Late-stage functionalization"
       ],
-      "why": "Suzuki coupling through C–F/C–Cl cleavage on benzazoles gives selective arylation of heteroaryl cores.",
+      "why": "NHC-catalyzed acylation of chlorotriazines and chloroquinazolines with late-stage pharmaceutical examples.",
       "highlights": [
-        "Suzuki−Miyaura cross-coupling of 2-arylbenzazoles",
-        "directed/non-directed C−F/C−Cl bond cleavage"
+        "N-heterocyclic carbene (NHC)-catalyzed SNAr reaction",
+        "late-stage functionalization of pharmaceuticals"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04267",
-      "score": 52,
-      "topics": [
-        "Bioisosteres · sp3"
-      ],
-      "why": "Radical cycloaddition gives monofluorocyclopentenes, proposed amide-bond bioisosteres.",
-      "highlights": [
-        "bioisosteres of amide bonds",
-        "boronyl radical-catalyzed (3+2) cycloaddition"
-      ]
-    },
-    {
-      "doi": "10.1021/jacs.6c16859",
+      "doi": "10.1021/acs.orglett.6c04359",
       "score": 50,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Explains unexpected Suzuki chemoselectivity with bromoaryl triflates, useful when planning sequential couplings.",
+      "why": "Modular Ni three-component coupling then cyclization gives densely substituted dihydroquinolines and quinolines.",
       "highlights": [
-        "Pd-catalyzed Suzuki-Miyaura reactions of bromoaryl triflates",
-        "bisphosphine mono-oxides under Suzuki-Miyaura conditions"
+        "nickel-catalyzed three-component coupling of N-sulfonyl amines, alkynes, and arylboronic acids",
+        "2,3,4-substituted 1,2-dihydroquinolines"
       ]
     },
     {
       "doi": "10.1002/anie.7952040",
-      "score": 50,
+      "score": 48,
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Photo/copper ring-opening of acyl azetidines gives chiral alkynyl amides; more azetidine reactivity than synthesis.",
+      "why": "Asymmetric ring-opening alkynylation of acyl azetidines; uses azetidines as reagents rather than products.",
       "highlights": [
-        "asymmetric hydroalkynylation of acyl azetidines",
-        "hydrogen‐bond‐donor‐coupled electron transfer"
+        "photo‐induced copper‐catalyzed asymmetric hydroalkynylation of acyl azetidines",
+        "hydrogen‐bond‐donor‐coupled electron transfer (HCET) strategy"
       ]
     },
     {
-      "doi": "10.1021/acs.joc.6c02232",
-      "score": 50,
-      "topics": [
-        "Bioisosteres · sp3"
-      ],
-      "why": "Mannich functionalization of aza-Achmatowicz products gives 2-substituted piperidines on gram scale.",
-      "highlights": [
-        "C2-malonate-substituted piperidinones",
-        "2-substituted piperidines"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c04768",
+      "doi": "10.1021/acs.orglett.6c04971",
       "score": 48,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Catellani amination variant giving aminated benzocyclobutenes; mainly mechanistic and scaffold-specific.",
+      "why": "HAT-mediated coupling of C(sp3)–H bonds with ketimines makes hindered α-tertiary amines.",
       "highlights": [
-        "Pd/NBE (Catellani) amination",
-        "ortho-bromoiodoarenes are adopted as tailored substrates"
+        "sterically hindered α-tertiary secondary amines",
+        "direct functionalization of native C(sp3)–H bonds with ketimines"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04281",
-      "score": 48,
+      "doi": "10.1021/jacs.6c16859",
+      "score": 45,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Unusual copper ipso-amination of fluoro- and alkoxyarenes with alkyl nitrenes.",
+      "why": "Explains unexpected chemoselectivity in Suzuki couplings of bromoaryl triflates, useful for planning sequential couplings.",
       "highlights": [
-        "electrophilic aromatic ipso amination",
-        "alkyl nitrenes generated from isoxazolidin-5-ones"
+        "Pd-catalyzed Suzuki-Miyaura reactions of bromoaryl triflates",
+        "formation of bisphosphine mono-oxides under Suzuki-Miyaura conditions"
       ]
     },
     {
-      "doi": "10.1002/anie.1249515",
-      "score": 48,
+      "doi": "10.1021/jacs.6c20965",
+      "score": 45,
       "topics": [
-        "Late-stage functionalization"
+        "Bioisosteres · sp3"
       ],
-      "why": "Ortho-selective carbon functionalization of phenols via quinol carbonates and organometallics.",
+      "why": "Ni-catalyzed rearrangement builds hindered acyclic quaternary centers, though scope is specialized.",
       "highlights": [
-        "ortho‐selective carbon functionalization of phenols",
-        "para‐quinol carbonates"
+        "nickel-catalyzed dyotropic rearrangement",
+        "acyclic tetrasubstituted all-carbon quaternary scaffolds"
       ]
     },
     {
@@ -456,83 +398,82 @@
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Asymmetric Ni reductive coupling makes chiral α-vinyl carbonyl building blocks on gram scale.",
+      "why": "Ni reductive coupling to chiral α-vinyl carbonyls; useful building blocks but not heteroaryl-focused.",
       "highlights": [
         "nickel-catalyzed asymmetric reductive cross-coupling",
         "α-iodo acetals and ketals with alkenyl bromides"
       ]
     },
     {
-      "doi": "10.1021/acs.joc.6c02506",
+      "doi": "10.1021/acs.joc.6c02016",
       "score": 45,
       "topics": [
-        "Late-stage functionalization",
         "Cross-coupling · C–N"
       ],
-      "why": "Rh C–H amination cascade makes acridine–quinoline hybrids; scaffold-specific.",
+      "why": "Suzuki coupling of 2-arylbenzazoles via C–F/C–Cl activation; heteroaryl substrates but narrow class.",
       "highlights": [
-        "rhodium(III)-catalyzed C−H amination of 2-aryl quinolines and anthranils",
-        "acridine−quinoline hybrids"
+        "Suzuki−Miyaura cross-coupling of 2-arylbenzazoles",
+        "C−F/C−Cl bond cleavage"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04524",
+      "doi": "10.1021/acs.joc.6c02232",
       "score": 45,
       "topics": [
-        "Late-stage functionalization"
+        "Bioisosteres · sp3"
       ],
-      "why": "Silver-catalyzed divergent synthesis of pyridines and lactams with late-stage examples.",
+      "why": "Cu-catalyzed Mannich of aza-Achmatowicz products gives 2-substituted piperidines and fused bicycles.",
       "highlights": [
-        "ene-γ-lactams and polysubstituted pyridines",
-        "late-stage functionalization, gram-scale synthesis"
-      ]
-    },
-    {
-      "doi": "10.1021/acscatal.6c08980",
-      "score": 45,
-      "topics": [
-        "Late-stage functionalization"
-      ],
-      "why": "Asymmetric synthesis of chiral sulfilimines, an emerging polar motif, with late-stage examples.",
-      "highlights": [
-        "chiral β , β-difluoromethyl sulfilimines",
-        "late-stage functionalization of complex pharmaceutical scaffolds"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.joc.6c02230",
-      "score": 42,
-      "topics": [
-        "Late-stage functionalization"
-      ],
-      "why": "Directed C1 oxygenation of carbazoles with a removable group; narrow scaffold scope.",
-      "highlights": [
-        "C1-acetoxylated or C1,C8-diacetoxylated carbazoles",
-        "readily removable 2-pyridyl directing group"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c04122",
-      "score": 42,
-      "topics": [
-        "Late-stage functionalization"
-      ],
-      "why": "Electrochemical decarboxylative fluorination using SF6; limited to benzylic acids.",
-      "highlights": [
-        "decarboxylative fluorination strategy employing SF6 as the fluorine source",
-        "benzylic carboxylic acids"
+        "Cu(OTf)2-catalyzed Mannich reaction",
+        "2-substituted piperidines"
       ]
     },
     {
       "doi": "10.1021/acs.orglett.6c04685",
+      "score": 45,
+      "topics": [
+        "Late-stage functionalization"
+      ],
+      "why": "Recyclable carbon nitride photocatalysis delivers sulfamoyl fluorides from alkenes.",
+      "highlights": [
+        "fluorosulfonamidation and pyridylation of alkenes",
+        "sulfamoyl fluoride synthesis"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04524",
       "score": 42,
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Recyclable photocatalyst for sulfamoyl fluoride synthesis from alkenes.",
+      "why": "Silver-catalyzed divergent synthesis of ene-γ-lactams and polysubstituted pyridines with broad scope.",
       "highlights": [
-        "fluorosulfonamidation and pyridylation of alkenes",
-        "sulfamoyl fluoride synthesis"
+        "ene-γ-lactams and polysubstituted pyridines",
+        "up to 73 examples"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.joc.6c02230",
+      "score": 40,
+      "topics": [
+        "Late-stage functionalization"
+      ],
+      "why": "Directed C1 acyloxylation of carbazoles; narrow substrate class with removable directing group.",
+      "highlights": [
+        "directing-group-assisted C−H oxygenation of carbazoles",
+        "late-stage functionalization of a carprofen-derived substrate"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04768",
+      "score": 40,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Catellani amination redirected to aminated benzocyclobutenes; mainly mechanistic interest.",
+      "highlights": [
+        "ortho-bromoiodoarenes are adopted as tailored substrates",
+        "Pd/NBE (Catellani) amination"
       ]
     },
     {
@@ -541,10 +482,70 @@
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Ni-catalyzed amide desaturation; needs an aminoquinoline auxiliary, limiting med-chem use.",
+      "why": "Ni-catalyzed directed amide desaturation; requires 8-aminoquinoline auxiliary.",
       "highlights": [
-        "directed β-C(sp3)–H activation",
+        "nickel-catalyzed, diastereoselective desaturation of amides",
         "8-aminoquinoline auxiliary"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04281",
+      "score": 40,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Cu-catalyzed ipso-amination of fluoro/alkoxy arenes with alkyl nitrenes; early-stage, narrow scope.",
+      "highlights": [
+        "electrophilic aromatic ipso amination",
+        "ipso-substitution of fluoro- and alkoxy-substituted arenes"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.joc.6c02381",
+      "score": 40,
+      "topics": [
+        "Late-stage functionalization"
+      ],
+      "why": "One-pot site-selective deuteration while building triazoloquinazolines; niche heterocycle class.",
+      "highlights": [
+        "C5-deuterated [1,2,4]triazolo[1,5-c]quinazolines",
+        "deuterium incorporation of up to 98%"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04122",
+      "score": 40,
+      "topics": [
+        "Late-stage functionalization"
+      ],
+      "why": "Electrochemical decarboxylative fluorination using SF6; limited to benzylic acids.",
+      "highlights": [
+        "electrochemically driven decarboxylative fluorination",
+        "SF6 as the fluorine source"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.joc.6c02506",
+      "score": 40,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Rh-catalyzed C–H amination/annulation builds acridine–quinoline hybrids; narrow heteroaryl class.",
+      "highlights": [
+        "rhodium(III)-catalyzed C−H amination of 2-aryl quinolines and anthranils",
+        "acridine−quinoline hybrids"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.1249515",
+      "score": 40,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Ortho-selective carbon functionalization of phenols via quinol carbonates and organometallics.",
+      "highlights": [
+        "addition–migration–rearomatization strategy",
+        "ortho‐selective carbon functionalization of phenols"
       ]
     },
     {
@@ -553,106 +554,46 @@
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Electrochemical CO2 hydrocarboxylation of unactivated alkenes to alkyl carboxylic acids.",
+      "why": "Electrochemical CO2 hydrocarboxylation of unactivated alkenes gives alkyl carboxylic acid building blocks.",
       "highlights": [
-        "direct electrochemical hydrocarboxylation of unactivated alkyl alkenes with CO2",
-        "Alkyl carboxylic acids are fundamental building blocks"
+        "direct electrochemical hydrocarboxylation of unactivated alkyl alkenes",
+        "Alkyl carboxylic acids are fundamental building blocks in pharmaceuticals"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04419",
+      "doi": "10.1021/acscatal.6c08980",
       "score": 40,
       "topics": [
-        "Cross-coupling · C–N"
+        "Late-stage functionalization"
       ],
-      "why": "Smiles–Truce aryl migration gives tetrasubstituted enamino carbonyls from sulfonamides.",
+      "why": "Asymmetric photoredox/Cu oxy-sulfilimination builds chiral sulfilimines with late-stage examples.",
       "highlights": [
-        "α,β-Aminoarylation of carbonyl allenes",
-        "Smiles–Truce pathway"
+        "asymmetric oxy-sulfilimination of olefins",
+        "chiral β , β-difluoromethyl sulfilimines"
       ]
     },
     {
       "doi": "10.1021/acs.orglett.6c04770",
-      "score": 38,
+      "score": 35,
       "topics": [
-        "Cross-coupling · C–N"
+        "Late-stage functionalization"
       ],
-      "why": "Pd-carbene route to indazolyl ketenimines that can be elaborated to nitrogen heterocycles.",
+      "why": "Pd-carbene route to indazolyl ketenimines; niche intermediates for N-heterocycle assembly.",
       "highlights": [
         "(3-indazolyl)ketenimines",
-        "palladium carbene precursors"
+        "palladium carbene precursors with isocyanides"
       ]
     },
     {
       "doi": "10.1021/acs.joc.6c02596",
-      "score": 38,
-      "topics": [
-        "Cross-coupling · C–N"
-      ],
-      "why": "Cheap copper photochemistry cyclizes aryl iodides onto alkenes to give oxygenated heterocycles.",
-      "highlights": [
-        "copper-catalyzed carboaminoxylation of aryl iodides with tethered alkenes",
-        "TEMPO as the radical trap"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.joc.6c02381",
-      "score": 38,
-      "topics": [
-        "Late-stage functionalization"
-      ],
-      "why": "One-pot deuterated triazoloquinazolines; niche scaffold for labeled analogs.",
-      "highlights": [
-        "C5-deuterated [1,2,4]triazolo[1,5-c]quinazolines",
-        "CH3COOD as the reaction medium and deuterium source"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c04830",
-      "score": 38,
-      "topics": [
-        "Cross-coupling · C–N"
-      ],
-      "why": "Iminium/manganese catalysis couples boronic acids to enals stereoselectively.",
-      "highlights": [
-        "iminium/manganese cooperative catalysis",
-        "alkenyl and arylboronic acids"
-      ]
-    },
-    {
-      "doi": "10.1002/anie.8141553",
-      "score": 38,
-      "topics": [
-        "Bioisosteres · sp3"
-      ],
-      "why": "Diastereodivergent synthesis of atropisomeric aryl pyrrolidines; specialized chirality study.",
-      "highlights": [
-        "2‐(quinolin‐8‐yl)arylpyrrolidines",
-        "dynamic kinetic asymmetric transformation (DYKAT)"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.joc.6c01850",
-      "score": 38,
-      "topics": [
-        "Cross-coupling · C–N"
-      ],
-      "why": "Pd cascade with arylboronic acids builds fused indolin-3-ones.",
-      "highlights": [
-        "fused indolin-3-ones",
-        "N-cyanomethyl isatin derivatives with simple arylboronic acids"
-      ]
-    },
-    {
-      "doi": "10.1002/anie.3357957",
       "score": 35,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Catalyst-free radical C–N coupling on nanotube electrodes; interesting but far from routine lab use.",
+      "why": "Cheap Cu photocatalysis for cyclization/TEMPO trapping to oxygenated heterocycles; modest med-chem relevance.",
       "highlights": [
-        "electrified carbon nanotube (CNT) interface",
-        "radical C─N coupling"
+        "visible-light-driven copper-catalyzed carboaminoxylation",
+        "simple operation, and a broad scope"
       ]
     },
     {
@@ -661,9 +602,9 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Asymmetric NHC route to carbazole spirocycles; specialized substrates.",
+      "why": "Enantioselective NHC route to carbazole spirocycles; specialized scaffold class.",
       "highlights": [
-        "remote N−H activation",
+        "oxidative remote N−H activation",
         "spirocyclic heteroaromatic products"
       ]
     },
@@ -673,10 +614,10 @@
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Copper photocatalytic three-component butadiene coupling to amino acid derivatives.",
+      "why": "Cu photocatalytic butadiene dialkylation to amino acid derivatives; moderate relevance.",
       "highlights": [
         "1,4-dialkylation of butadiene",
-        "pyridyl-carbene-ligated copper(I) complex"
+        "copper-catalyzed three-component reaction"
       ]
     },
     {
@@ -685,9 +626,9 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Copper-catalyzed dearomative cycloaddition gives fused indolines; alkaloid-like rather than drug-like.",
+      "why": "Cu-catalyzed dearomative cycloaddition to fused indolines; alkaloid-like scaffolds.",
       "highlights": [
-        "dearomatizing [3 + 2] cycloaddition reaction with substituted indoles",
+        "dearomatizing [3 + 2] cycloaddition",
         "tetrahydro-2H-pyrrolo[2,3-b]indoles"
       ]
     },
@@ -697,22 +638,46 @@
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Photoredox cascade to substituted cyclohexenones; general methodology.",
+      "why": "Photoredox de Mayo/aldol cascade gives substituted cyclohexenones; general methodology.",
       "highlights": [
         "formal de Mayo/aldol cascade",
         "multisubstituted cyclohex-2-enones"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04368",
+      "doi": "10.1021/acs.orglett.6c04830",
       "score": 35,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Gold redox catalysis builds dibenzooxepines; specialized ring system.",
+      "why": "Iminium/manganese catalysis for asymmetric β-arylation of enals; general methodology.",
       "highlights": [
-        "ligand-enabled Au(I)/Au(III) redox catalysis",
-        "dibenzo[b,f]oxepines"
+        "iminium/manganese cooperative catalysis",
+        "alkenyl and arylboronic acids"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.8141553",
+      "score": 35,
+      "topics": [
+        "Bioisosteres · sp3"
+      ],
+      "why": "Atroposelective cycloaddition to quinolinyl arylpyrrolidines; specialized chiral scaffold.",
+      "highlights": [
+        "dynamic kinetic asymmetric transformation (DYKAT)",
+        "2‐(quinolin‐8‐yl)arylpyrrolidines"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.joc.6c01850",
+      "score": 35,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Pd cascade with arylboronic acids gives fused indolin-3-ones; specialized substrates.",
+      "highlights": [
+        "fused indolin-3-ones",
+        "N-cyanomethyl isatin derivatives"
       ]
     },
     {
@@ -721,10 +686,10 @@
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "One-pot Rh cascade to aminodienones; niche building blocks.",
+      "why": "One-pot Rh carbene route to aminodienones; modest med-chem relevance.",
       "highlights": [
         "Rh(II)-catalyzed O−H insertion/[3,3]-sigmatropic rearrangement",
-        "aminodienones"
+        "amine-functionalized conjugated dienones"
       ]
     },
     {
@@ -733,58 +698,22 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Radical cascade to strained cyclopropyl-fused tetrahydrocarbazoles; specialized substrates.",
+      "why": "Radical cascade to cyclopropyl-fused tetrahydrocarbazoles; strained but niche scaffolds.",
       "highlights": [
         "cyclopropyl-fused tetrahydrocarbazoles",
-        "radical cascade cyclization"
+        "2π-electrocyclization and radical cascade cyclization"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04744",
-      "score": 32,
-      "topics": [
-        "Late-stage functionalization"
-      ],
-      "why": "Photochemical route to 2-deoxyglycosyl esters; carbohydrate-focused.",
-      "highlights": [
-        "hydrooxygenation of glycals",
-        "2-deoxyglycosyl esters"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.orglett.6c04575",
-      "score": 32,
+      "doi": "10.1021/acs.orglett.6c04419",
+      "score": 35,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Copper radical annulation gives naphthalen-1-amines; limited substrate type.",
+      "why": "Smiles–Truce cascade aminoarylation of allenes gives tetrasubstituted β-enamino carbonyls.",
       "highlights": [
-        "intramolecular [4 + 2] annulation of O-acyl oximes",
-        "naphthalen-1-amines"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.joc.6c02256",
-      "score": 32,
-      "topics": [
-        "Cross-coupling · C–N"
-      ],
-      "why": "Stereoselective synthesis of difluoroalkenyl sulfonate building blocks.",
-      "highlights": [
-        "gem -difluoroalkenyl sulfonates",
-        "palladium-catalyzed stereoselective addition"
-      ]
-    },
-    {
-      "doi": "10.1021/acs.joc.6c02111",
-      "score": 30,
-      "topics": [
-        "Cross-coupling · C–N"
-      ],
-      "why": "Directed diarylation of a single prolinol vinyl ether; limited substrate generality.",
-      "highlights": [
-        "oxidative boron Heck diarylation",
-        "arylboronic acids under ligand-free conditions"
+        "Smiles–Truce pathway",
+        "tetrasubstituted β-enamino carbonyl compounds"
       ]
     },
     {
@@ -793,10 +722,10 @@
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Ni reductive coupling to acylphosphines and phosphines; mostly of ligand-synthesis interest.",
+      "why": "Ni reductive coupling to acylphosphines; organophosphorus targets rarely used in drug discovery.",
       "highlights": [
         "Nickel-catalyzed reductive coupling of acyl chlorides with chlorophosphines",
-        "late-stage elaboration of biologically relevant frameworks"
+        "divergent acylphosphination and decarbonylative phosphination"
       ]
     },
     {
@@ -805,10 +734,10 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "First catalytic enantioselective McMurry coupling for polycyclic quaternary scaffolds; more fundamental than practical.",
+      "why": "First catalytic enantioselective McMurry coupling; elegant but limited med-chem application.",
       "highlights": [
-        "desymmetrizing McMurry deoxygenative coupling",
-        "Cp*Mo-catalyst"
+        "molybdenum catalyzed (asymmetric) desymmetrizing McMurry deoxygenative coupling",
+        "desymmetrizing deoxygenative coupling of 1,3-dicarbonyl substrates"
       ]
     },
     {
@@ -817,10 +746,10 @@
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Asymmetric S-arylation route to inherently chiral seven-membered heterocycles; specialized.",
+      "why": "Asymmetric synthesis of inherently chiral tribenzothiepins; exotic scaffold.",
       "highlights": [
         "Copper-catalyzed asymmetric S-arylation",
-        "inherently chiral seven-membered frameworks"
+        "inherently chiral tribenzothiepins"
       ]
     },
     {
@@ -829,46 +758,118 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Temperature-switched synthesis of fused benzopyran polycycles; narrow scaffold interest.",
+      "why": "Temperature-switched route to benzopyran polycycles; specialized scaffolds.",
       "highlights": [
-        "indole-to-quinoline skeletal rearrangement",
-        "temperature-switched transformation"
+        "temperature-switched transformation",
+        "indole-to-quinoline skeletal rearrangement"
       ]
     },
     {
-      "doi": "10.1021/acs.orglett.6c04568",
+      "doi": "10.1021/acs.orglett.6c04575",
       "score": 30,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Lipase-catalyzed macrocyclization with downstream cross-coupling; niche.",
+      "why": "Cu-catalyzed intramolecular annulation to naphthalen-1-amines; narrow tethered substrates.",
       "highlights": [
-        "Lipase-catalyzed macrocyclization",
-        "downstream diversification via cross-coupling"
+        "intramolecular [4 + 2] annulation of O-acyl oximes",
+        "naphthalen-1-amines"
       ]
     },
     {
-      "doi": "10.1021/jacs.6c16710",
-      "score": 22,
+      "doi": "10.1021/acs.joc.6c02256",
+      "score": 30,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Stereoselective synthesis of gem-difluoroalkenyl sulfonates as fluorinated building blocks.",
+      "highlights": [
+        "E -configured gem -difluoroalkenyl sulfonates",
+        "sulfonic acids to gem -difluoroallenes"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04368",
+      "score": 30,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Au redox catalysis to dibenzooxepines; specialized scaffolds.",
+      "highlights": [
+        "ligand-enabled Au(I)/Au(III) redox catalysis",
+        "dibenzo[b,f]oxepines"
+      ]
+    },
+    {
+      "doi": "10.1002/anie.3357957",
+      "score": 25,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Electrified nanotube C–N coupling is mechanistically interesting but impractical for routine synthesis.",
+      "highlights": [
+        "electrified carbon nanotube (CNT) interface",
+        "radical C─N coupling of aniline derivatives"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.joc.6c02111",
+      "score": 25,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Directed boron-Heck diarylation of one specific chiral vinyl ether; very narrow scope.",
+      "highlights": [
+        "oxidative boron Heck diarylation",
+        "N-methyl-L-prolinol-derived vinyl ether"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04744",
+      "score": 25,
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Enzymatic diversification of an antibiotic macrolide; biocatalysis on one natural product.",
+      "why": "Photochemical 2-deoxyglycosyl ester synthesis; carbohydrate chemistry with limited small-molecule relevance.",
       "highlights": [
-        "Late-stage functionalization",
-        "WelO5* variants"
+        "hydrooxygenation of glycals",
+        "2-deoxyglycosyl esters"
       ]
     },
     {
       "doi": "10.1021/acs.joc.6c01972",
-      "score": 22,
+      "score": 25,
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "Copper-catalyzed xanthene oxidation to triaryl alcohols; narrow substrate class.",
+      "why": "Aerobic Cu coupling of xanthenes with anilines; narrow substrate class.",
       "highlights": [
         "triaryl-substituted tertiary alcohols",
-        "aerobic copper catalysis"
+        "coupling of xanthenes and O2 with aromatic amines"
+      ]
+    },
+    {
+      "doi": "10.1021/acs.orglett.6c04636",
+      "score": 25,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Catellani annulation to fused C-glycosides; carbohydrate-focused.",
+      "highlights": [
+        "aldehyde C–H activation as a termination mode",
+        "rigid 6–5–6 fused C-glycosides"
+      ]
+    },
+    {
+      "doi": "10.1021/jacs.6c16710",
+      "score": 20,
+      "topics": [
+        "Late-stage functionalization"
+      ],
+      "why": "Enzymatic halogenation of fidaxomicin; natural-product biocatalysis with narrow applicability.",
+      "highlights": [
+        "FeII/α-ketoglutarate-dependent dioxygenases (αKGDs)",
+        "fidaxomicin"
       ]
     },
     {
@@ -877,19 +878,31 @@
       "topics": [
         "Cross-coupling · C–N"
       ],
-      "why": "New strong acids from protonated sulfonamides; physical-organic interest, little direct synthetic use.",
+      "why": "New strong organoacids from protonated sulfonamides; reagent chemistry with little direct med-chem use.",
       "highlights": [
         "protonation of sulfonamides",
-        "weakly coordinating tetrakis(pentafluorophenyl)borate anion"
+        "weakly coordinating tetrakis(pentafluorophenyl)borate anion (TPFPB)"
       ]
     },
     {
-      "doi": "10.1021/acscatal.6c07161",
+      "doi": "10.1021/jacs.6c22307",
       "score": 15,
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Enzyme engineering study giving γ-substituted amino acids; biocatalysis rather than bench methodology.",
+      "why": "Asymmetric C–H functionalization of paracyclophanes; relevant to catalysis and materials, not drugs.",
+      "highlights": [
+        "directing-group-free enantioselective formal aryl C–H carbene insertion",
+        "pristine [2.2]PCPs"
+      ]
+    },
+    {
+      "doi": "10.1021/acscatal.6c07161",
+      "score": 12,
+      "topics": [
+        "Cross-coupling · C–N"
+      ],
+      "why": "Enzyme mechanism study for γ-substituted amino acids; biocatalysis without broad synthetic method angle.",
       "highlights": [
         "engineered PvSphA",
         "one-pot synthesis of acyclic γ-substituted amino acids"
@@ -897,45 +910,33 @@
     },
     {
       "doi": "10.1021/jacs.6c17152",
-      "score": 5,
+      "score": 8,
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Polymer materials from azabicyclobutanes; no direct med-chem methodology.",
+      "why": "Azetidine-backbone polymers for deconstructable materials; no med-chem relevance.",
       "highlights": [
-        "Cationic polymerizations of azabicyclo[1.1.0]butanes (ABBs)",
-        "repeating azetidine units"
+        "polyazabicyclo[1.1.0]butane (pABB) homopolymers",
+        "photochemical and thermal stimuli"
       ]
     },
     {
       "doi": "10.1021/acs.orglett.6c04861",
-      "score": 5,
+      "score": 8,
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Semisynthesis of a natural diterpene; total-synthesis focus.",
+      "why": "19-step semisynthesis of cafestol; total synthesis without new methodology for med chem.",
       "highlights": [
         "semi synthesis of (±)-cafestol",
-        "ent-kaurane skeleton"
-      ]
-    },
-    {
-      "doi": "10.1021/jacs.6c17328",
-      "score": 5,
-      "topics": [
-        "Late-stage functionalization"
-      ],
-      "why": "Biosynthetic enzymology of a polyketide oxidation; no bench methodology.",
-      "highlights": [
-        "cytochrome P450−NADPH:quinone reductase (P450−QOR) pair",
-        "three consecutive hydroxylations"
+        "19 steps"
       ]
     },
     {
       "doi": "10.1021/acs.orglett.6c04796",
-      "score": 4,
+      "score": 5,
       "topics": [
-        "Late-stage functionalization"
+        "Bioisosteres · sp3"
       ],
       "why": "Natural product isolation report; no synthetic methodology.",
       "highlights": [
@@ -949,19 +950,19 @@
       "topics": [
         "Bioisosteres · sp3"
       ],
-      "why": "Metal atom exchange in nanoclusters; inorganic materials, not drug synthesis.",
+      "why": "Metal nanocluster atom swapping; materials chemistry unrelated to drug synthesis.",
       "highlights": [
         "skeletal editing strategy of metal nanoclusters",
-        "Cu‐to‐Ag atom swap"
+        "Au3Cu2 was transformed into Au3AgCu and Au3Ag2"
       ]
     },
     {
       "doi": "10.1002/anie.4074668",
-      "score": 2,
+      "score": 3,
       "topics": [
         "Late-stage functionalization"
       ],
-      "why": "Separation material for a radiochemistry anion; unrelated to synthetic methodology.",
+      "why": "Pertechnetate capture material for nuclear waste and radiopharmacy; not synthetic methodology.",
       "highlights": [
         "bambusuril macrocycles",
         "solid‐phase extraction"
