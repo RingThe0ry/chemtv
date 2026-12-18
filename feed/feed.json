@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:39:52+00:00",
+ "generated_at": "2026-12-18T16:17:18+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -250,7 +250,7 @@
     "Chris H. Senanayake"
    ],
    "lab": "",
-   "abstract": "A novel 2-pyridyl-dimethylamino triazine (2-PDMAT) ligand has been developed for Ir-catalyzed highly regio-selective C−H borylation of (hetero)arenes using pinacolborane (HBpin). The catalytic system exhibits broad substrate scope and excellent functional-group tolerance, affording the corresponding borylated products in excellent yields (80−96%). Furthermore, the methodology is applicable to the late-stage C−H borylation of pharmaceutically relevant molecules, including clopidogrel (Plavix) and ticlopidine, providing the desired products with high regioselectivity and good to excellent yields. This protocol offers an efficient and practical approach for the selective C−H borylation of structurally diverse (hetero)arenes and complex bioactive molecules",
+   "abstract": "A novel 2-pyridyl-dimethylamino triazine (2-PDMAT) ligand has been developed for Ir-catalyzed highly regio-selective C−H borylation of (hetero)arenes using pinacolborane (HBpin). The catalytic system exhibits broad substrate scope and excellent functional-group tolerance, affording the corresponding borylated products in excellent yields (80−96%). Furthermore, the methodology is applicable to the late-stage C−H borylation of pharmaceutically relevant molecules, including clopidogrel (Plavix) and ticlopidine, providing the desired products with high regioselectivity and good to excellent yields. This protocol offers an efficient and practical approach for the selective C−H borylation of structurally diverse (hetero)arenes and complex bioactive molecules.",
    "image": "img/10-1021-acs-joc-6c02295.png",
    "image_remote": null,
    "image_rss": [],
@@ -300,35 +300,6 @@
    "url": "https://doi.org/10.1021/acs.orglett.6c04834"
   },
   {
-   "doi": "10.1021/acscatal.6c07634",
-   "title": "Orange-Light-Driven Skeletal Editing: Low-Energy Photoredox Furan-to-Pyrrole Conversion",
-   "journal": "ACS Catal.",
-   "abbrev": "ACS Catal.",
-   "published": "2026-12-03",
-   "authors": [
-    "Ramandeep Kaur",
-    "Luke D. Fasse",
-    "Md Mubarak Hossain",
-    "Waleed K. Yual",
-    "Thomas L. Gianetti"
-   ],
-   "lab": "Gianetti Lab · University of Arizona",
-   "abstract": "Long-wavelength photoredox catalysis is constrained by the reduced excited-state redox power available at lower photon energies. Here, we report fluorinated azadioxotriangulenium (2FADOTA+) photocatalysts that combine orange-light absorption with strong excited-state oxidizing power (E*red = +1.76 to +1.89 V vs SCE). These catalysts enable furan-to-pyrrole skeletal editing under 595-nm irradiation across diverse furans and nitrogen nucleophiles, including amino acid esters and complex amines. The reaction is scalable to gram quantities, and Stern–Volmer studies support reductive quenching by the furan substrate. These results establish fluorination as a strategy for expanding long-wavelength organic photoredox catalysis.",
-   "image": "img/10-1021-acscatal-6c07634.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3"
-   ],
-   "score": 70,
-   "why": "Furan-to-pyrrole skeletal editing with complex amines under orange light, scalable to gram quantities.",
-   "highlights": [
-    "furan-to-pyrrole skeletal editing",
-    "amino acid esters and complex amines"
-   ],
-   "url": "https://doi.org/10.1021/acscatal.6c07634"
-  },
-  {
    "doi": "10.1002/anie.4328281",
    "title": "Heterogeneous Palladium‐Catalyzed Trideuteromethylation and 13C‐Trideuteromethylation of Arylboron Compounds via D2O as the Deuterium Source",
    "journal": "Angew. Chem. Int. Ed.",
@@ -366,40 +337,6 @@
     "D2O serving as the sole deuterium source"
    ],
    "url": "https://doi.org/10.1002/anie.4328281"
-  },
-  {
-   "doi": "10.1021/acs.orglett.6c04672",
-   "title": "Pd-Catalyzed Enantioselective N-Alkylation of Azetidines",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-03",
-   "authors": [
-    "Nain Tara",
-    "Alemayehu Gashaw Woldegiorgis",
-    "Jiali Luo",
-    "Binxuan Wei",
-    "Arshad Ali",
-    "Yuanyu Wang",
-    "Yidong Liu",
-    "Qin Yin",
-    "Shaoquan Lin"
-   ],
-   "lab": "Lin Lab · Chinese Academy of Sciences",
-   "abstract": "The construction of enantioenriched N-allylated azetidines is crucial owing to their ubiquitous applications in drug discovery and organic synthesis. Thus, we herein report a palladium-catalyzed enantioselective N-alkylation of azetidines to afford enantioenriched allylated azetidines with up to 97% yield and up to 99.8:0.2 er. This method displays excellent enantioselectivity, good functional-group tolerance, and a broad substrate scope. Importantly, azetidine hydrochloride salts are directly compatible, providing a practical alternative to free amines with good enantioselectivity.",
-   "image": "img/10-1021-acs-orglett-6c04672.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3",
-    "Cross-coupling · C–N"
-   ],
-   "score": 68,
-   "why": "Practical enantioselective N-allylation of azetidines that even works directly with hydrochloride salts.",
-   "highlights": [
-    "palladium-catalyzed enantioselective N-alkylation of azetidines",
-    "azetidine hydrochloride salts are directly compatible"
-   ],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04672"
   },
   {
    "doi": "10.1002/anie.2410017",
@@ -601,8 +538,8 @@
     "Masha Elkin"
    ],
    "lab": "",
-   "abstract": "Insertion of a fragment into an existing functional group offers a direct route to new chemical space without de novo synthesis. Amides are ideal substrates for this strategy because they are abundant, relatively stable, and easy to form, yet methods to insert fragments directly into amide bonds remain scarce. Here we report the site-selective insertion of amino acids and related molecules into amides via N-nitrosamide activation. Nitrosamide fragmentation and recombination convert peptides and amides directly into diversified depsipeptides and esters, inserting noncanonical amino acids and peptide fragments into peptides, pharmaceuticals, and lactams. Nitrosation site-selectivity dictates the site of insertion, and we developed a 2-feature model that predicts the site of nitrosation with 94% accuracy. Together, site-selective amide activation and whole-molecule insertion provide a general platform for late-stage diversification of amide-containing frameworks.",
-   "image": null,
+   "abstract": "Insertion of a fragment into an existing functional group offers a direct route to new chemical space without de novo synthesis. Amides are ideal substrates for this strategy because they are abundant, relatively stable, and easy to form, yet methods to insert fragments directly into amide bonds remain scarce. Here we report the site-selective insertion of amino acids and related molecules into amides via N- nitrosamide activation. Nitrosamide fragmentation and recombination convert peptides and amides directly into diversified depsipeptides and esters, inserting noncanonical amino acids and peptide fragments into peptides, pharmaceuticals, and lactams. Nitrosation site-selectivity dictates the site of insertion, and we developed a 2-feature model that predicts the site of nitrosation with 94% accuracy. Together, site-selective amide activation and whole-molecule insertion provide a general platform for late-stage diversification of amide-containing frameworks",
+   "image": "img/10-1021-jacs-6c22193.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
@@ -951,6 +888,64 @@
     "direct functionalization of native C(sp3)–H bonds with ketimines"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c04971"
+  },
+  {
+   "doi": "10.1021/acscatal.6c08883",
+   "title": "A Unified Strategy to Access Enantioenriched α-Vinyl Aldehydes and Ketones Enabled by Nickel-Catalyzed Asymmetric Reductive Cross-Coupling",
+   "journal": "ACS Catal.",
+   "abbrev": "ACS Catal.",
+   "published": "2026-12-15",
+   "authors": [
+    "Keyang Zhang",
+    "Yuting Chen",
+    "Ruili Shi",
+    "Fan Wu",
+    "Hegui Gong"
+   ],
+   "lab": "",
+   "abstract": "We report herein a nickel-catalyzed asymmetric reductive cross-coupling of α-iodo acetals and ketals with alkenyl bromides, providing a direct and unified route to a wide range of acetal- and ketal-protected tertiary α-vinyl ketones and aldehydes with high levels of stereocontrol. The synthetic utility of this protocol is demonstrated through gram-scale synthesis and diverse downstream transformations without significant erosion of the stereogenic center. Preliminary mechanistic studies support a radical pathway involving carbon-centered radical intermediates and a Ni(0) species. This work expands the scope of nickel-catalyzed asymmetric reductive cross-coupling of alpha-halo acetals/ketals to alkenyl electrophiles and provides a modular platform for accessing synthetically valuable enantioenriched β,γ-unsaturated carbonyl compounds",
+   "image": "img/10-1021-acscatal-6c08883.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 45,
+   "why": "Ni reductive coupling to chiral α-vinyl carbonyls; useful building blocks but not heteroaryl-focused.",
+   "highlights": [
+    "nickel-catalyzed asymmetric reductive cross-coupling",
+    "α-iodo acetals and ketals with alkenyl bromides"
+   ],
+   "url": "https://doi.org/10.1021/acscatal.6c08883"
+  },
+  {
+   "doi": "10.1021/jacs.6c20965",
+   "title": "Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement",
+   "journal": "J. Am. Chem. Soc.",
+   "abbrev": "JACS",
+   "published": "2026-12-14",
+   "authors": [
+    "Anzi Lu",
+    "Yu Xin",
+    "Nengzhong Wang",
+    "Yuanyuan Ping",
+    "Wangqing Kong"
+   ],
+   "lab": "",
+   "abstract": "All-carbon quaternary centers are ubiquitous, privileged structural motifs in bioactive natural products and pharmaceuticals, yet their efficient construction in the acyclic setting constitutes a long-standing synthetic challenge. Herein, we disclose a nickel-catalyzed dyotropic rearrangement strategy that enables precise skeletal editing of acyclic all-carbon quaternary centers via selective cleavage and reorganization of inert C–C bonds. Distinct from conventional skeletal rearrangements that require preinstalled activating groups, this single-electron catalytic platform promotes selective 1,2-migration of aryl or ketone carbonyl moieties at quaternary carbon sites. The protocol efficiently furnishes sterically encumbered, acyclic tetrasubstituted all-carbon quaternary scaffolds with excellent chemo- and regioselectivity under mild reaction conditions. The synthetic robustness and practical utility of this method are illustrated by broad substrate compatibility, scalable gram-scale synthesis, and facile structural elaboration into medicinally valuable skeletons, including GlyT1 inhibitor precursors and verapamil analogs.",
+   "image": "img/10-1021-jacs-6c20965.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 45,
+   "why": "Ni-catalyzed rearrangement builds hindered acyclic quaternary centers, though scope is specialized.",
+   "highlights": [
+    "nickel-catalyzed dyotropic rearrangement",
+    "acyclic tetrasubstituted all-carbon quaternary scaffolds"
+   ],
+   "url": "https://doi.org/10.1021/jacs.6c20965"
   }
  ]
 }
