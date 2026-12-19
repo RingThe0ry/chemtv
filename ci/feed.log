@@ -1,7 +1,17 @@
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/2dcd5c9e-aefd-4e2c-a792-9317fbd2a7c5/anie76205-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/062adca4-5920-4b24-85e8-81647c17ce22/anie75533-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/0d78c3d7-c8d9-4339-a092-fda23d4534c4/anie75616-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/b8169f66-8bd5-4145-80c8-60c104b8192a/anie75911-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/f96bf2aa-9a54-4a20-abcb-94ea68f859bd/anie75556-gra-0001-m.png
-  image HTTP 403 https://onlinelibrary.wiley.com/cms/asset/af9523d0-8047-4f40-9c64-51afda26f935/anie75629-gra-0001-m.png
-feed.json: 30 papers (24 with graphics), ranked by claude
+ok   JACS                    12 items  https://pubs.acs.org/rss/jacsat/asap.xml
+ok   JACS                   201 items  crossref:1520-5126
+ok   ACIE                   169 items  https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss
+ok   Nat. Chem.               8 items  https://www.nature.com/nchem.rss
+ok   Org. Lett.               8 items  https://pubs.acs.org/rss/orlef7/asap.xml
+ok   Org. Lett.              89 items  crossref:1523-7052
+ok   JOC                      9 items  https://pubs.acs.org/rss/joceah/asap.xml
+ok   JOC                     73 items  crossref:1520-6904
+ok   ACS Catal.              10 items  https://pubs.acs.org/rss/accacs/asap.xml
+ok   ACS Catal.              68 items  crossref:2155-5435
+ok   J. Med. Chem.           10 items  https://pubs.acs.org/rss/jmcmar/asap.xml
+ok   J. Med. Chem.           53 items  crossref:1520-4804
+ok   ACS Med. Chem. Lett.     2 items  https://pubs.acs.org/rss/amclct/asap.xml
+ok   ACS Med. Chem. Lett.    13 items  crossref:1948-5875
+677 papers in feeds, 677 within 14 days
+shortlisted 80 papers -> data/candidates.json
+feed.json: 30 papers (30 with graphics), ranked by claude

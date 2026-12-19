@@ -3578,5 +3578,115 @@
   "lab": "Xiong Lab · Northwestern Polytechnical University",
   "corresponding": "Xiao Xiong",
   "published": "2026-12-17"
+ },
+ "10.1021/acs.jmedchem.6c02609": {
+  "cached": "2026-12-19",
+  "abstract": "GSPT1 is an essential translation termination factor and emerging anticancer target. However, its molecular glue degraders remain limited by narrow therapeutic windows and poor pharmacokinetics, exemplified by our LYG-409, whose oral bioavailability in beagles was only 4.1%. Here, we applied MD-guided scaffold hopping, prioritizing CRBN-binding scaffolds by dynamic descriptors, yielding LCPU-329, a phthalazinone-core, CRBN-dependent, proteasome-mediated, highly selective GSPT1 degrader with nanomolar potency across a panel of hematologic and solid tumor cell lines and improved physicochemical and metabolic properties. LCPU-329 showed higher permeability and reduced hERG liability; in beagles, oral dosing achieved AUCinf of 22300 h·ng/mL and 42.8% bioavailability. It induced complete regression in Huh7 (HCC) and KG-1 (AML) xenografts and showed robust efficacy in MV4-11, with no toxicity up to 300 mg/kg over 7 days. LCPU-329 is thus a differentiated GSPT1 MGD candidate, validating MD-guided scaffold hopping.",
+  "authors": [
+   "Hai Wang",
+   "Xiaoyu Zhang",
+   "Tianxin Li",
+   "Junkang Zhou",
+   "Yongsheng Wu",
+   "Wenjing Liu",
+   "Tongjie Xu",
+   "Monong Zhao",
+   "Lin Cao",
+   "Qiqi Lin",
+   "Xinhong Wang",
+   "Chuyu Wen",
+   "Yinan Jiang",
+   "Jiawen Ru",
+   "Liuxiang Zhu",
+   "Manqi Zhang",
+   "Yucheng Tian",
+   "Tizhi Wu",
+   "Jinlei Bian",
+   "Jubo Wang",
+   "Zhixia Qiu",
+   "Zhiyu Li",
+   "Hongxi Wu",
+   "Xi Jin Xu"
+  ],
+  "lab": "Xu Lab · China Pharmaceutical University",
+  "corresponding": "Xi Jin Xu",
+  "published": "2026-12-18"
+ },
+ "10.1021/acs.joc.6c01894": {
+  "cached": "2026-12-19",
+  "abstract": "A green lignin-derived surfactant sustained the Suzuki coupling in aerobic conditions and at room temperature, giving excellent yields and keeping the Pd catalysts at just 2500 ppm in relatively short times. A wide reaction scope was designed to prepare intermediates and compounds for practical applications, also achieving multiple couplings on a single scaffold. The surfactant characterization by surface tension helped to explain the surfactant performance during the reactions in air because of micellar compactness.",
+  "authors": [
+   "Paolo Bonino",
+   "Laura Tedesco",
+   "Fabio Bucciol",
+   "Emanuela Calcio Gaudino",
+   "Giancarlo Cravotto",
+   "Silvia Tabasso",
+   "Pierluigi Quagliotto"
+  ],
+  "lab": "Quagliotto Lab · University of Turin",
+  "corresponding": "Pierluigi Quagliotto",
+  "published": "2026-12-18"
+ },
+ "10.1021/acs.jmedchem.6c03528": {
+  "cached": "2026-12-19",
+  "authors": [
+   "Stanislav Gobec",
+   "Efstratios Stratikos"
+  ],
+  "lab": "Stratikos Lab · National and Kapodistrian University of Athens",
+  "corresponding": "Efstratios Stratikos",
+  "published": "2026-12-18"
+ },
+ "10.1021/jacs.6c21974": {
+  "cached": "2026-12-19"
+ },
+ "10.1021/jacs.6c17181": {
+  "cached": "2026-12-19",
+  "abstract": "Fluorophenols are widely used chemicals and environmental contaminants, yet their rapid detection, quantification, and isomer discrimination remain challenging. Although NMR provides structural information, its inherently low sensitivity limits practical applications. Here, we developed benchtop 60 MHz spectroscopy and 20 MHz imaging 19F photochemically induced dynamic nuclear polarization (photo-CIDNP) systems for rapid detection, identification, quantification, and imaging of structurally diverse fluorophenols. Under optimized conditions, the signal-to-noise enhancement reached up to 9,209-fold, enabling a detection limit of 5.0 μM in 574 s. A 55-ppm 19F chemical-shift dispersion enabled a multiplexed barcoding strategy for simultaneous analysis and direct isomer discrimination of 16 fluorophenols in a mixture. The 19F photo-CIDNP NMR method enabled 2 min detection, direct isomer discrimination, and matrix-matched quantification of fluorophenol uptake in Lemna minor. Combining sensitive background-free 19F detection, quantitative readout, and portable instrumentation, this approach streamlines rapid postextraction analysis of fluorinated contaminants and provides a practical route toward field-deployable environmental monitoring and pharmaceutical analysis.",
+  "authors": [
+   "Qiang Zhu",
+   "Yu Li",
+   "牟克翔 Mou Kexiang",
+   "Qiao Yu",
+   "Li Wang",
+   "Zheng Tan",
+   "Maili Liu",
+   "Louis‐S. Bouchard",
+   "Zhong‐Xing Jiang",
+   "Xin Hua Zhou"
+  ],
+  "lab": "Zhou Lab · Chinese Academy of Sciences",
+  "corresponding": "Xin Hua Zhou",
+  "published": "2026-12-18"
+ },
+ "10.1021/acs.joc.6c02081": {
+  "cached": "2026-12-19",
+  "abstract": "The [2 + 2] cycloaddition–retro-electrocyclization (CA-RE) reaction provides an efficient route to donor–acceptor chromophores, particularly tetracyanobuta-1,3-dienes (TCBDs). Here, we uncover a water-controlled divergent CA-RE platform in which alkyne substitution and solvent composition cooperatively dictate reaction pathways, enabling selective access to TCBDs, amidofulvenes, and, notably, conjugated merocyanine dyes. Terminal electron-rich alkynes undergo a previously unreported one-step transformation to merocyanines via H2O addition and an unusual 1,2-aryl migration, accompanied by 6,6-dicyanoheteropentafulvene formation. Deuterium-exchange and HRMS studies support H2O participation and the proposed divergent pathway. In contrast, disubstituted alkynes undergo selective CA-RE to TCBDs in CH3CN/H2O and even in pure H2O, affording up to 98% and 71% yields, respectively. The divergent reactivity highlights the crucial role of the terminal alkyne C–H bond in directing subsequent cyclization and rearrangement pathways. Thus, water acts not merely as a reaction medium but as an active reagent that controls CA-RE reactivity and product distribution. This work expands CA-RE chemistry beyond conventional TCBD formation, providing direct access to structurally diverse donor–acceptor chromophores and heterocycles.",
+  "authors": [
+   "Sarita Kumari",
+   "Kritika Nag",
+   "Reena Jangra",
+   "Muniappan Sankar",
+   "Govindasamy Jayamurugan"
+  ],
+  "lab": "Jayamurugan Lab · Institute of Nano Science and Technology",
+  "corresponding": "Govindasamy Jayamurugan",
+  "published": "2026-12-18"
+ },
+ "10.1021/acs.jmedchem.6c03858": {
+  "cached": "2026-12-19",
+  "abstract": ""
+ },
+ "10.1021/acsmedchemlett.6c00653": {
+  "cached": "2026-12-19",
+  "abstract": "Provided herein are novel 5-(1,2,5,6-tetrahydropyridin-3-yl)-1 H-indazole derivatives and similar compounds as 5-HT2A receptor agonists, pharmaceutical compositions, use of such compounds in treating depression, anxiety, substance abuse, and headaches, and processes for preparing such compounds.",
+  "authors": [
+   "Ram W. Sabnis",
+   "Anika R. Sabnis"
+  ],
+  "lab": "Sabnis Lab",
+  "corresponding": "Ram W. Sabnis",
+  "published": "2026-12-18"
  }
 }
