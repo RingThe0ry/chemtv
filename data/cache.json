@@ -3688,5 +3688,114 @@
   "lab": "Sabnis Lab",
   "corresponding": "Ram W. Sabnis",
   "published": "2026-12-18"
+ },
+ "10.1002/anie.8507771": {
+  "cached": "2026-12-20",
+  "abstract": "Efficiently matching highly reactive α-aminoalkyl radicals with nickel-mediated acyl coupling while exerting precise stereocontrol over carbon-carbon bond formation remains a key challenge in asymmetric synthesis. Herein, we report a nickel metallaphotoredox-catalyzed enantioconvergent decarboxylative cross-coupling of α-amino acid-derived redox-active esters with carboxylic acids under visible-light irradiation. The synergistic merger of organophotoredox catalysis with chiral nickel catalysis enables carboxylic acids to serve directly as acyl coupling partners through in situ activation under mild conditions, without requiring moisture-sensitive reagents, stoichiometric metal reductants, or precious-metal photocatalysts. A complementary one-pot dual in situ activation variant further demonstrates the feasibility of directly employing both carboxylic acid components. This protocol features broad substrate scope, high functional-group tolerance, and generally excellent enantioselectivity (up to 98% e.e.), and is applicable to the late-stage modification of structurally complex natural products and drug molecules. Preparative-scale reactions and downstream transformations further demonstrate its synthetic utility. Mechanistic studies support a photoinduced radical pathway involving α-aminoalkyl radical generation followed by chiral nickel-controlled carbon-carbon bond formation. This strategy offers a general and modular platform for converting abundant carboxylic acid feedstocks into valuable chiral nitrogen-containing compounds.",
+  "authors": [
+   "Chen‐Qiang Deng",
+   "Hui Qiu",
+   "Jin Gen Deng"
+  ],
+  "lab": "Deng Lab · University of Science and Technology of China",
+  "corresponding": "Jin Gen Deng",
+  "published": "2026-12-18"
+ },
+ "10.1021/acs.orglett.6c04904": {
+  "cached": "2026-12-20",
+  "abstract": "A para-aminophenol or aniline unit exhibits tremendous potential in pharmaceuticals and materials. Currently, two novel strategies for the efficient construction of para-aminophenols or anilines from the reaction of para-quinone methides or various phenols with arylsulfonyl hydroxylamine have been developed, in which both approaches proceeded smoothly without the need for an electrochemical strategy, special reagents, or metal catalysts. The investigation of substrate scope fully demonstrated that, to some extent, two paths to construct para-aminophenols, especially sterically hindered para-aminophenols, had a high degree of complementarity. The methods feature broad substrate scope, readily available starting materials, mild conditions, short reaction time, high efficacy, operational simplicity, perfect regional selectivity. Mechanistic studies revealed that Path 1 proceeded via an ionic pathway, and the migration ability of group around an aza-Hock rearrangement as the key step to access para-aminophenols or anilines might depend mainly on the intrinsic properties of the migrated groups and was independent of which group it belonged to.",
+  "authors": [
+   "Qiurou Yu",
+   "Yuxi Wang",
+   "Jiaping Feng",
+   "Weiyin Yi"
+  ],
+  "lab": "Yi Lab · Shanghai Institute of Technology",
+  "corresponding": "Weiyin Yi",
+  "published": "2026-12-19"
+ },
+ "10.1002/anie-26-23752": {
+  "cached": "2026-12-20",
+  "abstract": "High-nuclearity mixed-valent iron clusters remain rarely reported, and the general principles governing their controllable assembly are poorly understood. In this work, a series of N, S-heterocyclic polydentate ligands were utilized to isolate a family of iron(II), iron(III), and mixed-valent iron(II, III) clusters (1-5). Notably, complexes 2 and 5 feature mixed-valent {Fe4O4} cubane cores that closely resemble the iron-containing structural motifs in natural magnetite. Moreover, cluster 5 {FeII 8FeIII 38} represents the highest-nuclearity mixed-valent Fe(II, III) cluster reported to date and acts as a photocatalyst capable of continuous converting CO2 to CH4 under visible-light irradiation without external photosensitizers. The observable selectivity toward CH4 is near unity, outperforming many previously reported photocatalysts. We attribute this superior catalytic performance to the mixed-valent Fe(II, III) centers, which facilitate the multi-electron transfer processes demanded by these redox reactions. This work offers fundamental insights into the controllable assembly of high-nuclearity mixed-valent iron clusters and broadens the scope of catalytic exploration for iron cluster materials.",
+  "authors": [
+   "Man‐Ting Lv",
+   "Yu‐Xin Li",
+   "Wei‐Peng Chen",
+   "Qian‐Cheng Luo",
+   "Xin‐Yu Guo",
+   "Yuan‐Qi Zhai",
+   "Yan‐Zhen Zheng"
+  ],
+  "lab": "Zheng Lab · State Key Laboratory of Electrical Insulation and Power Equipment",
+  "corresponding": "Yan‐Zhen Zheng",
+  "published": "2026-12-19"
+ },
+ "10.1021/acs.orglett.6c04894": {
+  "cached": "2026-12-20",
+  "abstract": "MK-1468 is a potent, selective leucine-rich repeat kinase 2 (LRRK2) inhibitor under development as a potential disease-modifying therapy for Parkinson’s disease. We developed a convergent and asymmetric synthesis suitable for kilogram-scale preparation. The route combines enzymatic resolution of a cyclopropanyl ester and desymmetrizing hydrolytic opening of a meso-epoxide with a polymeric cobalt–salen catalyst to establish chirality in two key fragments. A stereoselective Sn(OTf)2-mediated Strecker/Bruylants sequence constructs the quaternary amine center, while palladium-catalyzed decarboxylative coupling, selective isoquinoline formation, and one-pot LiCl-mediated demethylation/sulfonylation streamline assembly of the core. A late-stage Pd-catalyzed C–N coupling and crystallization-based purifications provide MK-1468 in scalable yields to support early clinical studies.",
+  "authors": [
+   "Gao Shang",
+   "Chunrui Sun",
+   "Michael J. Ardolino",
+   "Yong-Li Zhong",
+   "Zhiguo Jake Song",
+   "Tetsuji Itoh",
+   "Cayetana Zárate",
+   "Ning Gao",
+   "Tianxiang Wang",
+   "Honggui Ouyang",
+   "Guiquan Liu",
+   "Guangxin Shao",
+   "Huangguang Zhang",
+   "Lushi Tan",
+   "Matthew L. Maddess",
+   "Jingjun Yin",
+   "Hongming Li"
+  ],
+  "lab": "Li Lab · Merck & Co., Inc., Rahway, NJ, USA (United States)",
+  "corresponding": "Hongming Li",
+  "published": "2026-12-19"
+ },
+ "10.1002/anie.5452777": {
+  "cached": "2026-12-20",
+  "abstract": "Graphitic carbon nitride (CN) is an attractive metal-free photocatalyst for hydrogen peroxide (H2O2) photosynthesis, but its performance is limited by sluggish intralayer and interlayer charge transport. Here, we develop a Na/F co-modification strategy that couples both transport dimensions in layered carbon nitride (CN-FNa). Na-induced partial ring opening generates cyano-containing Na-N≡C-N bridges between adjacent layers, whereas F terminates unsaturated C-N2 sites to form F-C-N2 motifs. Spectroscopic analyses and density functional theory (DFT) calculations reveal that F-C-N2 motifs promote in-plane carrier redistribution, while the Na-N≡C-N strengthens interlayer electronic coupling. Femtosecond transient absorption spectroscopy further confirms enhanced ultrafast carrier redistribution and stabilized long-lived electron states. The resulting multidimensional transport network improves electron delivery, O2 adsorption, and interfacial charge transfer, thereby facilitating O2 activation. Consequently, CN-FNa achieves an H2O2 production rate of 2.48 mmol h- 1 g- 1, 5.6 times higher than that of pristine CN, through a stepwise 2e- oxygen reduction pathway. This work establishes a structural design principle for coupling multidimensional charge transport with surface molecular activation in layered photocatalysts.",
+  "authors": [
+   "Enguo Xiang",
+   "Ruchun Li",
+   "Yu Jiang",
+   "Ziqi Jiang",
+   "Mingshan Zhu"
+  ],
+  "lab": "Zhu Lab · Jinan University",
+  "corresponding": "Mingshan Zhu",
+  "published": "2026-12-19"
+ },
+ "10.1021/acs.jmedchem.6c01396": {
+  "cached": "2026-12-20",
+  "abstract": "Molecular optimization is essential for transforming bioactive molecules into therapeutics but often requires extensive expertise and development time, particularly when structure−activity relationship data are limited. We developed UNFRAMED, an unsupervised fragment-based molecular design platform that generates optimized analogues from a starting molecule and prioritizes candidates using integrated bioactivity prediction. We applied UNFRAMED to nusbiarylins, antimicrobial agents targeting the essential NusB−NusE protein−protein interaction involved in bacterial ribosomal RNA transcription. Among the generated analogues, compound 7 emerged as a lead candidate, demonstrating potent activity against Gram-positive pathogens, including antibiotic-resistant strains, a low propensity for resistance development, preferential intestinal exposure following oral administration, and efficacy in a hamster model of Clostridioides difficile infection. These findings demonstrate the utility of UNFRAMED for accelerating lead optimization and highlight its potential to support the discovery of first-in-class and best-in-class therapeutic candidates across diverse biomedical applications in low-data drug discovery settings.",
+  "authors": [
+   "Zeqi Zhang",
+   "Sin Yu Ke",
+   "Cheuk Hei Kan",
+   "Xiaochun Su",
+   "Tsz Fung Tsang",
+   "Yangyi Qiu",
+   "Qingyu Zou",
+   "Jiayi Qu",
+   "Man Wai Tsang",
+   "Yuan Tao",
+   "Hantian Fang",
+   "Adrian Jun Chu",
+   "Long Yin Lam",
+   "Haimin Zhang",
+   "Melanie L. Hutton",
+   "Dena Lyras",
+   "Min Xu",
+   "Xiao Yang",
+   "Cong Ma"
+  ],
+  "lab": "Ma Lab · Hong Kong Polytechnic University",
+  "corresponding": "Cong Ma",
+  "published": "2026-12-19"
  }
 }

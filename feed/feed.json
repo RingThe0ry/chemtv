@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:40:09+00:00",
+ "generated_at": "2026-12-20T15:42:36+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -62,35 +62,6 @@
     "Rh-catalyzed [4 + 1] reaction of vinyl BCPs with CO"
    ],
    "url": "https://doi.org/10.1021/jacs.6c14586"
-  },
-  {
-   "doi": "10.1002/anie.6356450",
-   "title": "Enantioselective Strain‐Release Formal (3 + 3) Annulation of 1‐Azabicyclo[1.1.0]Butanes to Chiral 1,4‐Diazabicyclo[3.1.1]Heptanes via Relay Dy/Ir Catalysis",
-   "journal": "Angew. Chem. Int. Ed.",
-   "abbrev": "ACIE",
-   "published": "2026-12-15",
-   "authors": [
-    "Jun-Cheng Jin",
-    "Jian Zhang",
-    "Qi-Guo Zheng",
-    "Hanliang Zheng",
-    "Wei‐Ping Deng"
-   ],
-   "lab": "Deng Lab · Ministry of Education",
-   "abstract": "Pyrazines and piperazines are privileged 1,4‐diaza motifs, yet neither combines conformational rigidity with a stereochemically defined three‐dimensional shape. Here we report the first catalytic enantioselective formal (3 + 3) annulation of 1‐azabicyclo[1.1.0]butanes (ABBs), providing direct access to enantioenriched 1,4‐diazabicyclo[3.1.1]heptanes—rigid, C(sp3)‐rich scaffolds that serve as chiral three‐dimensional complements to these classical motifs. Relay Dy/Ir catalysis merges Dy(OTf)3‐promoted ABB strain release with iridium‐catalyzed asymmetric allylic amination of allylamine‐derived N,C,C synthons, extending ABB chemistry beyond conventional strain‐release functionalization and previously reported racemic cycloadditions. The method accommodates a broad range of ABBs bearing ketone or ester groups, including drug‐ and natural‐product‐derived substrates, furnishing 50 examples in up to 93% yield and 99% ee. The successful N,C,C‐synthon scope is predominantly N‐aryl, with one additional O‐benzylhydroxylamine‐derived partner. Control experiments, 1H NMR studies, and DFT calculations support a staged mechanism involving carbonyl‐assisted N,O‐bidentate activation of the ABB by Dy(OTf)3. Preparative‐scale synthesis, orthogonal product diversification, and access to pyrazine‐ and piperazine‐related drug analogs demonstrate the synthetic versatility of this platform",
-   "image": "img/10-1002-anie-6356450.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3"
-   ],
-   "score": 85,
-   "why": "Chiral rigid diazabicycloheptanes as 3D piperazine replacements, shown on drug-derived substrates.",
-   "highlights": [
-    "enantioenriched 1,4‐diazabicyclo[3.1.1]heptanes",
-    "chiral three‐dimensional complements to these classical motifs"
-   ],
-   "url": "https://doi.org/10.1002/anie.6356450"
   },
   {
    "doi": "10.1021/acs.orglett.6c05029",
@@ -385,35 +356,6 @@
     "uniquely functionalized azepanes"
    ],
    "url": "https://doi.org/10.1002/anie.4324484"
-  },
-  {
-   "doi": "10.1021/jacs.6c18929",
-   "title": "Cationic Selenuranes Enable Direct Linchpin Formation in Arenes",
-   "journal": "J. Am. Chem. Soc.",
-   "abbrev": "JACS",
-   "published": "2026-12-05",
-   "authors": [
-    "Kirill Zhiliaev",
-    "Till Schreyer",
-    "Mihai V. Popescu",
-    "Javier Mateos"
-   ],
-   "lab": "Mateos Lab · University of Vienna",
-   "abstract": "The formation of linchpins is a powerful strategy for increasing molecular complexity. Chalcogenonium salts have become valuable intermediates for molecular diversification, owing to their exceptional chemoselectivity in arene C–H functionalization and a synthetic versatility comparable to that of halides and pseudohalides. Sulfonium group introduction through an isohypsic process from S(IV) precursors requires activation with strong acids or anhydrides. Here, we report the direct synthesis of selenonium salts from bench-stable Se(III) cationic selenuranes using a simple “mix-and-stir” protocol. The transformation proceeds under air at ambient temperature and requires no exogenous activators. Mechanistic investigations reveal high sensitivity to electronic effects (ρ = −10), whereas site selectivity is determined by the rate-limiting deprotonation step (kH/kD = 2.3). The method is scalable to 10.0 mmol (>6.2 g) and provides direct access to selenonium salts derived from complex molecules. The resulting selenonium salts serve as versatile linchpins for photochemical, nucleophilic, and transition-metal-catalyzed transformations, enabling late-stage molecular diversification.",
-   "image": "img/10-1021-jacs-6c18929.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Late-stage functionalization",
-    "Cross-coupling · C–N"
-   ],
-   "score": 70,
-   "why": "Mix-and-stir arene C–H selenonium linchpins enable diverse late-stage diversification of complex molecules.",
-   "highlights": [
-    "direct synthesis of selenonium salts",
-    "versatile linchpins for photochemical, nucleophilic, and transition-metal-catalyzed transformations"
-   ],
-   "url": "https://doi.org/10.1021/jacs.6c18929"
   },
   {
    "doi": "10.1021/acs.orglett.6c05301",
@@ -932,8 +874,8 @@
     "Pierluigi Quagliotto"
    ],
    "lab": "Quagliotto Lab · University of Turin",
-   "abstract": "A green lignin-derived surfactant sustained the Suzuki coupling in aerobic conditions and at room temperature, giving excellent yields and keeping the Pd catalysts at just 2500 ppm in relatively short times. A wide reaction scope was designed to prepare intermediates and compounds for practical applications, also achieving multiple couplings on a single scaffold. The surfactant characterization by surface tension helped to explain the surfactant performance during the reactions in air because of micellar compactness.",
-   "image": null,
+   "abstract": "A green lignin-derived surfactant sustained the Suzuki coupling in aerobic conditions and at room temperature, giving excellent yields and keeping the Pd catalysts at just 2500 ppm in relatively short times. A wide reaction scope was designed to prepare intermediates and compounds for practical applications, also achieving multiple couplings on a single scaffold. The surfactant characterization by surface tension helped to explain the surfactant performance during the reactions in air because of micellar compactness",
+   "image": "img/10-1021-acs-joc-6c01894.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
@@ -946,6 +888,70 @@
     "Pd catalysts at just 2500 ppm"
    ],
    "url": "https://doi.org/10.1021/acs.joc.6c01894"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04267",
+   "title": "Boronyl Radical-Catalyzed Cycloaddition for the Synthesis of Monofluorocyclopentenes and Monofluorocyclopentadienes",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-14",
+   "authors": [
+    "Yingying Wang",
+    "Saima Perveen",
+    "Zhengwei Ding",
+    "Pengfei Li"
+   ],
+   "lab": "",
+   "abstract": "Monofluorocyclopentenes are valuable fluorinated motifs in medicinal chemistry, but their modular syntheses remain challenging. Herein, we report an effective method for the synthesis of monofluorocyclopentenes via boronyl radical-catalyzed (3+2) cycloaddition of difluorocyclopropyl ketones with alkenes. The method can be extended to the synthesis of monofluorocyclopentadienes. This strategy enables the step-efficient construction of diverse five-membered ring molecules with pharmacologically relevant fluorinated motifs as well as bioisosteres of amide bonds.",
+   "image": "img/10-1021-acs-orglett-6c04267.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 50,
+   "why": "Radical (3+2) route to monofluorocyclopentenes, proposed as amide bond bioisosteres.",
+   "highlights": [
+    "boronyl radical-catalyzed (3+2) cycloaddition of difluorocyclopropyl ketones with alkenes",
+    "bioisosteres of amide bonds"
+   ],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04267"
+  },
+  {
+   "doi": "10.1021/acs.joc.6c00795",
+   "title": "Pd(II)/MnO2 Dual Catalysis for the Stereoretentive Oxidative Heck Arylation of Chiral Unsaturated Lactams: Access to FXIa Inhibitor Scaffolds",
+   "journal": "J. Org. Chem.",
+   "abbrev": "JOC",
+   "published": "2026-12-08",
+   "authors": [
+    "Boquan Ren",
+    "Junfeng Peng",
+    "Xinyi Wang",
+    "Xinyu Zhuang",
+    "Yanan Wang",
+    "马丹炜 MA Danwei",
+    "Jiajun Chen",
+    "Yi Chen",
+    "Qingrui Xu",
+    "Qing Li",
+    "Yi Luo",
+    "Yan‐Jun Xu"
+   ],
+   "lab": "Xu Lab · Sichuan Normal University",
+   "abstract": "We disclosed a Pd(II)/MnO2 dual catalytic system that enabled the direct, stereoretentive oxidative Heck arylation of chiral α,β-unsaturated lactams with arylboronic acids. This base-free protocol delivered privileged 4-aryl-5,6-dihydropyridin-2-one scaffolds as key pharmacophores of FXIa inhibitors with >99% ee retention, overcoming the classical limitations of base-induced racemization and poor chemoselectivity. The process leveraged a synergistic Pd(0)/Pd(II) cycle modulated by phenanthroline ligands and MnO2-mediated aerobic reoxidation, allowing catalytic turnover under an O2 atmosphere. With broad substrate scope, gram-scale feasibility, and compatibility with amino acid functionalities, this method facilitated the rapid diversification of bioactive cores. It has been successfully applied to the synthesis of a series of FXIa inhibitor candidates, among which compound H exhibited promising activity (IC50 = 2.0 μM). This work established a general and sustainable platform for the expedited discovery of anticoagulant therapeutics.",
+   "image": "img/10-1021-acs-joc-6c00795.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 50,
+   "why": "Base-free oxidative Heck arylation of chiral lactams applied to FXIa inhibitor scaffolds.",
+   "highlights": [
+    "stereoretentive oxidative Heck arylation of chiral α,β-unsaturated lactams with arylboronic acids",
+    "4-aryl-5,6-dihydropyridin-2-one scaffolds"
+   ],
+   "url": "https://doi.org/10.1021/acs.joc.6c00795"
   }
  ]
 }

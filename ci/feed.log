@@ -1,1 +1,17 @@
-feed.json: 30 papers (29 with graphics), ranked by claude
+ok   JACS                     6 items  https://pubs.acs.org/rss/jacsat/asap.xml
+ok   JACS                   197 items  crossref:1520-5126
+ok   ACIE                   169 items  https://onlinelibrary.wiley.com/action/showFeed?jc=15213773&type=etoc&feed=rss
+ok   Nat. Chem.               8 items  https://www.nature.com/nchem.rss
+ok   Org. Lett.               5 items  https://pubs.acs.org/rss/orlef7/asap.xml
+ok   Org. Lett.              86 items  crossref:1523-7052
+ok   JOC                      6 items  https://pubs.acs.org/rss/joceah/asap.xml
+ok   JOC                     71 items  crossref:1520-6904
+ok   ACS Catal.              10 items  https://pubs.acs.org/rss/accacs/asap.xml
+ok   ACS Catal.              66 items  crossref:2155-5435
+ok   J. Med. Chem.            8 items  https://pubs.acs.org/rss/jmcmar/asap.xml
+ok   J. Med. Chem.           50 items  crossref:1520-4804
+ok   ACS Med. Chem. Lett.     2 items  https://pubs.acs.org/rss/amclct/asap.xml
+ok   ACS Med. Chem. Lett.    13 items  crossref:1948-5875
+662 papers in feeds, 662 within 14 days
+shortlisted 80 papers -> data/candidates.json
+feed.json: 30 papers (30 with graphics), ranked by claude
