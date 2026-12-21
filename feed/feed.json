@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:39:27+00:00",
+ "generated_at": "2026-12-21T19:50:55+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -236,33 +236,6 @@
     "multi-kilogram scale"
    ],
    "url": "https://doi.org/10.1038/s41557-026-02296-2"
-  },
-  {
-   "doi": "10.1038/s41557-026-02305-4",
-   "title": "Desymmetrization of N -heterocycles enabled by N -oxoammoniums",
-   "journal": "Nature Chemistry",
-   "abbrev": "Nat. Chem.",
-   "published": "2026-12-16",
-   "authors": [
-    "Nicolas G.-Simonian",
-    "Géraldine Masson"
-   ],
-   "lab": "",
-   "abstract": "Chiral N-heterocyles are key structural motifs in many drugs and bioactive compounds. Now, readily available meso or prochiral N-heterocycles can be transformed at scale into enantioenriched lactams through oxoammonium-catalysed oxidative desymmetrization, providing a useful route to valuable pharmaceutical building blocks",
-   "image": "img/10-1038-s41557-026-02305-4.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3",
-    "Late-stage functionalization"
-   ],
-   "score": 70,
-   "why": "Scalable oxoammonium desymmetrization turns meso N-heterocycles into enantioenriched lactam building blocks.",
-   "highlights": [
-    "oxoammonium-catalysed oxidative desymmetrization",
-    "valuable pharmaceutical building blocks"
-   ],
-   "url": "https://doi.org/10.1038/s41557-026-02305-4"
   },
   {
    "doi": "10.1002/anie.4328281",
@@ -524,34 +497,6 @@
     "GlyT1 inhibitor precursors and verapamil analogs"
    ],
    "url": "https://doi.org/10.1021/jacs.6c20965"
-  },
-  {
-   "doi": "10.1002/anie.4324484",
-   "title": "Entryway to Functionalized Azepane Scaffolds via a Transient Seven‐Membered Azacyclic 1,2,3‐Triene",
-   "journal": "Angew. Chem. Int. Ed.",
-   "abbrev": "ACIE",
-   "published": "2026-12-17",
-   "authors": [
-    "Georgia M. Scherer",
-    "Abigail W. Wilson",
-    "Lauren Q. Van Auken",
-    "Neil K. Garg"
-   ],
-   "lab": "Garg Lab · University of California, Los Angeles",
-   "abstract": "Azacyclic strained intermediates have become valuable building blocks for the synthesis of functionalized heterocycles, thus fueling their applications in the synthesis of bioactive molecules and materials. However, studies to date have largely focused on six‐membered azacyclic strained intermediates. Here, we report the structure, generation, and reactivity of a seven‐membered strained intermediate, an unusual azacyclic 1,2,3‐triene. Trapping reactions of this transient intermediate provide access to uniquely functionalized azepanes, which are of potential value to modern drug discovery efforts. Products are poised for further modification, with illustrative examples showcasing rapid access to structurally complex products. Using computations and a distortion/interaction‐activation strain (DIAS) analysis, we show that the N‐atom leads to unsymmetric geometric distortion of the azacyclic 1,2,3‐triene, which results in highly regioselective trapping reactions. Finally, a suggested workflow for predicting regioselectivities and feasibility of unexplored cyclic 1,2,3‐triene generation is proposed. These studies not only provide access to desirable seven‐membered heterocycles, but are also expected to enable the broader application of cyclic 1,2,3‐trienes in chemical synthesis",
-   "image": "img/10-1002-anie-4324484.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3"
-   ],
-   "score": 60,
-   "why": "Strained seven-membered azacyclic triene provides functionalized azepanes for drug discovery.",
-   "highlights": [
-    "azacyclic 1,2,3‐triene",
-    "uniquely functionalized azepanes"
-   ],
-   "url": "https://doi.org/10.1002/anie.4324484"
   },
   {
    "doi": "10.1021/acscatal.6c08469",
@@ -953,6 +898,73 @@
     "arylsulfonyl hydroxylamine"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c04904"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04894",
+   "title": "Asymmetric Synthesis of Leucine-Rich Repeat Kinase 2 Inhibitor MK-1468",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-19",
+   "authors": [
+    "Gao Shang",
+    "Chunrui Sun",
+    "Michael J. Ardolino",
+    "Yong-Li Zhong",
+    "Zhiguo Jake Song",
+    "Tetsuji Itoh",
+    "Cayetana Zárate",
+    "Ning Gao",
+    "Tianxiang Wang",
+    "Honggui Ouyang",
+    "Guiquan Liu",
+    "Guangxin Shao",
+    "Huangguang Zhang",
+    "Lushi Tan",
+    "Matthew L. Maddess",
+    "Jingjun Yin",
+    "Hongming Li"
+   ],
+   "lab": "Li Lab · Merck & Co., Inc., Rahway, NJ, USA (United States)",
+   "abstract": "MK-1468 is a potent, selective leucine-rich repeat kinase 2 (LRRK2) inhibitor under development as a potential disease-modifying therapy for Parkinson’s disease. We developed a convergent and asymmetric synthesis suitable for kilogram-scale preparation. The route combines enzymatic resolution of a cyclopropanyl ester and desymmetrizing hydrolytic opening of a meso -epoxide with a polymeric cobalt–salen catalyst to establish chirality in two key fragments. A stereoselective Sn(OTf) 2 -mediated Strecker/Bruylants sequence constructs the quaternary amine center, while palladium-catalyzed decarboxylative coupling, selective isoquinoline formation, and one-pot LiCl-mediated demethylation/sulfonylation streamline assembly of the core. A late-stage Pd-catalyzed C–N coupling and crystallization-based purifications provide MK-1468 in scalable yields to support early clinical studies",
+   "image": "img/10-1021-acs-orglett-6c04894.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 45,
+   "why": "Kilo-scale process route to LRRK2 inhibitor MK-1468, featuring late-stage Pd C–N coupling.",
+   "highlights": [
+    "late-stage Pd-catalyzed C–N coupling",
+    "kilogram-scale preparation"
+   ],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04894"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04830",
+   "title": "Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-15",
+   "authors": [
+    "Su-Lei Zhang",
+    "Chun-Yu Wang"
+   ],
+   "lab": "",
+   "abstract": "Maintaining excellent stereoselectivity over a wide temperature range remains an important challenge in iminium/transition-metal cooperative catalysis. Building upon our previous work on asymmetric high-temperature iminium catalysis, we herein report excellent stereocontrol in iminium/manganese cooperative catalysis at the elevated temperatures required for the reaction. This dual system retains the superior stereocontrol inherent to organocatalysis while exploiting the strong activation power of earth-abundant manganese, circumventing the reliance on structurally complex chiral ligands. Proceeding through a dual HOMO/LUMO activation mechanism, a wide range of alkenyl and arylboronic acids couple with aromatic α,β-unsaturated aldehydes to form C(sp2)–C(sp3) bonds with high stereoselectivity. Key features of this method include high stereocontrol, broad substrate compatibility, excellent functional group tolerance, and the modular interchangeability of reactants. The synthetic utility of this protocol is highlighted by concise, enantioselective syntheses of GPR40 agonists and (R)-tolterodine.",
+   "image": "img/10-1021-acs-orglett-6c04830.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 45,
+   "why": "Iminium/Mn cooperative catalysis couples boronic acids to enals enantioselectively, made GPR40 agonists.",
+   "highlights": [
+    "iminium/manganese cooperative catalysis",
+    "enantioselective syntheses of GPR40 agonists and (R)-tolterodine"
+   ],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04830"
   }
  ]
 }
