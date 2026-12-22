@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:39:50+00:00",
+ "generated_at": "2026-12-22T17:35:52+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -349,8 +349,8 @@
     "Hajime Ito"
    ],
    "lab": "",
-   "abstract": "Cross-coupling of pinacol alkylboronates with aryl halides in the presence of palladium catalysis provides an effective strategy for the formation of C(sp3)–C(sp2) bonds. However, conventional conditions usually require prolonged reaction times (∼48 h), inert-gas techniques, significant amounts of solvents, and strong bases, which are incompatible with base-sensitive functional groups. Herein, we report the first mechanochemical protocol using ball milling that addresses these drawbacks in alkylboron cross-coupling. The reactions were dramatically accelerated by mechanochemistry and were completed within 60 min for most substrates to afford the corresponding products in good to high yields. Importantly, the entire experimental procedure could be conducted under ambient atmospheric conditions without the need for substantial quantities of anhydrous organic solvents. Furthermore, because this method uses Cs2CO3, a milder base than alkoxides, base-sensitive functional groups such as ester and cyano groups are well tolerated under the applied conditions. The practical applicability of this approach was further highlighted through its successful implementation on a gram scale.",
-   "image": null,
+   "abstract": "Cross-coupling of pinacol alkylboronates with aryl halides in the presence of palladium catalysis provides an effective strategy for the formation of C(sp 3 )–C(sp 2 ) bonds. However, conventional conditions usually require prolonged reaction times (∼48 h), inert-gas techniques, significant amounts of solvents, and strong bases, which are incompatible with base-sensitive functional groups. Herein, we report the first mechanochemical protocol using ball milling that addresses these drawbacks in alkylboron cross-coupling. The reactions were dramatically accelerated by mechanochemistry and were completed within 60 min for most substrates to afford the corresponding products in good to high yields. Importantly, the entire experimental procedure could be conducted under ambient atmospheric conditions without the need for substantial quantities of anhydrous organic solvents. Furthermore, because this method uses Cs 2 CO 3 , a milder base than alkoxides, base-sensitive functional groups such as ester and cyano groups are well tolerated under the applied conditions. The practical applicability of this approach was further highlighted through its successful implementation on a gram scale",
+   "image": "img/10-1021-acs-orglett-6c04921.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
@@ -658,8 +658,8 @@
     "Denis Chusov"
    ],
    "lab": "",
-   "abstract": "In ruthenium-catalyzed reductive amination, the aldehyde supplies both the electrophile and the reducing equivalents. With simple [(p-cymene)RuI2]2 as the catalyst, secondary and selected primary amines were N-alkylated in moderate-to-good yields (29 examples, 50–84%). Sulfonamide, carbamate, aryl chloride and bromide, trifluoromethyl, benzyloxy, and heteroaryl groups were tolerated. Mechanistic experiments are consistent with possible CO-mediated deoxygenation and transfer-hydrogenation pathways, both driven by the aldehyde.",
-   "image": null,
+   "abstract": "In ruthenium-catalyzed reductive amination, the aldehyde supplies both the electrophile and the reducing equivalents. With simple [( p -cymene)RuI 2 ] 2 as the catalyst, secondary and selected primary amines were N-alkylated in moderate-to-good yields (29 examples, 50–84%). Sulfonamide, carbamate, aryl chloride and bromide, trifluoromethyl, benzyloxy, and heteroaryl groups were tolerated. Mechanistic experiments are consistent with possible CO-mediated deoxygenation and transfer-hydrogenation pathways, both driven by the aldehyde",
+   "image": "img/10-1021-acs-orglett-6c04856.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
@@ -805,37 +805,6 @@
    "url": "https://doi.org/10.1021/acs.joc.6c00795"
   },
   {
-   "doi": "10.1021/acs.joc.6c02155",
-   "title": "Nucleophilic Acylation of 2,4-Dichloro-1,3,5-triazine and 2,4-Dichloroquinazoline Catalyzed by N-Heterocyclic Carbenes",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-07",
-   "authors": [
-    "Zhongyu Yang",
-    "Xiao‐Yong Duan",
-    "Chang Guo",
-    "Zitong Yao",
-    "Xiaojian Liu",
-    "Jing Qi"
-   ],
-   "lab": "Qi Lab · Hebei University",
-   "abstract": "Herein, we have developed a mild, metal-free, N-heterocyclic carbene (NHC)-catalyzed SNAr reaction for the efficient synthesis of dibenzoyl-1,3,5-triazines and 2-benzoyl-4-chloroquinazolines. This methodology proceeds through a sequential two-step SNAr process, featuring exceptionally high catalytic efficiency and also exhibits a broad substrate scope, mild reaction conditions, and good functional group tolerance. The protocol also enables late-stage functionalization of pharmaceuticals, demonstrating its practical value in medicinal chemistry.",
-   "image": "img/10-1021-acs-joc-6c02155.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Late-stage functionalization"
-   ],
-   "score": 55,
-   "why": "NHC-catalyzed SNAr acylation of chlorotriazines and chloroquinazolines with late-stage drug examples.",
-   "highlights": [
-    "NHC)-catalyzed SNAr reaction",
-    "2-benzoyl-4-chloroquinazolines",
-    "late-stage functionalization of pharmaceuticals"
-   ],
-   "url": "https://doi.org/10.1021/acs.joc.6c02155"
-  },
-  {
    "doi": "10.1021/acs.orglett.6c04971",
    "title": "Visible-Light-Induced Bromine Radical-Mediated Reductive Coupling of Hydrocarbons with Imines and (Hetero)aryl Nitriles",
    "journal": "Org. Lett.",
@@ -863,38 +832,6 @@
     "native C(sp3)–H bonds"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c04971"
-  },
-  {
-   "doi": "10.1021/acs.joc.6c02232",
-   "title": "Copper Triflate as a Bifunctional Catalyst Enables the Mannich Reaction of Aza-Achmatowicz Rearrangement Products with 1,3-Dicarbonyl Compounds",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-07",
-   "authors": [
-    "Shixiu Hu",
-    "Shiji Chen",
-    "Shujun You",
-    "Jialong Li",
-    "Yuxiao Li",
-    "Wanxi Fu",
-    "Rongbiao Tong",
-    "Lixin Liang"
-   ],
-   "lab": "Liang Lab · Guangxi University",
-   "abstract": "The aza-Achmatowicz rearrangement is a powerful transformation that provides an easy access to functionalized piperidines. However, direct functionalization methods for Aza-Achmatowicz rearrangement products are quite limited due to their intrinsic instability and facile aromatization. Herein, we report the first Cu(OTf)2-catalyzed Mannich reaction of aza-Achmatowicz products with 1,3-dicarbonyl compounds, which delivers C2-malonate-substituted piperidinones (22 examples, up to 98% yield) or piperidine-fused [6,5]-bicyclic products (19 examples, up to 94% yield). The latter were derived from a Mannich reaction and concomitant oxa-Michael cyclization. This protocol demonstrates broad substrate scope, gram-scale scalability, and versatile product derivatizations. It thereby offers a new and straightforward entry to 2-substituted piperidines and bicyclic piperidine-fused dihydrofurans. This method greatly extends the synthetic utility of the aza-Achmatowicz rearrangement beyond its classic domain.",
-   "image": "img/10-1021-acs-joc-6c02232.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3"
-   ],
-   "score": 52,
-   "why": "Mannich functionalization of aza-Achmatowicz products gives 2-substituted piperidines.",
-   "highlights": [
-    "2-substituted piperidines",
-    "Cu(OTf)2-catalyzed Mannich reaction"
-   ],
-   "url": "https://doi.org/10.1021/acs.joc.6c02232"
   },
   {
    "doi": "10.1021/acs.orglett.6c04267",
@@ -954,6 +891,77 @@
     "C−F/C−Cl bond cleavage"
    ],
    "url": "https://doi.org/10.1021/acs.joc.6c02016"
+  },
+  {
+   "doi": "10.1021/jacs.6c24237",
+   "title": "Enantioselective Synthesis of β-CF 3 -Stereogenic Tertiary Anilines via C–H Alkylation Catalyzed by Axially Chiral Iridium Porphyrins",
+   "journal": "J. Am. Chem. Soc.",
+   "abbrev": "JACS",
+   "published": "2026-12-21",
+   "authors": [
+    "Yi-Guo Liang",
+    "Ya-Jing Hou",
+    "Wen-Wen Zhao",
+    "Wenyan Dan",
+    "Xiao-Ming Zhao",
+    "Sheng-Cai Zheng"
+   ],
+   "lab": "",
+   "abstract": "Transition-metal-catalyzed asymmetric C( sp 3 )–H alkylation of tertiary anilines with α-CF 3 aryl carbenes offers a straightforward approach to chiral β-CF 3 -stereogenic tertiary anilines. However, the propensity of α-CF 3 aryl carbenes to undergo defluorinative coupling with an electron-rich arene, such as tertiary aniline, typically leads to gem -difluoroalkenes rather than CF 3 -retentive products. Herein, we report an axially chiral β-aryl porphyrin-iridium complex (ACAP–Ir)-catalyzed enantioselective C–H alkylation of N -methyl tertiary arylamines using trifluoromethyl ketone-derived N -triftosylhydrazones, enabling direct modification of the tertiary arylamines to β-CF 3 -stereogenic tertiary amines. The transformation proceeds via carbene transfer with high N -methyl selectivity over defluorinative coupling of aniline, as well as over competitive cyclopropanation and cyclopropenation. The reaction demonstrates a broad substrate scope and high functional group tolerance, delivering diverse β-CF 3 stereogenic tertiary amines in high yields (up to 95%) and excellent enantioselectivities (up to 98% ee). The practical utility of this approach is further underscored by a gram-scale synthesis and versatile downstream transformations, offering a robust strategy for assembling complex fluorinated β-stereogenic amine frameworks",
+   "image": "img/10-1021-jacs-6c24237.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Late-stage functionalization"
+   ],
+   "score": 48,
+   "why": "Enantioselective N-methyl C–H alkylation of anilines to β-CF3 stereogenic amines.",
+   "highlights": [
+    "β-CF3-stereogenic tertiary amines",
+    "high N-methyl selectivity"
+   ],
+   "url": "https://doi.org/10.1021/jacs.6c24237"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04894",
+   "title": "Asymmetric Synthesis of Leucine-Rich Repeat Kinase 2 Inhibitor MK-1468",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-19",
+   "authors": [
+    "Gao Shang",
+    "Chunrui Sun",
+    "Michael J. Ardolino",
+    "Yong-Li Zhong",
+    "Zhiguo Jake Song",
+    "Tetsuji Itoh",
+    "Cayetana Zárate",
+    "Ning Gao",
+    "Tianxiang Wang",
+    "Honggui Ouyang",
+    "Guiquan Liu",
+    "Guangxin Shao",
+    "Huangguang Zhang",
+    "Lushi Tan",
+    "Matthew L. Maddess",
+    "Jingjun Yin",
+    "Hongming Li"
+   ],
+   "lab": "Li Lab · Merck & Co., Inc., Rahway, NJ, USA (United States)",
+   "abstract": "MK-1468 is a potent, selective leucine-rich repeat kinase 2 (LRRK2) inhibitor under development as a potential disease-modifying therapy for Parkinson’s disease. We developed a convergent and asymmetric synthesis suitable for kilogram-scale preparation. The route combines enzymatic resolution of a cyclopropanyl ester and desymmetrizing hydrolytic opening of a meso -epoxide with a polymeric cobalt–salen catalyst to establish chirality in two key fragments. A stereoselective Sn(OTf) 2 -mediated Strecker/Bruylants sequence constructs the quaternary amine center, while palladium-catalyzed decarboxylative coupling, selective isoquinoline formation, and one-pot LiCl-mediated demethylation/sulfonylation streamline assembly of the core. A late-stage Pd-catalyzed C–N coupling and crystallization-based purifications provide MK-1468 in scalable yields to support early clinical studies",
+   "image": "img/10-1021-acs-orglett-6c04894.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 48,
+   "why": "Kilogram-scale process route to LRRK2 inhibitor MK-1468 featuring late-stage Pd C–N coupling.",
+   "highlights": [
+    "late-stage Pd-catalyzed C–N coupling",
+    "kilogram-scale preparation"
+   ],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04894"
   }
  ]
 }

@@ -3831,5 +3831,108 @@
  },
  "10.1021/acs.orglett.6c04978": {
   "cached": "2026-12-21"
+ },
+ "10.1021/acs.joc.6c02004": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acs.orglett.6c04997": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acs.joc.6c02573": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/jacs.6c20920": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acs.orglett.6c05002": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acscatal.6c03201": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acs.jmedchem.6c02652": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acs.jmedchem.6c02981": {
+  "cached": "2026-12-22",
+  "abstract": "Fragile X syndrome (FXS), a major inherited cause of intellectual disability and autism, lacks effective disease-modifying treatments. Synaptic dysfunction is central to FXS pathophysiology, making restoration of synaptic homeostasis an attractive therapeutic strategy. The NCS-1/Ric-8A protein−protein interaction (PPI), which regulates synapse number and neurotransmitter release, provides a pharmacologically tractable target. Here, structural and mechanistic insights guided the design of a series of sulfonamide-based PPI modulators. Molecular docking, binding and cellular PPI assays identified C36-2-7 as a drug-like modulator with effective NCS-1/Ric-8A inhibition. Crystallography and molecular dynamics revealed structural determinants underlying its functional activity. C36-2-7 normalized presynaptic active-zone number in a Drosophila FXS model and showed efficient brain penetration in mice, where it ameliorated hyperactivity and impaired social interaction in the FXS model. Together with the absence of genotoxicity, these findings highlight the favorable preclinical profile of C36-2-7 and reinforce NCS-1/Ric-8A modulation as a therapeutic strategy for FXS.",
+  "authors": [
+   "Celia Miró-Rodríguez",
+   "Lorena Aguado",
+   "Pedro Blanco-Hernán",
+   "Sara Pérez-Suárez",
+   "Lucia Fernández-Ramos",
+   "Eugenia Ulzurrun",
+   "Nuria Eugenia Campillo",
+   "María José Sánchez-Barrena",
+   "Alicia Mansilla"
+  ],
+  "lab": "Mansilla Lab · Universidad de Alcalá",
+  "corresponding": "Alicia Mansilla",
+  "published": "2026-12-21"
+ },
+ "10.1021/acs.orglett.6c04896": {
+  "cached": "2026-12-22",
+  "abstract": "Herein, we describe the modular synthesis of gem-dialkyl N-aryl aziridines from accessible imine starting materials using α-lithiosulfones as carbene equivalents (26 examples, 15–94% isolated yields). The electron-rich aziridine products were amenable to ring opening by a variety of nucleophiles, late-stage functionalization, and deprotection to access N-H aziridines. When using α-methylene sulfones, we uncovered a transformation that produces highly substituted cyclopropyl sulfones in modest yields and high diastereoselectivity (5 examples, 16–80% isolated yields, >20:1 dr).",
+  "authors": [
+   "Ellia H. Osofsky",
+   "Casey M. Gunzenhauser",
+   "Ava W. Hsu",
+   "Charles Reece Teeples",
+   "Sidney M. Wilkerson‐Hill"
+  ],
+  "lab": "Wilkerson‐Hill Lab · University of North Carolina at Chapel Hill",
+  "corresponding": "Sidney M. Wilkerson‐Hill",
+  "published": "2026-12-21"
+ },
+ "10.1021/acs.jmedchem.6c03037": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acscatal.6c09130": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/jacs.6c15642": {
+  "cached": "2026-12-22"
+ },
+ "10.1002/anie.9035657": {
+  "cached": "2026-12-22",
+  "abstract": "Metal aerogels combine high surface area, porosity, electrical conductivity, electrocatalytic activity, and a self-supported network that preserves the nanoscale properties of their building blocks. Together, they enable outstanding performance across diverse applications. However, widespread adoption has been hindered by dependence on discontinuous gelation with limited scalability. To this end, we report the first continuous and scalable synthesis of metal hydrogels. The development proceeded in stages. First, salt additives were employed to control the discontinuous gelation kinetics. In combination with fritted filter funnels (frits), serving as seed crystals and separators, this enabled semi-continuous synthesis. Finally, a fundamental redesign of the reduction process achieved continuous gelation. In this setup, pairs of interlocking syringes mix saline feed streams of NaBH4 and metal precursor to form a common droplet or stream. The resulting hydrosol is collected in a frit, which retains the gel while removing the solvent. Complete gel retention depends on frit geometry, aging, and the ionic strength of the feed, while applying vacuum accelerates filtration. Overall, this approach demonstrates unprecedented feed flow and gel production rates up to 1.5 L/h and 26.6 g/h, respectively, while mostly maintaining high specific surface areas of 30-67 m2/g, thus representing an essential step toward industrial implementation.",
+  "authors": [
+   "Johannes Kresse",
+   "Annika Christiansen",
+   "Susanne Goldberg",
+   "René Hübner",
+   "Alexander Eychmüller"
+  ],
+  "lab": "Eychmüller Lab · Technische Universität Dresden",
+  "corresponding": "Alexander Eychmüller",
+  "published": "2026-12-20"
+ },
+ "10.1021/acs.orglett.6c04466": {
+  "cached": "2026-12-22",
+  "abstract": "A TFPN (tetrafluorophthalonitrile)-mediated one-pot strategy for the synthesis of 4,5-disubstituted oxazoles from readily available carboxylic acids and isocyanides is reported. The reaction tolerates aromatic and aliphatic carboxylic acids as well as 19 proteinogenic amino acids (except Arg), with retention of stereochemistry. Oxazole-modified dipeptides serve as building blocks for peptide elongation, demonstrated by liquid-phase peptide synthesis (LPPS) and Fmoc-SPPS. This scalable method enables direct peptide backbone modification via oxazole incorporation without prefunctionalization, providing straightforward access to peptidomimetic scaffolds.",
+  "authors": [
+   "Yujie Wang",
+   "Yiting Deng",
+   "Zhiyu Liu",
+   "Peiling Li",
+   "Chunyu Han",
+   "Jinhua Yang"
+  ],
+  "lab": "Yang Lab · Hubei Normal University",
+  "corresponding": "Jinhua Yang",
+  "published": "2026-12-21"
+ },
+ "10.1021/acs.orglett.6c04820": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acs.joc.6c02165": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acsmedchemlett.6c00656": {
+  "cached": "2026-12-22"
+ },
+ "10.1021/acscatal.6c05297": {
+  "cached": "2026-12-22"
  }
 }
