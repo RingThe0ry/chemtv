@@ -3934,5 +3934,289 @@
  },
  "10.1021/acscatal.6c05297": {
   "cached": "2026-12-22"
+ },
+ "10.1021/acs.orglett.6c05115": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/acs.joc.6c02626": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/acs.orglett.6c04985": {
+  "cached": "2026-12-23"
+ },
+ "10.1002/anie.3136411": {
+  "cached": "2026-12-23",
+  "abstract": "Bridging hydrocarbon ligands provide molecular platforms for investigating cooperative bond formation at multinuclear metal sites. Here we report a rare diiron µ-methylidene complex that undergoes C─N bond formation with an organic azide through a nonclassical nitrenium-type coordination mode. Reaction with trityl azide yields a structurally characterized triazabutadiene intermediate arising from direct coupling of the bridging CH2 fragment with the azide γ-nitrogen atom. Subsequent oxidation affords a bridging formimide cation. Computational studies support a mechanism in which γ-N azide coordination enables C─N coupling between the methylidene and Nγ without formation of a classical terminal nitrene intermediate. Bonding analyses show that C─N bond formation is accompanied by electron-density redistribution across the Fe─Fe interaction and redox-active ligand framework. Calculations further support pathways involving N─N bond cleavage followed by diazenyl-radical loss to generate the bridging formimide unit. These results demonstrate how multinuclear electronic structures can redirect azide activation toward cooperative heterocoupling pathways at metal-supported hydrocarbon fragments.",
+  "authors": [
+   "Mohd Nazish",
+   "Jared E. Gonder",
+   "Alexandra M. Bacon",
+   "Taylor Keller",
+   "Michael R. Gau",
+   "Neil C. Tomson"
+  ],
+  "lab": "Tomson Lab · University of Pennsylvania",
+  "corresponding": "Neil C. Tomson",
+  "published": "2026-12-21"
+ },
+ "10.1002/anie.5465706": {
+  "cached": "2026-12-23",
+  "abstract": "Achieving precise site-selective functionalization of pyridines is highly desirable in synthetic and medicinal chemistry. Herein, we present an operationally simple iron-catalyzed protocol for accessing C3-amidated pyridines. The reaction harnesses an in situ-generated Fe-acylnitrenoid that interacts with Zincke imines, which serve as temporarily dearomatized forms of pyridines. The reaction exhibits broad substrate scope across C2-, C3-, C4-, or disubstituted pyridine substrates. This approach was also successfully implemented in a telescoped one-pot procedure by directly employing pyridines. Mechanistic and computational studies revealed that a high-spin Fe(III)-imidyl radical would be the key amidating species.",
+  "authors": [
+   "Soumyadip Hore",
+   "Hoonchul Choi",
+   "Dongwook Kim",
+   "Sukbok Chang"
+  ],
+  "lab": "Chang Lab · Korea Advanced Institute of Science and Technology",
+  "corresponding": "Sukbok Chang",
+  "published": "2026-11-16"
+ },
+ "10.1002/anie.4189999": {
+  "cached": "2026-12-23",
+  "abstract": "The judicious selection of silicon-as a Lewis acid-able to generate penta- and hexavalent hypercoordinated ate complexes is herein presented as a strategy to realize conceptually novel homologative arylations. Chemically stable aryl- equipped C1-silanes, conveniently activated with the same biased (N-oxide) substrate in the presence of fluoride, furnish-upon fine-tuning of consecutive [1,2]-transposition events-benzyl-like nucleophilic elements which are precisely transferred at the C2-position of azines. These benzyl synthons originate from combining an aryl residue and the homologating methylene fragment. The regioselective logic is levered on the unique capability of silicon to undergo two controllable expansive-contractive modifications of its coordinative sphere. Compared to single rearrangements accomplished with labile C1-donors on boron manifolds-retained in the final products (Matteson-like)-the silicon approach directly gathers heteroatom-free azines, thus documenting high versatility for rapid and predictable functionalization.",
+  "authors": [
+   "Davide Castiglione",
+   "Margherita Miele",
+   "Eisuke I. Comas Iwasita",
+   "Laura Castoldi",
+   "Vittorio Pace"
+  ],
+  "lab": "Pace Lab · University of Vienna",
+  "corresponding": "Vittorio Pace",
+  "published": "2026-11-20"
+ },
+ "10.1002/anie.8256356": {
+  "cached": "2026-12-23",
+  "abstract": "Linear primary diamines (DAs) are essential monomers for nylon and polyamide. Sustainable production of DAs from bio-diols via reductive amination (RA) requires to achieve the tandem diols dehydrogenation (rate-determining), aldimine condensation and imine hydrogenation, which remains challenging due to low efficiency, poor selectivity, and rapid catalyst deactivation under ammonia-rich conditions. In this study, we report an efficient and durable catalytic system for the RA of linear primary bio-diols to DAs by constructing a Run-Nx-C catalyst with N-modulated Ru0/Ruδ+ dual sites. In the RA of 1,9-nonanediol, a high yield of 1,9-nonanediamine up to 98.5% is achieved under mild conditions (170°C, 0.3 MPa H2, 0.7 MPa NH3) for at least 10 cycles. Mechanistic studies reveal that Ruδ+ and Ru0 sites cooperatively drive diol dehydrogenation through O─H and Cα─H bond activation, respectively, while their synergistic interplay further promotes the subsequent RA toward DAs formation. DFT and AIMD simulations reveal that N-modulated Ruδ+ sites exhibit weaker NH3 adsorption than pristine Ruδ+ surfaces, thereby mitigating the excessive deposition of imine-derived intermediates and improving catalytic stability. Run-Nx-C was further evaluated for the conversion of selected biomass- and polyester-derived substrates into value-added DAs.",
+  "authors": [
+   "Zuyi Zhang",
+   "Xinyi Niu",
+   "Junyang Wang",
+   "Chen Meng",
+   "Yawen Shi",
+   "Shengbo Zhang",
+   "Xinyong Diao",
+   "Mingyuan Zheng",
+   "Na Ji"
+  ],
+  "lab": "Ji Lab · Tianjin University",
+  "corresponding": "Na Ji",
+  "published": "2026-11-20"
+ },
+ "10.1002/anie.9261601": {
+  "cached": "2026-12-23",
+  "abstract": "Catalytic enantioselective hydrosilylation of electron-deficient alkenes remains an outstanding challenge due to difficulties in simultaneously controlling chemo-, regio-, and enantioselectivity. Herein, we report a general and practical strategy enabling the first enantioselective radical hydrosilylation of α,β-unsaturated esters via metallaphotoredox catalysis. This approach integrates photocatalytically generated bromine radical-facilitated hydrogen atom transfer to convert hydrosilanes into silyl radicals with a chiral nickel catalyst that stabilizes carbon-centered radical intermediates and directs asymmetric protonation. The method circumvents alkene coordination and migratory insertion steps, and effectively overrides racemic background radical addition. By decoupling Si─C bond formation from the enantioselectivity-determining step, it accommodates a broad substrate scope. The redox-neutral, fully atom-economical protocol proceeds under mild conditions without stoichiometric organometallic reagents or external oxidants/reductants, delivering β-silylated carbonyl compounds with high chemo-, regio-, and enantioselectivity. Furthermore, the strategy extends to enantioselective hydrogermylation and is amenable to gram-scale synthesis. This work provides a conceptually distinct blueprint for enantioselective hydrosilylation and establishes a mechanistic rationale for controlling enantioselectivity in radical conjugate addition.",
+  "authors": [
+   "Yongliang Huang",
+   "Chengyang Li",
+   "Yu Ding",
+   "Haoran Wu",
+   "Zhen Xu",
+   "Yupeng Zhang",
+   "Gan He",
+   "Haohua Huo"
+  ],
+  "lab": "Huo Lab · Xiamen University",
+  "corresponding": "Haohua Huo",
+  "published": "2026-11-20"
+ },
+ "10.1021/acs.orglett.6c05138": {
+  "cached": "2026-12-23",
+  "abstract": "A modular approach to the construction of quaternary carbon centers via the gem-difunctionalization of ketones is described. The Bargellini reaction between ketones and heteroatom nucleophiles was used to access various carboxylic acids, which were further involved in photocatalytic decarboxylative radical coupling with alkenes, disulfides, and thiols. In the reaction, azoles, anilines, phenols, and thiophenols were successfully used.",
+  "authors": [
+   "Andrey S. Dzetner",
+   "Mikhail O. Zubkov",
+   "Mikhail D. Kosobokov",
+   "Alexander D. Dilman"
+  ],
+  "lab": "Dilman Lab · N.D. Zelinsky Institute of Organic Chemistry",
+  "corresponding": "Alexander D. Dilman",
+  "published": "2026-12-22"
+ },
+ "10.1021/acscatal.6c08159": {
+  "cached": "2026-12-23",
+  "abstract": "A copper-catalyzed allylboration of 1-trifluoromethylthio (SCF3)-alkenes with B2pin2 and allylic halides has been developed. The regio- and diastereoselective addition of an in situ generated Cu−Bpin species, followed by stereospecific trapping with allylic halides, enables the borylative difunctionalization of 1-SCF3-alkenes through simultaneous C(sp3)−B and C(sp3)−C(sp3) bond formations. The use of a chiral bisphosphine ligand allows for asymmetric induction, affording optically active β-boryl aliphatic SCF3 compounds. Notably, the leaving group of the allylic electrophile influences the diastereo- and enantiopurity of the resulting allylborated products, with allyl halides providing high stereoselectivity. This catalytic system is also applicable to a 1-SeCF3-alkene, providing the corresponding β-boryl aliphatic SeCF3 compound.",
+  "authors": [
+   "Yuki Kojima",
+   "Chikara Naruse",
+   "Haruka Matsui",
+   "Koji Hirano"
+  ],
+  "lab": "Hirano Lab · The University of Osaka",
+  "corresponding": "Koji Hirano",
+  "published": "2026-12-22"
+ },
+ "10.1002/anie.7446308": {
+  "cached": "2026-12-23",
+  "abstract": "The preparation of 13C- and 14C-labeled difluoromethyl compounds remains a major challenge despite the growing importance of the CF2H group in medicinal chemistry. Here, we report a practical and sustainable solution based on carbon-labeled sulfoximines readily prepared from primary isotopic sources. These stable reagents act as versatile C1-transfer agents and provide access not only to difluoromethyl derivatives, but also to cyclopropanes, epoxides, and monofluoromethyl compounds. The strategy enables the efficient synthesis of valuable labeled building blocks and pharmaceutical motifs under mild conditions. By unifying multiple labeling transformations around a common precursor class, this work significantly broadens the scope of carbon-isotope chemistry for life-science applications.",
+  "authors": [
+   "Louise Fogel",
+   "Dorian Dupommier",
+   "Antoine Sallustrau",
+   "Olivier Loreau",
+   "Frédéric Taran",
+   "Davide Audisio"
+  ],
+  "lab": "Audisio Lab · Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+  "corresponding": "Davide Audisio",
+  "published": "2026-11-18"
+ },
+ "10.1021/acs.orglett.6c04219": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/jacs.6c24513": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/jacs.6c20131": {
+  "cached": "2026-12-23"
+ },
+ "10.1002/anie.4474131": {
+  "cached": "2026-12-23",
+  "abstract": "Photoaffinity labeling is an integral technique in drug development for identifying the biological targets of drug-like molecules. An essential step in this process is the design and synthesis of photocrosslinking probe molecules that contain the key biologically active warhead of the parent molecule, a photo-activatable functional group, and a biorthogonal handle. These components collectively allow for the covalent linkage of the drug to its target and subsequent isolation of the drug-protein conjugate. Current strategies to synthesize probes from their parent molecules rely on previously installed functional groups or a redesigned synthesis. Here, we report the late-stage synthesis of photoaffinity labeling probes using photochemical Minisci chemistry, where we can convert a variety of medicinally relevant aromatic N-heterocycles to their corresponding photo-crosslinking probes in a single step. Furthermore, employing our method, we synthesized photoaffinity labeling probe analogs of pioglitazone, a known peroxisome proliferator-activated receptor gamma (PPARγ) agonist. We performed photo-crosslinking and pull-down experiments to validate the target of pioglitazone, showcasing the utility of this method.",
+  "authors": [
+   "Lauren M. Duncan",
+   "Debora Andrade-Silva",
+   "Mary W. N. Burns",
+   "Jennifer J. Kohler",
+   "Uttam K. Tambar"
+  ],
+  "lab": "Tambar Lab · The University of Texas Southwestern Medical Center",
+  "corresponding": "Uttam K. Tambar",
+  "published": "2026-11-13"
+ },
+ "10.1002/anie.1618909": {
+  "cached": "2026-12-23",
+  "abstract": "The zwitterionic π-allylpalladium species are versatile intermediates in modern annulation chemistry, yet their assembling partners have been largely limited to electrophilic reagents or dipolarophiles. Herein, we report a previously inaccessible (4 + 2) annulation reaction of common π-allylpalladium(II) dipoles with electron-neutral 1,3-dienes and 1-aryl-substituted 1,3-enynes via a distinct cooperative photo-induced pathway. Mechanistic studies indicate that the process proceeds through visible light-promoted homolytic cleavage of the allylic C-Pd bond to generate Pd(I) and allylic radicals, which undergo addition to polyunsaturated systems. Subsequent Pd(I)-radical recombination and intramolecular allylic substitution furnish a broad array of multifunctional oxa- and aza-heterocycles, as well as carbocyclic frameworks, in moderate to good yields. In addition, their assemblies with electron-poor dienes are also applicable, whereas the regioselectivity is distinct from that observed in traditional dipole-based annulations. Furthermore, the asymmetric version is successful by employing chiral bisphosphine ligands, with fair to good enantioselectivity achieved.",
+  "authors": [
+   "Bao‐Xin Liu",
+   "Shi‐Cun Li",
+   "Han-Wen Rao",
+   "Zhi‐Chao Chen",
+   "Wei Du",
+   "Ying‐Chun Chen"
+  ],
+  "lab": "Chen Lab · Sichuan University",
+  "corresponding": "Ying‐Chun Chen",
+  "published": "2026-11-20"
+ },
+ "10.1002/anie.9040375": {
+  "cached": "2026-12-23",
+  "abstract": "Stereospecific trans semi-reduction of internal alkynes is a fundamental transformation that remains elusive in modern organic synthesis that demands mild conditions and functional group tolerance. Harnessing the intrinsic anti-addition of protic nucleophiles to C≡C triple bonds in homogeneous gold catalysis, a highly stereoselective anti-delivery of a proton/hydride pair is realized in the presence of a bifunctional phosphine-gold(I) catalyst, affording (E)-alkenes in good to excellent yields and under conditions that tolerate different functional groups. Aided by a likely metal-ligand cooperation, the chemistry permits an unprecedented intermolecular delivery of otherwise incompatible hydride in the presence of a cationic and acidic gold(I) catalyst. This reactivity mode opens a new avenue for studying the underexplored reductive gold catalysis.",
+  "authors": [
+   "Carlos D. Quintanilla",
+   "Ke Zhao",
+   "Xinyi Li",
+   "Ziguang Yang",
+   "Liming Zhang"
+  ],
+  "lab": "Zhang Lab · University of California, Santa Barbara",
+  "corresponding": "Liming Zhang",
+  "published": "2026-11-14"
+ },
+ "10.1021/acs.orglett.6c05168": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/acs.joc.6c02723": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/acscatal.6c07829": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/acs.jmedchem.6c02921": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/jacs.6c22946": {
+  "cached": "2026-12-23"
+ },
+ "10.1021/jacs.6c19286": {
+  "cached": "2026-12-23",
+  "abstract": "Selenium contamination in water is of environmental and biological concern due to its toxicity to plants, animals, and humans. However, removal is challenging due to the low concentrations of Se(IV) and Se(VI) oxyanions relative to other solutes. Ion-exchange and chelating resins are potential treatment options but suffer from low capacities, poor selectivity, and slow kinetics. To address these shortcomings, PAF-1, a porous aromatic framework, was postsynthetically functionalized with dithiobutylamine (DTBA) groups capable of leveraging a synergistic combination of electrostatic and redox-active interactions to bind selenium oxyanions. The individual role of these interactions was probed by experimentally evaluating PAF-1-DTBA alongside PAFs featuring simple quaternary ammonium (PAF-1-QA) and thiol (PAF-1-SH) groups. Batch adsorption experiments revealed that electrostatic interactions lead to the rapid but nonselective adsorption of selenium, while redox activity leads to selective but slow selenium uptake. Meanwhile, PAF-1-DTBA achieved simultaneously rapid (adsorption equilibrium reached in <30 min) and selective (no decrease in selenium removal in the presence of Cl– or SO42–) uptake of Se(IV) oxyanions. Characterization of the PAFs and molecular analogues by X-ray spectroscopy revealed that while Se(VI) is adsorbed by PAF-1-DTBA and -QA via an ion-exchange mechanism, Se(IV) undergoes chemical reduction accompanied by the formation of selenosulfide moieties within PAF-1-DTBA and -SH. Reaction of Se(IV)-dosed PAF-1-DTBA with NaBH4 simultaneously desorbed the bound selenium and regenerated PAF-1-DTBA for use in subsequent adsorption cycles (43% of adsorption capacity retained after 8 cycles). The desorbed selenium can be valorized as metal selenides.",
+  "authors": [
+   "Ethan R. Pezoulas",
+   "N. Isaac Zakaria",
+   "Alexander J. Heyer",
+   "Tomasz Misiaszek",
+   "Bahareh Tajdini",
+   "Maxwell D. Mevorah",
+   "Yuto Yabuuchi",
+   "Jeong Won Kim",
+   "Hiroyasu Furukawa",
+   "Jason D. Monnell",
+   "Christopher L. Bellona",
+   "Monika Blum",
+   "Jeffrey R. Long"
+  ],
+  "lab": "Long Lab · Lawrence Berkeley National Laboratory",
+  "corresponding": "Jeffrey R. Long",
+  "published": "2026-12-22"
+ },
+ "10.1021/jacs.6c18938": {
+  "cached": "2026-12-23",
+  "abstract": "Metal-based photoCORMs (photoactivatable carbon monoxide-releasing molecules) have traditionally relied on photolabile M–CO bonds, constraining modular design to integrate additional functions within a single molecular architecture. Here we introduce a design principle in which CO generation is encoded within a photolabile carbamate rather than a metal-bound carbonyl ligand. Importantly, this redirects the conventional decarboxylative fate of carbamates, which typically yields CO2, toward visible-light-triggered CO generation. In this design, the carbamate nitrogen is bound to the photoexcitable dye, while the carbamate oxygen is coordinated to the metal center, creating a defined −N–C(═O)–O– linkage that electronically connects chromophore excitation to metal activation. As a proof of concept, we constructed a fluorogenic, CA-IX-targeted Pt(IV) complex in which a napthalimide chromophore is linked to the metal center through the carbamate CO-releasing module. Photoexcitation initiates a multioutput cascade comprising carbamate scission with CO release, water-dependent hydroxyl-radical formation, liberation of the fluorogenic CA-IX-targeting ligand, and subsequent Pt(IV)-to-Pt(II) reduction to generate oxaliplatin as established by ESI-MS and 195Pt NMR. CO formation was verified by independent gas chromatographic, spectroscopic, and intracellular measurements, while complementary analytical and mechanistic studies established ligand release, Pt speciation, and radical intermediates. The lead complex Pt2 remained resistant to ascorbate and glutathione mediated reduction in the dark, separating photoactivation from nonspecific Pt(IV) reduction. In cells, these coupled outputs were accompanied by organelle-associated oxidative perturbation and predominantly apoptotic cell death. Together, these results establish photochemical carbamate scission as a tunable strategy for coupling CO generation with complementary molecular functions, shifting metal-based photoCORM design beyond metal–carbonyl photolysis toward multioutput photoactivation.",
+  "authors": [
+   "Rakesh Halder",
+   "Shamik Chanda",
+   "Manisha Rathore",
+   "Sayar Ghosh",
+   "Joshua Stephen Kingsley",
+   "Simone Giovannuzzi",
+   "Subhendu Karmakar",
+   "Goutam Sahoo",
+   "Shilpendu Ghosh",
+   "Gendan Lal",
+   "Aniruddha Das",
+   "Claudiu Trandafir Supuran",
+   "Rajdeep Guha",
+   "Rahul Das",
+   "Sandeep Singh",
+   "Sangita Sen",
+   "Arindam Mukherjee"
+  ],
+  "lab": "Mukherjee Lab · Indian Institute of Science Education and Research Kolkata",
+  "corresponding": "Arindam Mukherjee",
+  "published": "2026-12-22"
+ },
+ "10.1002/anie.8665437": {
+  "cached": "2026-12-23",
+  "abstract": "Herein, we show the stereoselective conversion of alkenes into enones and enals. Alkenyl thianthrenium salts are used as a readily accessible pool of stereodefined alkenyl electrophiles that can be engaged in two types of carbonylative Pd-catalyzed three-component coupling reactions. Using alkyl zinc species generated in situ from alkyl iodides, enones can be accessed via a carbonylative Negishi coupling. In the presence of triethylsilane, enals can be generated via reductive carbonylation.",
+  "authors": [
+   "Sven Müller",
+   "Connor Schulz",
+   "Tobias Ritter"
+  ],
+  "lab": "Ritter Lab · Max-Planck-Institut für Kohlenforschung",
+  "corresponding": "Tobias Ritter",
+  "published": "2026-11-16"
+ },
+ "10.1002/anie.6515850": {
+  "cached": "2026-12-23",
+  "abstract": "Head-to-tail macrocyclization of peptides is typically performed through stepwise workflows that separate resin cleavage, isolation of linear intermediates, and subsequent cyclization, largely due to incompatible activation requirements for each transformation. Here we report a phosphonium-mediated relay that unifies these steps within a single activation node. In this design, an electrophile-activated phosphonium species promotes cleavage from standard 2-chlorotrityl chloride (2-CTC) resin and is proposed to enable in situ formation of a C-terminally activated intermediate for intramolecular amidation. The strategy directly couples cleavage to cyclization on standard peptide supports without auxiliary linkers, intermediate purification, or high-dilution cyclization conditions. The method is compatible with diverse peptide sequccnces and functional handles and can be integrated into a closed-loop automated workflow for end-to-end synthesis, with advantages for hydrophobic substrates by avoiding isolation of poorly soluble linear intermediates such as Vespid chemotactic peptide 5f. Process-level benchmarking against side-chain anchoring further demonstrated favorable process metrics and gram-scale scalability. This work establishes a linker-free cleavage-to-cyclization strategy and provides a practical framework for integrated and automation-compatible cyclic peptide synthesis.",
+  "authors": [
+   "Xin He",
+   "Xing‐xing Yang",
+   "Pei Xie",
+   "Zhu‐yuan Liu",
+   "Chengxi Li"
+  ],
+  "lab": "Li Lab · Zhejiang University",
+  "corresponding": "Chengxi Li",
+  "published": "2026-11-15"
+ },
+ "10.1002/anie.9063097": {
+  "cached": "2026-12-23",
+  "abstract": "Cyclobutane motifs are widely present in natural products, and [2+2] cycloaddition provides a facile route for synthesizing four-membered rings. However, controlling the regio- and stereo-selectivity of cycloaddition remains a great challenge. In topo-photochemical reaction, the prearrangement of the reactant molecules can place the atoms at specific positions in the products. In this work, irradiation-wavelength-controlled, stepwise photo-induced topo-[2+2] cycloaddition of indolylphenylpropenone derivatives was achieved in crystals. Under blue light, one kind of monocyclobutane was produced via the cycloaddition of the vinyl groups; for (E)-1-(5-bromo-1H-indol-1-yl)-3-(3,5-difluorophenyl)prop-2-en-1-one (PEOBr5F35), this process proceeded via a single-crystal-to-single-crystal transformation. Upon subsequent irradiation with 365 nm light, the monocyclobutane product underwent a second-step [2+2] cycloaddition between C = C bonds on five-membered heterocyclic ring in indole, converting into a bicyclobutane product. Such catalyst-free dearomatization of indole via [2+2] cycloaddition provide a facile and green strategy for constructing cyclobutane-fused heterocyclic architectures. Driven by [2+2] cycloaddition, the molecular crystals exhibited obvious macroscopic mechanical motion.",
+  "authors": [
+   "Chao Chen",
+   "Xiqiao Yang",
+   "Jingbo Sun",
+   "C. Y. Liu",
+   "Jiangbin Zhong",
+   "Kaiqi Ye",
+   "Ran Lu"
+  ],
+  "lab": "Lu Lab · Jilin University",
+  "corresponding": "Ran Lu",
+  "published": "2026-11-16"
  }
 }
