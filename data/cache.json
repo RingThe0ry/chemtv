@@ -4218,5 +4218,159 @@
   "lab": "Lu Lab · Jilin University",
   "corresponding": "Ran Lu",
   "published": "2026-11-16"
+ },
+ "10.1021/acs.orglett.6c05144": {
+  "cached": "2026-12-24",
+  "abstract": "The cross-coupling of alkyl fragments with aryl halides is a powerful tool for constructing carbon–carbon (C–C) bonds, and using alcohols or alcohol-derived reagents as radical precursors is appealing yet challenging. Herein, we report an efficient light-promoted nickel-catalyzed radical cross-coupling of alcohol-derived O-alkylisoureas with aryl bromides, driven by direct light excitation or an inexpensive diaryl ketone photocatalyst. Primary and secondary alcohol-derived substrates are transformed into products in moderate to good yields, with excellent enantioselectivity retained for chiral substrates. Mechanistic studies suggest that in situ formation of an alkyl halide intermediate, via nucleophilic substitution of the O-alkylisourea with the nickel catalyst, is the key step for radical generation.",
+  "authors": [
+   "Weikang Xiong",
+   "Juan Zhao",
+   "Xiumei Xu",
+   "Yuanfa Luo",
+   "Yajun Sun",
+   "Tengfei Kang",
+   "Dong Qian Xue"
+  ],
+  "lab": "Xue Lab · Shaanxi Normal University",
+  "corresponding": "Dong Qian Xue",
+  "published": "2026-12-23"
+ },
+ "10.1021/acscatal.6c07435": {
+  "cached": "2026-12-24",
+  "abstract": "Aliphatic nitriles are widely encountered functional groups in organic chemistry, yet their potential as reactive handles in cross-coupling chemistry remains largely unrealized. Herein, we report the nickel-catalyzed decyanative aminomethylation of propargylic esters using α-aminonitriles as bench-stable aminomethyl fragment sources, enabled by a captodative activation strategy in which synergistic electronic stabilization renders the C–CN bond susceptible to inner-sphere metal-mediated cleavage. The reaction proceeds at ambient temperature and tolerates a range of functional groups, including natural product-derived substrates. Mechanistic investigations combining UV–vis spectroscopy, EPR, and HRMS provide evidence for Ni(I) species formed upon interaction of the catalyst with either coupling partner, while radical trapping supports the involvement of carbon-centered radicals. These findings establish α-aminonitriles as practical aminomethyl fragment donors and demonstrate how their C(sp3)–CN bonds can be harnessed for fragment transfer in nickel-catalyzed cross-coupling.",
+  "authors": [
+   "Guan-Ting Chen",
+   "Wei-Jin Xie",
+   "Pin-Hsiang Kuan",
+   "Shu-Jing Zhuang",
+   "Yei‐Chen Lai",
+   "Shao‐Chi Lee"
+  ],
+  "lab": "Lee Lab · National Chung Hsing University",
+  "corresponding": "Shao‐Chi Lee",
+  "published": "2026-12-23"
+ },
+ "10.1021/jacs.6c21293": {
+  "cached": "2026-12-24",
+  "abstract": "Molecular oxygen is an attractive oxidant, yet its direct cycloaddition with unactivated C═C bonds is severely hindered by the electronic spin constraint of triplet O2. Here, we demonstrate that a high-voltage electrospray environment efficiently activates molecular oxygen to the radical anion superoxide (O2•-), enabling an unprecedented oxygenative formal [2 + 2] cycloaddition with unsaturated lipids that proceeds through a stepwise radical pathway rather than a concerted pericyclic reaction, affording four-membered 1,2-dioxetane products under mild conditions. The resulting ionized dioxetanes exhibit characteristic tandem mass spectrometric fragmentation distinct from that of conventional 1O2-derived hydroperoxides, providing diagnostic fragment ions for precise C═C positional mapping. Mechanistic investigations─incorporating atmosphere-, voltage-, solvent-, and flow-rate-dependent assays, direct O2•- detection, radical trapping and quenching experiments, 18O2 isotopic labeling, and ion-mobility mass spectrometry─collectively confirm the central role of O2•- in the productive pathway. Specifically, TEMPO trapping captures a key carbon-centered radical intermediate, while density functional theory (DFT) calculations validate a stepwise radical addition–single-electron oxidation–cyclization mechanism. Furthermore, DFT reveals that an oriented external electric field substantially lowers the free-energy barrier of the rate-limiting O2•- addition step. This reaction broadly applies to mono- and polyunsaturated fatty acids as well as intact phospholipids, enabling both the distinct differentiation and relative quantification of lipid C═C positional isomers. Overall, these findings unveil an underexplored avenue of superoxide–alkene reactivity and establish a bridge between electric-field-driven dioxetane formation and structurally informative lipidomics.",
+  "authors": [
+   "Shiqi Wei",
+   "Liwen Liang",
+   "Yao Qian",
+   "Qirui Yu",
+   "Shuai Li",
+   "Xiaoxiao Ma"
+  ],
+  "lab": "Ma Lab · Tsinghua University",
+  "corresponding": "Xiaoxiao Ma",
+  "published": "2026-12-23"
+ },
+ "10.1021/jacs.6c22461": {
+  "cached": "2026-12-24",
+  "abstract": "Axially chiral allenes, which are ubiquitous as stereodynamic motifs in bioactive molecules, asymmetric synthesis, and advanced materials, have been the focus of intense investigation for decades. In stark contrast, chiral N-allenamides, their nitrogen-bearing analogues, remain largely unexplored. This discrepancy is primarily due to their synthetic inaccessibility and the scarcity of catalytic asymmetric methodologies that facilitate the stereocontrolled construction of these conformationally rigid structures. Herein, we describe a catalytic strategy that enables the enantioselective synthesis of N-allenamides via asymmetric 1,4-hydroamination of designed 1,3-enyn-2-amides using a Pd/TY-Phos system. Moreover, this approach achieves high enantioselectivity (up to 99% ee) while accommodating structurally diverse amines and 1,3-enyn-2-amide substrates under mild conditions. Deuterium-labeling studies and DFT calculations identify concerted outer-sphere protonation as the rate- and enantioselectivity-determining step. Initial biological activity screening of chiral N-allenamides revealed that most of the tested compounds inhibited LPS-induced NO expression. Notably, this protocol features complete atom economy, bypasses the need for prefunctionalized substrates, and provides rapid access to stereochemically defined N-allenamides, thereby unveiling their untapped potential as chiral synthons in drug discovery.",
+  "authors": [
+   "Linghui Meng",
+   "Shiwan Sun",
+   "Rui Xu",
+   "Ruiqiang Lu",
+   "Jusong Yang",
+   "Liuzhou Gao",
+   "Junliang Zhang",
+   "Yidong Wang"
+  ],
+  "lab": "Wang Lab · Yangzhou University",
+  "corresponding": "Yidong Wang",
+  "published": "2026-12-23"
+ },
+ "10.1021/acs.jmedchem.6c03187": {
+  "cached": "2026-12-24"
+ },
+ "10.1021/acs.joc.6c02221": {
+  "cached": "2026-12-24"
+ },
+ "10.1021/acs.orglett.6c05063": {
+  "cached": "2026-12-24",
+  "abstract": "An efficient and straightforward method for the iodotrifluoromethylation of indole derivatives is disclosed in a chemo- and regioselective manner, where copper nitrate is employed as a crucial promoter. The given method features mild conditions, a broad substrate scope, and good functional group tolerance. Various synthetic transformations illustrate that the obtained products are versatile building blocks in organic synthesis. The proposed pathway could account for the unique role of copper nitrate.",
+  "authors": [
+   "Weiwei Dai",
+   "Sensen Cui",
+   "Mingchun Gao",
+   "Bin Xu"
+  ],
+  "lab": "Xu Lab · Shanghai University",
+  "corresponding": "Bin Xu",
+  "published": "2026-12-23"
+ },
+ "10.1021/acscatal.6c07881": {
+  "cached": "2026-12-24"
+ },
+ "10.1021/jacs.6c18670": {
+  "cached": "2026-12-24",
+  "abstract": "Fluorinated arenes are critically important motifs in drug discovery, often exhibiting superior bioactivity compared to their nonfluorinated counterparts. While advances in fluorination methods have improved access to monofluoroarenes, the synthesis of di- and trifluoroarenes remains challenging. Here, we present a powerful method for access to partially fluorinated arenes via consecutive hydrodefluorination of perfluoroarenes, executed in one “pot.” This method utilizes hydridosilicates as the reducing species, which are formed in situ by the combination of phenylsilane and cesium carbonate in dimethyl sulfoxide. These conditions avoid precious metal catalysts and exotic reagents, exhibiting exceptional regioselectivity and control over the degree of defluorination. Through a detailed mechanistic study, we found that hydridosilicates can perform hydrodefluorination by two distinct mechanisms, one thermal and one photochemical. These mechanisms are complementary in substrate scope─together, they enable a method with notable generality.",
+  "authors": [
+   "Yanxian Tan",
+   "Howard Toh",
+   "Chieh-Yu Chang",
+   "Xiaogang Liu",
+   "Phillip S. Grant"
+  ],
+  "lab": "Grant Lab · Nanyang Technological University",
+  "corresponding": "Phillip S. Grant",
+  "published": "2026-12-23"
+ },
+ "10.1002/anie.2251863": {
+  "cached": "2026-12-24",
+  "abstract": "Hexamethylphosphoric acid triamide (HMPA) may cause cancer and genetic defects-a knowledge, which exists for decades. This has led to a ban on this dangerous compound in applications in the pharmaceutical and chemical industries. Although several academic groups have also systematically avoided the use of HMPA, many research groups still employ this additive on a large scale and often without any warning about its hazards. We summarize applications of the alternative tripyrrolidinylphosphoric acid triamide (TPPA), which is even more Lewis basic and polar. TPPA was successfully employed as a ligand in samarium diiodide-mediated reactions, although here its bulkiness may be problematic in certain cases. As an additive in reactions involving organolithium or related organometallic compounds, TPPA often served as an excellent Lewis base, thereby increasing the reactivity of the carbanionic species and strongly influencing its (regio)selectivity. With this type of reagent, TPPA should be able to substitute HMPA in almost all cases. Recently, it was found that TPPA is a very effective additive in electrochemical transformations, such as Birch-type reactions or other reductive processes. The aim of this review is to motivate researchers to examine TPPA regularly as an aprotic polar additive or solvent and to use HMPA only if all alternatives fail.",
+  "authors": [
+   "Reinhold Zimmer",
+   "Hans‐Ulrich Reißig"
+  ],
+  "lab": "Reißig Lab · Freie Universität Berlin",
+  "corresponding": "Hans‐Ulrich Reißig",
+  "published": "2026-12-22"
+ },
+ "10.1021/acs.joc.6c02467": {
+  "cached": "2026-12-24"
+ },
+ "10.1021/acs.jmedchem.6c02550": {
+  "cached": "2026-12-24",
+  "abstract": "Heterobifunctional proteolysis targeting chimeras (PROTACs) represent a compelling modality in targeted protein degradation, yet their discovery remains substantially more complex than for small-molecule drugs. Multistep synthesis and the absence of scalable approaches for generating and prioritizing degrader libraries have historically limited throughput. Here, using BRD4 as a model protein of interest (POI), we combined virtual screening and fragment-based ligand identification with crystallography to define exit vectors for linker attachment. Enumeration of BRD4 ligands with pre-formed CRBN ligand−linker conjugates generated a synthetically accessible library of 1742 degraders. Computational triage selected 184 candidates, synthesized by parallel chemistry in approximately two weeks (73.4% success rate). The lead degrader EN300-46790760 showed sub-μM cellular BRD4 degradation (DC50 = 775 nM). We additionally report the first crystal structure of a phenyl dihydrouracil-based CRBN warhead. This platform compresses hit identification to approximately 20 weeks and is adaptable to other POI-E3 ligase combinations.",
+  "authors": [
+   "V. O. Stadnichenko",
+   "Diana O. Alieksieieva",
+   "Mykola V. Protopopov",
+   "Olha Semenenko",
+   "Anna Kapeliukha",
+   "Serhii Hlotov",
+   "Maryna Vasylchuk",
+   "Ilona Saraieva",
+   "Anna Beshtynarska",
+   "Viktoriia Kosach",
+   "Yelyzaveta Yeremenko",
+   "Oleksandr Nedialko",
+   "Yevhenii V. Hrynyshyn",
+   "Denys Pavlenko",
+   "Sergiy A. Starosyla",
+   "Aleksandr V. Golovchenko",
+   "Oleh Shyshlyk",
+   "Anastasiia Prymachenko",
+   "Janis A. Müller",
+   "Serghei Glinca",
+   "Dmytro S. Radchenko",
+   "Petro O. Borysko",
+   "Olga O. Tarkhanova"
+  ],
+  "lab": "Tarkhanova Lab",
+  "corresponding": "Olga O. Tarkhanova",
+  "published": "2026-12-23"
+ },
+ "10.1021/acs.jmedchem.6c03938": {
+  "cached": "2026-12-24",
+  "authors": [
+   "Lori Ferrins"
+  ],
+  "lab": "Ferrins Lab · Northeastern University",
+  "corresponding": "Lori Ferrins",
+  "published": "2026-12-23"
  }
 }

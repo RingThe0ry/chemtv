@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:39:42+00:00",
+ "generated_at": "2026-12-24T17:18:21+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "doi": "10.1021/acs.orglett.6c05115",
-   "title": "Copper-Catalyzed C(sp2)–C(sp3) Suzuki Couplings of N -Heterocyclic Halides via Sequential Borylation: Revealing Borate Stabilization",
+   "title": "Copper-Catalyzed C(sp 2 )–C(sp 3 ) Suzuki Couplings of N -Heterocyclic Halides via Sequential Borylation: Revealing Borate Stabilization",
    "journal": "Org. Lett.",
    "abbrev": "Org. Lett.",
    "published": "2026-12-23",
@@ -42,8 +42,8 @@
     "Weilong Xie"
    ],
    "lab": "",
-   "abstract": "Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and materials, C(sp2)–C(sp3) Suzuki–Miyaura couplings of these motifs remain underdeveloped. Herein, we report a one-pot, copper-catalyzed sequential borylation/Suzuki coupling of readily available organohalides. Crucially, the in situ-generated tBuOBpin byproduct acts as a borate stabilizer that prolongs the lifetime of labile sp3-N-heterocyclic halides, enabling efficient cross-coupling. This protocol accommodates diverse sp3 and sp2 N-heterocycles, including piperidines, pyrrolidines, azetidines, pyridines, and pyrimidines. Overall, this study uncovers a stabilizing role of borates that will advance coupling methodologies for challenging N-heterocycles.",
-   "image": null,
+   "abstract": "Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and materials, C(sp 2 )–C(sp 3 ) Suzuki–Miyaura couplings of these motifs remain underdeveloped. Herein, we report a one-pot, copper-catalyzed sequential borylation/Suzuki coupling of readily available organohalides. Crucially, the in situ-generated t BuOBpin byproduct acts as a borate stabilizer that prolongs the lifetime of labile sp 3 - N -heterocyclic halides, enabling efficient cross-coupling. This protocol accommodates diverse sp 3 and sp 2 N -heterocycles, including piperidines, pyrrolidines, azetidines, pyridines, and pyrimidines. Overall, this study uncovers a stabilizing role of borates that will advance coupling methodologies for challenging N -heterocycles",
+   "image": "img/10-1021-acs-orglett-6c05115.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
@@ -257,33 +257,6 @@
    "url": "https://doi.org/10.1021/acs.orglett.6c04834"
   },
   {
-   "doi": "10.1038/s41557-026-02305-4",
-   "title": "Desymmetrization of N -heterocycles enabled by N -oxoammoniums",
-   "journal": "Nature Chemistry",
-   "abbrev": "Nat. Chem.",
-   "published": "2026-12-16",
-   "authors": [
-    "Nicolas G.-Simonian",
-    "Géraldine Masson"
-   ],
-   "lab": "",
-   "abstract": "Chiral N-heterocyles are key structural motifs in many drugs and bioactive compounds. Now, readily available meso or prochiral N-heterocycles can be transformed at scale into enantioenriched lactams through oxoammonium-catalysed oxidative desymmetrization, providing a useful route to valuable pharmaceutical building blocks",
-   "image": null,
-   "image_remote": "https://static-content.springer.com/image/art%3A10.1038%2Fs41557-026-02305-4/MediaObjects/41557_2026_2305_Fig1_HTML.png",
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3",
-    "Late-stage functionalization"
-   ],
-   "score": 75,
-   "why": "Scalable desymmetrization of meso N-heterocycles to chiral lactams, useful saturated building blocks.",
-   "highlights": [
-    "oxoammonium-catalysed oxidative desymmetrization",
-    "valuable pharmaceutical building blocks"
-   ],
-   "url": "https://doi.org/10.1038/s41557-026-02305-4"
-  },
-  {
    "doi": "10.1021/acscatal.6c07170",
    "title": "Allylic C(sp3)−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow",
    "journal": "ACS Catal.",
@@ -443,39 +416,6 @@
    "url": "https://doi.org/10.1021/acs.orglett.6c05301"
   },
   {
-   "doi": "10.1021/jacs.6c23398",
-   "title": "Facile Late-Stage Carboranylation of Tertiary Amines via a Photoinduced C–N to B–N Swap",
-   "journal": "J. Am. Chem. Soc.",
-   "abbrev": "JACS",
-   "published": "2026-12-09",
-   "authors": [
-    "Shengwen Xu",
-    "Hongjian Zhang",
-    "Chong Lian",
-    "Longlong Yang",
-    "Xinrui Li",
-    "Jie Peng",
-    "Deshuang Tu",
-    "Chang-sheng Lu",
-    "Hong Yan"
-   ],
-   "lab": "Yan Lab · Nanjing University",
-   "abstract": "Tertiary amines are pervasive in drug molecules and biologically active frameworks, rendering the development of late-stage functionalization methods for this privileged structural motif of high synthetic significance. However, direct transformations that convert ubiquitous tertiary amine C–N bonds to B–N linkages remain elusive. Herein, we report a photoinduced C–N to B–N swap reaction that enables late-stage carboranylation of tertiary amines. The transformation proceeds via an electron donor–acceptor (EDA) complex formed between an acridinium photocatalyst and the nido-carborane substrate, triggering selective B–H bond activation. Coupled with photoinduced C–N bond scission, this process enables site-specific B–N bond formation with exclusive regioselectivity. Operating under mild, metal-free conditions with air as an oxidant, this protocol affords a diverse library of carborane-substituted tertiary amines in high yields. The strategy is readily applicable to drug molecules bearing tertiary amine motifs, enabling one-step construction of carborane-based drug candidates. To showcase synthetic utility, we have leveraged this methodology to construct new boron carriers for boron neutron capture therapy (BNCT) featuring aggregation-induced emission (AIE) properties. This work has established a novel reaction mode of B–H activation, providing a modular entry to boron-enriched amine scaffolds with broad potential in drug discovery and materials design.",
-   "image": "img/10-1021-jacs-6c23398.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Late-stage functionalization"
-   ],
-   "score": 70,
-   "why": "Swaps a C–N bond in tertiary amine drugs for a carborane B–N link, a new late-stage handle.",
-   "highlights": [
-    "photoinduced C–N to B–N swap reaction",
-    "late-stage carboranylation of tertiary amines"
-   ],
-   "url": "https://doi.org/10.1021/jacs.6c23398"
-  },
-  {
    "doi": "10.1021/jacs.6c20920",
    "title": "Formal Methylation of Alkenes",
    "journal": "J. Am. Chem. Soc.",
@@ -580,7 +520,7 @@
     "Alexander D. Dilman"
    ],
    "lab": "Dilman Lab · N.D. Zelinsky Institute of Organic Chemistry",
-   "abstract": "A modular approach to the construction of quaternary carbon centers via the gem -difunctionalization of ketones is described. The Bargellini reaction between ketones and heteroatom nucleophiles was used to access various carboxylic acids, which were further involved in photocatalytic decarboxylative radical coupling with alkenes, disulfides, and thiols. In the reaction, azoles, anilines, phenols, and thiophenols were successfully used",
+   "abstract": "A modular approach to the construction of quaternary carbon centers via the gem-difunctionalization of ketones is described. The Bargellini reaction between ketones and heteroatom nucleophiles was used to access various carboxylic acids, which were further involved in photocatalytic decarboxylative radical coupling with alkenes, disulfides, and thiols. In the reaction, azoles, anilines, phenols, and thiophenols were successfully used.",
    "image": "img/10-1021-acs-orglett-6c05138.png",
    "image_remote": null,
    "image_rss": [],
@@ -662,7 +602,7 @@
    "title": "Mechanoactivated Commodity and Scrap Aluminum Promotes Ni-Catalyzed C−N Coupling Reactions",
    "journal": "ACS Catal.",
    "abbrev": "ACS Catal.",
-   "published": "2026-12-21",
+   "published": "2026-12-22",
    "authors": [
     "Thomas J. Hasiweder",
     "Ekaterina V. Kantemirova",
@@ -672,7 +612,7 @@
     "Julia R. Khusnutdinova"
    ],
    "lab": "",
-   "abstract": "Historically, elemental aluminum is difficult to engage in chemical reactions due to its relatively inert oxide layer coating the metal. Herein, we report a simple protocol for the successful mechanochemical activation of aluminum foil to facilitate C–N cross couplings with nickel salts. In addition, we proved the feasibility of using aluminum scrap and composite materials, such as cans, drip pans, and drink boxes, directly without decoating or other pretreatments. Mechanistic studies did not provide any indications for the formation of organoaluminum compounds under these conditions. Therefore, we propose mechanochemical grinding to destroy the aluminum oxide layer, exposing pristine metal, which functions as reductant to enable the formation of low-oxidation-state Ni as an active catalyst. Apart from the direct utility of our protocol for chemical reactions, it opens the door to aluminum scrap secondary utilization pathways, omitting previously deemed necessary steps and thereby contributing to greener chemical production",
+   "abstract": "Historically, elemental aluminum is difficult to engage in chemical reactions due to its relatively inert oxide layer coating the metal. Herein, we report a simple protocol for the successful mechanochemical activation of aluminum foil to facilitate C–N cross couplings with nickel salts. In addition, we proved the feasibility of using aluminum scrap and composite materials, such as cans, drip pans, and drink boxes, directly without decoating or other pretreatments. Mechanistic studies did not provide any indications for the formation of organoaluminum compounds under these conditions. Therefore, we propose mechanochemical grinding to destroy the aluminum oxide layer, exposing pristine metal, which functions as reductant to enable the formation of low-oxidation-state Ni as an active catalyst. Apart from the direct utility of our protocol for chemical reactions, it opens the door to aluminum scrap secondary utilization pathways, omitting previously deemed necessary steps and thereby contributing to greener chemical production.",
    "image": "img/10-1021-acscatal-6c03201.png",
    "image_remote": null,
    "image_rss": [],
@@ -896,35 +836,96 @@
    "url": "https://doi.org/10.1021/acs.orglett.6c04825"
   },
   {
-   "doi": "10.1021/acscatal.6c08469",
-   "title": "Stereoselective Dearomative [2π + 2σ] Cycloadditions of Indoles Enabled by Triplet-State Iminium Ion Reactivity",
-   "journal": "ACS Catal.",
-   "abbrev": "ACS Catal.",
-   "published": "2026-12-09",
+   "doi": "10.1021/acs.orglett.6c05002",
+   "title": "Synthesis of SCF2Br-Substituted (Hetero)arenes via an Interrupted Pummerer Reaction",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-22",
    "authors": [
-    "Vasco Corti",
-    "Raphaël Dollet",
-    "Gorka Garay",
-    "María González Marcos",
-    "Serafino Mastroianni",
-    "Marco Bortolus",
-    "Luca Dell’Amico"
+    "Shengting Xu",
+    "Hao Wang",
+    "Mengyu Liu",
+    "Qiansong Xu",
+    "Jian Xu",
+    "Yongjie Wang",
+    "Ruhong Peng",
+    "Hai-Chao Xu",
+    "Bo Liu",
+    "Hong Yan",
+    "Fen-Er Chen"
    ],
-   "lab": "Dell’Amico Lab · University of Padua",
-   "abstract": "We report an organocatalytic enantioselective [2π + 2σ] cycloaddition mediated by visible-light for the dearomatization of indoles. The transformation provides rapid access to complex and sp3-rich indoline-based polycycles with high levels of diastereocontrol and enantiocontrol (up to > 20:1 d.r. and 95% ee), through the triplet-state reactivity of a chiral iminium ion. Central to the development of this process was the identification of a suitable chiral primary amine organocatalyst, together with the generation and spectroscopic characterization of the corresponding triplet excited state by time-resolved electron paramagnetic resonance (EPR) spectroscopy. The methodology displays broad substrate scope (31 examples) across diverse indoles, bicyclobutanes, and exocyclic alkenes, providing efficient access to highly functionalized bicyclo[2.1.1]hexanes and valuable spirocyclic indoline architectures.",
-   "image": "img/10-1021-acscatal-6c08469.png",
+   "lab": "",
+   "abstract": "Herein, we report 1-(((bromodifluoromethyl)sulfinyl)methyl)-2-chlorobenzene (3c) as a new bromodifluoromethylthiolating reagent that enables the synthesis of SCF2Br-substituted (hetero)arenes via an interrupted Pummerer reaction. This method shows good functional group tolerance and enables the late-stage functionalization of pharmaceutically relevant molecules.",
+   "image": "img/10-1021-acs-orglett-6c05002.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
-    "Bioisosteres · sp3"
+    "Late-stage functionalization"
    ],
-   "score": 55,
-   "why": "Photochemical dearomative [2π+2σ] cycloaddition of indoles gives sp3-rich polycycles enantioselectively.",
+   "score": 52,
+   "why": "New reagent installs SCF2Br on (hetero)arenes, including late-stage drug examples.",
    "highlights": [
-    "enantioselective [2π + 2σ] cycloaddition",
-    "sp3-rich indoline-based polycycles"
+    "new bromodifluoromethylthiolating reagent",
+    "late-stage functionalization of pharmaceutically relevant molecules"
    ],
-   "url": "https://doi.org/10.1021/acscatal.6c08469"
+   "url": "https://doi.org/10.1021/acs.orglett.6c05002"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04971",
+   "title": "Visible-Light-Induced Bromine Radical-Mediated Reductive Coupling of Hydrocarbons with Imines and (Hetero)aryl Nitriles",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-11",
+   "authors": [
+    "Yu Liu",
+    "Ai-Ling Lu",
+    "Ying Han",
+    "Chao‐Guo Yan",
+    "Tao Ju"
+   ],
+   "lab": "Ju Lab · Yangzhou University",
+   "abstract": "Herein, we report a visible-light-mediated radical cross-coupling strategy for the efficient synthesis of sterically hindered α-tertiary secondary amines through the direct functionalization of native C(sp3)–H bonds with ketimines, which provides an efficient method for the synthesis of polysubstituted 4,5-dihydrooxazoles. In this transformation, a catalytic amount of bromide serves as both a hydrogen-atom transfer (HAT) reagent and an electron donor, enabling C(sp3)–H bond activation and the single-electron reduction of ketimines. The reaction proceeds without the addition of an external base and features mild reaction conditions, operational simplicity, and 100% atom economy. Notably, heteroaryl nitrile substrates exhibited excellent compatibility under the reaction conditions, providing strong mechanistic evidence in support of the proposed radical cross-coupling pathway.",
+   "image": "img/10-1021-acs-orglett-6c04971.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 52,
+   "why": "HAT coupling of C–H bonds with ketimines gives hindered α-tertiary amines under base-free conditions.",
+   "highlights": [
+    "sterically hindered α-tertiary secondary amines",
+    "direct functionalization of native C(sp3)–H bonds with ketimines"
+   ],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04971"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04904",
+   "title": "Metal-Free Direct Amination of para -Quinone Methides or Phenols into para -Aminophenols or Anilines",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-19",
+   "authors": [
+    "Qiurou Yu",
+    "Yuxi Wang",
+    "Jiaping Feng",
+    "Weiyin Yi"
+   ],
+   "lab": "Yi Lab · Shanghai Institute of Technology",
+   "abstract": "A para-aminophenol or aniline unit exhibits tremendous potential in pharmaceuticals and materials. Currently, two novel strategies for the efficient construction of para-aminophenols or anilines from the reaction of para-quinone methides or various phenols with arylsulfonyl hydroxylamine have been developed, in which both approaches proceeded smoothly without the need for an electrochemical strategy, special reagents, or metal catalysts. The investigation of substrate scope fully demonstrated that, to some extent, two paths to construct para-aminophenols, especially sterically hindered para-aminophenols, had a high degree of complementarity. The methods feature broad substrate scope, readily available starting materials, mild conditions, short reaction time, high efficacy, operational simplicity, perfect regional selectivity. Mechanistic studies revealed that Path 1 proceeded via an ionic pathway, and the migration ability of group around an aza-Hock rearrangement as the key step to access para-aminophenols or anilines might depend mainly on the intrinsic properties of the migrated groups and was independent of which group it belonged to.",
+   "image": "img/10-1021-acs-orglett-6c04904.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 50,
+   "why": "Metal-free amination turns phenols into para-aminophenols or anilines without special reagents.",
+   "highlights": [
+    "arylsulfonyl hydroxylamine",
+    "without the need for an electrochemical strategy, special reagents, or metal catalysts"
+   ],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04904"
   }
  ]
 }
