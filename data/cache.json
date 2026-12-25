@@ -4372,5 +4372,114 @@
   "lab": "Ferrins Lab · Northeastern University",
   "corresponding": "Lori Ferrins",
   "published": "2026-12-23"
+ },
+ "10.1002/anie.4847684": {
+  "cached": "2026-12-25",
+  "abstract": "Asymmetric allylic substitution (AAS) is a fundamental strategy for chiral molecule construction. Yet catalytic AAS of non-activated tertiary allylic electrophiles remains a formidable challenge, as the severe steric congestion of these substrates impedes simultaneous control of enantio- and regioselectivity. In this study, we disclose a rhodium-catalyzed γ-selective asymmetric allylic arylation of tertiary allylic alcohols (vinylcycloalkanols) with arylboroxines, representing a new solution to this long-standing challenge. Central to this advance is a cooperative catalytic system composed of [Rh(chiral diene)OAc]2 and CsOAc, which enables Suzuki-Miyaura allylation using a free hydroxy group as the leaving group. The resulting exceptional γ-regioselectivity enables the efficient synthesis of structurally diverse axially chiral alkylidenecycloalkanes across four-, six-membered and fused ring systems, simultaneously overcoming the strain-driven instability of small rings and the challenging stereocontrol of larger-ring systems bearing tertiary or all-carbon quaternary stereocenters.",
+  "authors": [
+   "Xufei Yan",
+   "Youshan An",
+   "Xiaoqin Ning",
+   "Chao Sun",
+   "Tonglin Zhao",
+   "Xiao Tan",
+   "Jialin Ming",
+   "Ying Xia"
+  ],
+  "lab": "Xia Lab · Sichuan University",
+  "corresponding": "Ying Xia",
+  "published": "2026-12-23"
+ },
+ "10.1021/acscatal.6c09099": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/acs.jmedchem.6c03042": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/acs.orglett.6c04991": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/acs.joc.6c02067": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/acs.jmedchem.6c02479": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/jacs.6c25011": {
+  "cached": "2026-12-25"
+ },
+ "10.1002/anie.5250407": {
+  "cached": "2026-12-25",
+  "abstract": "Oncogenic KRAS is among the most critical drivers across cancers, yet persistent acquisition of resistance mutants undermines clinical responses. Recent drug discovery efforts have yielded both classical binary inhibitors and proximity-inducing molecular-glue inhibitors that form effector-mediated ternary complexes. Herein, using eight diverse KRAS inhibitors we demonstrate that molecular-glue inhibitors exhibit distinct resistance profiles from those of classical inhibitors using a base editor mutational scanning platform. Leveraging the platform's scalability, we deploy four quantitative metrics highlighting differences in resistance profiles. First, Spearman correlation and principal component analysis (PCA) revealed resistant populations correlated within but not across inhibitor classes. Second, hotspot mutational frequencies differed between classes, including several out-of-pocket mutants. Third, matrixed cell viability assays showed that molecular glues killed populations resistant to classical inhibitors, while the reverse was not observed. Instead, classical inhibitors exhibited broad cross-resistance despite occupying distinct binding pocket conformations. Finally, target engagement and downstream signaling studies confirmed that hotspot mutations drive resistance by disrupting inhibitor binding and restoring MAPK signaling. Overall, this work highlights the distinct resistance mechanisms of classical and molecular-glue KRAS inhibitors. Beyond KRAS, we envision that the mutational scanning platform and its quantitative metrics will propel the rapid development of inhibitors with diverse resistance mechanisms.",
+  "authors": [
+   "Karishma Kailass",
+   "Manuel L. Merz",
+   "Rajaiah Pergu",
+   "Kien Trân",
+   "Kritika Gupta",
+   "Zachary C. Severance",
+   "Sameek Singh",
+   "Ajith Kumar",
+   "Isaac Tucker",
+   "Vedagopuram Sreekanth",
+   "Benjamin K. Law",
+   "Gideon Rosenblatt",
+   "Rohil Dhaliwal",
+   "Giovanni Traverso",
+   "Amit Choudhary"
+  ],
+  "lab": "Choudhary Lab · Broad Institute",
+  "corresponding": "Amit Choudhary",
+  "published": "2026-12-23"
+ },
+ "10.1002/anie-26-23429": {
+  "cached": "2026-12-25",
+  "abstract": "The precise, selectivity-controlled difunctionalization of alkenes is attractive yet challenging. Herein, we report the selective chloro-difluoromethylation of alkenes via a photoelectrochemical iron/cobalt dual catalytic platform. The reaction employs inexpensive difluoroacetic acid as the precursor of difluoromethyl radicals, while magnesium chloride serves as both the chlorine source and supporting electrolyte. This method exhibits a broad substrate scope and excellent functional-group tolerance, and can also be applied to late-stage modification of pharmaceutical molecules. Notably, mechanistic experiments indicate that the electro/Co-induced radical ligand transfer (RLT) strategy enables precise kinetic control over the radical process, and a constant-voltage-driven electrolysis overcomes oxidation potential differences between iron and cobalt .",
+  "authors": [
+   "Ning Li",
+   "Yong‐Lin Xia",
+   "Jun‐jie Liu",
+   "Mei‐Jia Cheng",
+   "Yu‐Xi Wu",
+   "Li Zeng",
+   "Zhi‐Bing Dong",
+   "Zhipeng Guan"
+  ],
+  "lab": "Guan Lab · Wuhan Institute of Technology",
+  "corresponding": "Zhipeng Guan",
+  "published": "2026-12-23"
+ },
+ "10.1021/acs.orglett.6c05100": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/acs.orglett.6c05131": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/jacs.6c21640": {
+  "cached": "2026-12-25"
+ },
+ "10.1002/anie-26-24189": {
+  "cached": "2026-12-25",
+  "abstract": "Acetylene is a readily available, million-ton-scale C2 feedstock. Despite its Reppe-era prominence, its modern synthetic chemistry is still dominated by monofunctionalization and cyclization rather than the difunctionalization chemistry established for substituted alkynes. Recent years have witnessed the emergence of catalytic 1,2-difunctionalization, yet the one-pot cascade that sequentially engages both π-bonds to forge two C─C bonds, a formal double hydrocarbofunctionalization, remains scarce. Here we report the traceless bridging of aldehydes and formamides with a single acetylene molecule through a catalytic double hydroacylation, in which direct hydrogen-atom transfer generates acyl and carbamoyl radicals without decarbonylation or any sacrificial group. Coupling of two identical radicals assembles 1,4-diketones and 1,4-diamides in a single operation, whereas the sequential delivery of two different radicals provides unsymmetrical 1,4-dicarbonyl products with good cross-selectivity. The transformation accommodates aromatic and aliphatic aldehydes and diverse formamides, proceeds under mild conditions with 100% atom economy (100% AE), and requires no external oxidants or pre-functionalized substrates. This purely additive, modular disconnection replaces the umpolung and decarboxylative orthodoxies of 1,4-dicarbonyl synthesis and establishes acetylene as a versatile C2 bridge in value-added synthesis.",
+  "authors": [
+   "Jialin Li",
+   "Siwen Wang",
+   "Yaozu Zhu",
+   "Dong Zhu",
+   "Yiping Fan",
+   "Shifa Zhu"
+  ],
+  "lab": "Zhu Lab · Zhejiang Sci-Tech University",
+  "corresponding": "Shifa Zhu",
+  "published": "2026-12-23"
+ },
+ "10.1021/acs.orglett.6c05192": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/acs.orglett.6c04998": {
+  "cached": "2026-12-25"
+ },
+ "10.1021/acs.orglett.6c05009": {
+  "cached": "2026-12-25"
  }
 }
