@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:39:48+00:00",
+ "generated_at": "2026-12-26T16:29:05+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -79,8 +79,8 @@
    ],
    "lab": "Chang Lab · Korea Advanced Institute of Science and Technology",
    "abstract": "Achieving precise site‐selective functionalization of pyridines is highly desirable in synthetic and medicinal chemistry. Herein, we present an operationally simple iron‐catalyzed protocol for accessing C3‐amidated pyridines. The reaction harnesses an in situ‐generated Fe–acylnitrenoid that interacts with Zincke imines, which serve as temporarily dearomatized forms of pyridines. The reaction exhibits broad substrate scope across C2‐, C3‐, C4‐, or disubstituted pyridine substrates. This approach was also successfully implemented in a telescoped one‐pot procedure by directly employing pyridines. Mechanistic and computational studies revealed that a high‐spin Fe(III)–imidyl radical would be the key amidating species",
-   "image": null,
-   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/739d7c7d-ffff-4e86-8e59-9827d7fae4ec/anie75721-gra-0001-m.png",
+   "image": "img/10-1002-anie-5465706.png",
+   "image_remote": null,
    "image_rss": [],
    "topics": [
     "Cross-coupling · C–N",
@@ -209,7 +209,7 @@
     "Dong Qian Xue"
    ],
    "lab": "Xue Lab · Shaanxi Normal University",
-   "abstract": "The cross-coupling of alkyl fragments with aryl halides is a powerful tool for constructing carbon–carbon (C–C) bonds, and using alcohols or alcohol-derived reagents as radical precursors is appealing yet challenging. Herein, we report an efficient light-promoted nickel-catalyzed radical cross-coupling of alcohol-derived O -alkylisoureas with aryl bromides, driven by direct light excitation or an inexpensive diaryl ketone photocatalyst. Primary and secondary alcohol-derived substrates are transformed into products in moderate to good yields, with excellent enantioselectivity retained for chiral substrates. Mechanistic studies suggest that in situ formation of an alkyl halide intermediate, via nucleophilic substitution of the O -alkylisourea with the nickel catalyst, is the key step for radical generation",
+   "abstract": "The cross-coupling of alkyl fragments with aryl halides is a powerful tool for constructing carbon–carbon (C–C) bonds, and using alcohols or alcohol-derived reagents as radical precursors is appealing yet challenging. Herein, we report an efficient light-promoted nickel-catalyzed radical cross-coupling of alcohol-derived O-alkylisoureas with aryl bromides, driven by direct light excitation or an inexpensive diaryl ketone photocatalyst. Primary and secondary alcohol-derived substrates are transformed into products in moderate to good yields, with excellent enantioselectivity retained for chiral substrates. Mechanistic studies suggest that in situ formation of an alkyl halide intermediate, via nucleophilic substitution of the O-alkylisourea with the nickel catalyst, is the key step for radical generation.",
    "image": "img/10-1021-acs-orglett-6c05144.png",
    "image_remote": null,
    "image_rss": [],
@@ -497,8 +497,8 @@
     "Alexandre Gagnon"
    ],
    "lab": "",
-   "abstract": "Cytochromes P450 play a central role in xenobiotic and drug metabolism, making metabolic stability a key objective in medicinal chemistry. Although alkyl aryl ethers are valuable pharmacophores, their susceptibility to O-dealkylation can compromise their pharmacokinetic profiles. Here, we investigate the oxidative metabolism of cyclopropyl aryl ethers relative to their isopropyl, n-propyl, and tert-butyl analogues. Using deuterium-labeling experiments, cyclic voltammetry, and computational studies, we provide evidence supporting hydrogen atom transfer (HAT), rather than single electron transfer (SET), as the predominant mechanism of O-dealkylation. We further identify fluoromethylcyclopropyl aryl ethers as a particularly metabolically stable motif and a potential bioisostere of tert-butyl ethers. These findings clarify the metabolic behavior and mechanistic basis of alkyl aryl ether oxidation and establish a comparative framework for assessing metabolic stability within this medicinally relevant class of compounds.",
-   "image": null,
+   "abstract": "Cytochromes P450 play a central role in xenobiotic and drug metabolism, making metabolic stability a key objective in medicinal chemistry. Although alkyl aryl ethers are valuable pharmacophores, their susceptibility to O-dealkylation can compromise their pharmacokinetic profiles. Here, we investigate the oxidative metabolism of cyclopropyl aryl ethers relative to their isopropyl, n -propyl, and tert -butyl analogues. Using deuterium-labeling experiments, cyclic voltammetry, and computational studies, we provide evidence supporting hydrogen atom transfer (HAT), rather than single electron transfer (SET), as the predominant mechanism of O-dealkylation. We further identify fluoromethylcyclopropyl aryl ethers as a particularly metabolically stable motif and a potential bioisostere of tert -butyl ethers. These findings clarify the metabolic behavior and mechanistic basis of alkyl aryl ether oxidation and establish a comparative framework for assessing metabolic stability within this medicinally relevant class of compounds",
+   "image": "img/10-1021-acs-jmedchem-6c03042.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
@@ -619,8 +619,8 @@
    ],
    "lab": "Audisio Lab · Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
    "abstract": "The preparation of 13C‐ and 14C‐labeled difluoromethyl compounds remains a major challenge despite the growing importance of the CF2H group in medicinal chemistry. Here, we report a practical and sustainable solution based on carbon‐labeled sulfoximines readily prepared from primary isotopic sources. These stable reagents act as versatile C1‐transfer agents and provide access not only to difluoromethyl derivatives, but also to cyclopropanes, epoxides, and monofluoromethyl compounds. The strategy enables the efficient synthesis of valuable labeled building blocks and pharmaceutical motifs under mild conditions. By unifying multiple labeling transformations around a common precursor class, this work significantly broadens the scope of carbon‐isotope chemistry for life‐science applications",
-   "image": null,
-   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/cca13f6e-f536-42f7-86ac-95cc7a86cde2/anie75693-gra-0001-m.png",
+   "image": "img/10-1002-anie-7446308.png",
+   "image_remote": null,
    "image_rss": [],
    "topics": [
     "Late-stage functionalization"
@@ -664,7 +664,7 @@
   },
   {
    "doi": "10.1021/acscatal.6c09099",
-   "title": "Iron-Catalyzed Site-Selective C(sp2)–H Primary Amination of Electron-Deficient Arenes",
+   "title": "Iron-Catalyzed Site-Selective C(sp 2 )–H Primary Amination of Electron-Deficient Arenes",
    "journal": "ACS Catal.",
    "abbrev": "ACS Catal.",
    "published": "2026-12-25",
@@ -674,8 +674,8 @@
     "Fei Wang"
    ],
    "lab": "",
-   "abstract": "Iron-aminyl radical-mediated arene C–H primary amination exhibits extraordinary site-selectivity facilitated by substrate chelation. However, its application to electron-deficient and weakly chelating substrates is unsuccessful, resulting in diminished reactivity and selectivity, respectively. Herein, we demonstrate that the reactivity of electron-deficient arenes can be substantially increased by employing O-(dichloroacetyl)hydroxylammonium triflate as the electrophilic aminating reagent. In addition, the selectivity for weakly chelating arenes could be improved by the cooperation of two weakly chelating groups, as exemplified by malonate and diol substrates.",
-   "image": null,
+   "abstract": "Iron-aminyl radical-mediated arene C–H primary amination exhibits extraordinary site-selectivity facilitated by substrate chelation. However, its application to electron-deficient and weakly chelating substrates is unsuccessful, resulting in diminished reactivity and selectivity, respectively. Herein, we demonstrate that the reactivity of electron-deficient arenes can be substantially increased by employing O -(dichloroacetyl)hydroxylammonium triflate as the electrophilic aminating reagent. In addition, the selectivity for weakly chelating arenes could be improved by the cooperation of two weakly chelating groups, as exemplified by malonate and diol substrates",
+   "image": "img/10-1021-acscatal-6c09099.png",
    "image_remote": null,
    "image_rss": [],
    "topics": [
@@ -705,8 +705,8 @@
    ],
    "lab": "Pace Lab · University of Vienna",
    "abstract": "The judicious selection of silicon—as a Lewis acid—able to generate penta‐ and hexavalent hypercoordinated ate complexes is herein presented as a strategy to realize conceptually novel homologative arylations. Chemically stable aryl‐ equipped C1‐silanes, conveniently activated with the same biased (N‐oxide) substrate in the presence of fluoride, furnish—upon fine‐tuning of consecutive [1,2]‐transposition events—benzyl‐like nucleophilic elements which are precisely transferred at the C2‐position of azines. These benzyl synthons originate from combining an aryl residue and the homologating methylene fragment. The regioselective logic is levered on the unique capability of silicon to undergo two controllable expansive‐contractive modifications of its coordinative sphere. Compared to single rearrangements accomplished with labile C1‐donors on boron manifolds—retained in the final products (Matteson‐like)—the silicon approach directly gathers heteroatom‐free azines, thus documenting high versatility for rapid and predictable functionalization",
-   "image": null,
-   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/7cc5f58d-bd3a-4d04-85fb-4eadb013081e/anie75544-gra-0001-m.png",
+   "image": "img/10-1002-anie-4189999.png",
+   "image_remote": null,
    "image_rss": [],
    "topics": [
     "Late-stage functionalization"
@@ -880,7 +880,7 @@
     "Shao‐Chi Lee"
    ],
    "lab": "Lee Lab · National Chung Hsing University",
-   "abstract": "Aliphatic nitriles are widely encountered functional groups in organic chemistry, yet their potential as reactive handles in cross-coupling chemistry remains largely unrealized. Herein, we report the nickel-catalyzed decyanative aminomethylation of propargylic esters using α-aminonitriles as bench-stable aminomethyl fragment sources, enabled by a captodative activation strategy in which synergistic electronic stabilization renders the C–CN bond susceptible to inner-sphere metal-mediated cleavage. The reaction proceeds at ambient temperature and tolerates a range of functional groups, including natural product-derived substrates. Mechanistic investigations combining UV–vis spectroscopy, EPR, and HRMS provide evidence for Ni(I) species formed upon interaction of the catalyst with either coupling partner, while radical trapping supports the involvement of carbon-centered radicals. These findings establish α-aminonitriles as practical aminomethyl fragment donors and demonstrate how their C(sp 3 )–CN bonds can be harnessed for fragment transfer in nickel-catalyzed cross-coupling",
+   "abstract": "Aliphatic nitriles are widely encountered functional groups in organic chemistry, yet their potential as reactive handles in cross-coupling chemistry remains largely unrealized. Herein, we report the nickel-catalyzed decyanative aminomethylation of propargylic esters using α-aminonitriles as bench-stable aminomethyl fragment sources, enabled by a captodative activation strategy in which synergistic electronic stabilization renders the C–CN bond susceptible to inner-sphere metal-mediated cleavage. The reaction proceeds at ambient temperature and tolerates a range of functional groups, including natural product-derived substrates. Mechanistic investigations combining UV–vis spectroscopy, EPR, and HRMS provide evidence for Ni(I) species formed upon interaction of the catalyst with either coupling partner, while radical trapping supports the involvement of carbon-centered radicals. These findings establish α-aminonitriles as practical aminomethyl fragment donors and demonstrate how their C(sp3)–CN bonds can be harnessed for fragment transfer in nickel-catalyzed cross-coupling.",
    "image": "img/10-1021-acscatal-6c07435.png",
    "image_remote": null,
    "image_rss": [],

@@ -4481,5 +4481,90 @@
  },
  "10.1021/acs.orglett.6c05009": {
   "cached": "2026-12-25"
+ },
+ "10.1002/anie-26-25654": {
+  "cached": "2026-12-26",
+  "abstract": "(3 + 2) Cycloadditions of cyclopropanes with C═C and C═N bonds represent a straightforward approach for rapid assembly of five-membered carbo- and heterocycles. Current methods, however, rely on the presence of activating groups or redox-active substituents on the cyclopropane. In this work, we report that catalytically generated Br• can promote C─C bond cleavage of aryl cyclopropanes and facilitate annulations with C═C and C═N bonds under cooperative photoredox catalysis. In this approach, aryl cyclopropanes devoid of electronically biased substituents engage in (3 + 2) cycloaddition reactions with alkenes and imines, providing a modular synthetic route to valuable cyclopentanes and pyrrolidines. The method features broad substrate scope, excellent functional group tolerance, mild reaction conditions, and compatibility with complex coupling partners. The synthetic utility of the annulated products is demonstrated in their subsequent transformations.",
+  "authors": [
+   "Mengyu Wu",
+   "Xue‐Qiang Chu",
+   "Xueyuan Yan",
+   "Lu Liu",
+   "Shiguan Wang",
+   "Zhenjiang Zhang",
+   "Chi Zhang",
+   "Chuan Zhu",
+   "Weidong Rao",
+   "Patrick J. Walsh",
+   "Kai Guo",
+   "Genping Huang",
+   "Chao Feng"
+  ],
+  "lab": "Feng Lab · Nanjing Tech University",
+  "corresponding": "Chao Feng",
+  "published": "2026-12-24"
+ },
+ "10.1002/anie-26-25468": {
+  "cached": "2026-12-26",
+  "abstract": "Cyclopropanes are privileged structural motifs in natural products and pharmaceuticals, yet the development of streamlined, diastereoselective protocols to access multi-functionalized cyclopropanes remains a priority in synthetic chemistry. We report a [2+1] annulation between alkenylsulfonium salts and carbonyl-stabilized phosphonium ylides to assemble highly substituted cyclopropylphosphonium salts. Mechanistic studies, supported by density functional theory (DFT) calculations, reveal a unique reaction pathway involving Michael addition by phosphonium ylides to alkenylsulfonium salts, sulfonium-to-phosphonium ylide conversion via acyl migration, and nucleophilic displacement of the sulfonium moiety, allowing for the construction of polysubstituted cyclopropylphosphonium salts in a diastereoselective manner. The utility of the resulting cyclopropylphosphonium salts is further demonstrated through the one-pot synthesis of alkylidenecyclopropanes with aldehydes as well as the C-H cyclopropanation of N-heteroarenes.",
+  "authors": [
+   "Wei Jie Teo",
+   "Taku Wakabayashi",
+   "Jaslyn Jing Wen Ng",
+   "Shunsuke Chiba"
+  ],
+  "lab": "Chiba Lab · Nanyang Technological University",
+  "corresponding": "Shunsuke Chiba",
+  "published": "2026-12-24"
+ },
+ "10.1021/acs.jmedchem.6c03475": {
+  "cached": "2026-12-26",
+  "abstract": "Peptides exhibit highly promising unique properties in the research and development landscape of multiple major disease fields. However, linear peptides often suffer from inherent and intractable shortcomings in vivo, limiting their development as therapeutics. For decades, conformational constraint strategies for peptides have been continuously explored due to their potential to improve drug-like properties. In this work, we systematically summarized these strategies for the development of cyclic, stapled, and multicyclic peptides. Moreover, we demonstrated a total of 47 approved drugs and 32 representative drug candidates to give more information of the development of constrained peptides. All instances of the constrained peptides were discussed in detail by categories, based on their targets and administration routes. In addition, the design principles, advantages, and limitations of different conformational constraint strategies were discussed. Collectively, these insights may accelerate the development of constrained peptides as viable clinical therapeutics.",
+  "authors": [
+   "Dandan Yang",
+   "Ruiwei Ye",
+   "Chenyao Cai",
+   "吴昊宇",
+   "Huayong Zhao",
+   "Zhiping Zhao",
+   "Sheng Wang",
+   "Sheng Han",
+   "Yiming Lu"
+  ],
+  "lab": "Lu Lab · Shanghai University",
+  "corresponding": "Yiming Lu",
+  "published": "2026-12-25"
+ },
+ "10.1021/jacs.6c17593": {
+  "cached": "2026-12-26",
+  "abstract": "Fischer–Tropsch synthesis (FTS) is a highly significant and well-established process in heterogeneous catalysis that has been extensively studied over a century, generating a vast body of literature. Large language models (LLMs) have recently emerged as powerful tools for data extraction, offering new opportunities for a comprehensive analysis of the FTS literature. Here, we present an LLM-assisted workflow with both literature triage and data extraction to analyze more than 12,000 FTS publications over the past century. Under the supervision of human experts, LLMs effectively triaged the literature corpus and extracted several important performance metrics from the specific literature subgroups. The statistical results not only captured major research trends but also indicated intrinsic chemical principles of FTS, such as the challenge of achieving high olefin selectivity and low CO2 selectivity simultaneously. The cross-literature comparisons also suggested that Ru-based catalysts did not demonstrate an overwhelming advantage over Fe-based catalysts in space-time-yield-related data when mass normalization was used as a pragmatic and transparent basis. Literature triage played a significant role here in making the statistical trends clearer over the noise data from less-relevant studies. This work highlights the potential of LLM-assisted approaches for scalable and objective literature analysis, providing new insights into FTS and a generalizable framework for data-driven research in heterogeneous catalysis.",
+  "authors": [
+   "Yuchen Li",
+   "Haoran Yang",
+   "Wei Sun",
+   "Jian-Wen Zhao",
+   "Yuandong Cai",
+   "Tingting Diao",
+   "Pengcheng Luo",
+   "Guanxian Pan",
+   "Mingyue Wan",
+   "Liyang Wang",
+   "余静雅",
+   "Xueqing Zhang",
+   "Hanwen Ji",
+   "Zezhong Miao",
+   "Yuanxiang Yan",
+   "Chixi Zhou",
+   "Xuan Zhou",
+   "Yuqing Jiang",
+   "Jin‐Xun Liu",
+   "Liangshu Zhong",
+   "Li Wang",
+   "Meng Wang",
+   "Ding Ma"
+  ],
+  "lab": "Ma Lab · Peking University",
+  "corresponding": "Ding Ma",
+  "published": "2026-12-25"
  }
 }
