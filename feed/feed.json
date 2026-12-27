@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:40:33+00:00",
+ "generated_at": "2026-12-27T16:59:22+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -409,36 +409,6 @@
     "selective 1,2-migration of aryl or ketone carbonyl moieties"
    ],
    "url": "https://doi.org/10.1021/jacs.6c20965"
-  },
-  {
-   "doi": "10.1021/acs.orglett.6c04080",
-   "title": "Electrosynthesis of Bis-spirocycles via a Radical Strain-Release Dearomatization Cascade",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-12",
-   "authors": [
-    "Pooja Bhardwaj",
-    "B K Paul",
-    "Padmanabha Samanta",
-    "Pintu Kumbhakar",
-    "Aritri Saha",
-    "Suman De Sarkar"
-   ],
-   "lab": "Sarkar Lab · Indian Institute of Science Education and Research Kolkata",
-   "abstract": "This report presents an electro-oxidative approach to synthesizing functionalized bis-spirocycles by combining the strain-release reactivity of bicyclo[1.1.0]butanes (BCBs) with arene dearomatization in a radical cascade. Various radical precursors can undergo this transformation under mild, oxidant- and mediator-free conditions, allowing the efficient production of complex, three-dimensional bis-spirocyclic structures with high functional-group tolerance. Mechanistic investigations indicate an anodically driven radical cascade, involving radical addition to the BCB, strain-release ring opening, and subsequent ipso-dearomatization.",
-   "image": "img/10-1021-acs-orglett-6c04080.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3"
-   ],
-   "score": 64,
-   "why": "Electrochemical BCB strain-release cascade makes 3D bis-spirocycles without oxidants or mediators.",
-   "highlights": [
-    "strain-release reactivity of bicyclo[1.1.0]butanes (BCBs) with arene dearomatization",
-    "complex, three-dimensional bis-spirocyclic structures"
-   ],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04080"
   },
   {
    "doi": "10.1002/anie-26-25654",
@@ -926,6 +896,34 @@
     "formation of C(sp3)–N bond"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c04545"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04267",
+   "title": "Boronyl Radical-Catalyzed Cycloaddition for the Synthesis of Monofluorocyclopentenes and Monofluorocyclopentadienes",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-14",
+   "authors": [
+    "Yingying Wang",
+    "Saima Perveen",
+    "Zhengwei Ding",
+    "Pengfei Li"
+   ],
+   "lab": "",
+   "abstract": "Monofluorocyclopentenes are valuable fluorinated motifs in medicinal chemistry, but their modular syntheses remain challenging. Herein, we report an effective method for the synthesis of monofluorocyclopentenes via boronyl radical-catalyzed (3+2) cycloaddition of difluorocyclopropyl ketones with alkenes. The method can be extended to the synthesis of monofluorocyclopentadienes. This strategy enables the step-efficient construction of diverse five-membered ring molecules with pharmacologically relevant fluorinated motifs as well as bioisosteres of amide bonds.",
+   "image": "img/10-1021-acs-orglett-6c04267.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 50,
+   "why": "Radical (3+2) cycloaddition gives monofluorocyclopentenes proposed as amide bioisosteres.",
+   "highlights": [
+    "boronyl radical-catalyzed (3+2) cycloaddition of difluorocyclopropyl ketones with alkenes",
+    "bioisosteres of amide bonds"
+   ],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04267"
   }
  ]
 }

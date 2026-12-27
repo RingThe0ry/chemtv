@@ -4566,5 +4566,55 @@
   "lab": "Ma Lab · Peking University",
   "corresponding": "Ding Ma",
   "published": "2026-12-25"
+ },
+ "10.1021/jacs.6c22224": {
+  "cached": "2026-12-27",
+  "abstract": "Asymmetric electrosynthesis has recently become an important means of constructing chiral molecular architectures, although asymmetric paired electrocatalysis based on the integration of two distinct catalysts at both electrodes remains a formidable challenge. Herein, we report a novel paired cobalt–nickel electrocatalytic system allowing dynamic anion-modulated potential regulation of the cobalt center that mitigates the long-standing short-circuit issue associated with electrolysis. Leveraging this system, an unprecedent approach to the highly enantioselective anti-Michael-type hydroarylation of α,β-unsaturated olefins based on a distinct radical pathway was developed. A broad array of aryl and azaheteroaryl halides (X = Cl, Br, I) was shown to readily react under remarkably mild conditions, furnishing a diverse set of α-arylated products, including esters, phosphonates, alkynes, arenes, and silanes, with high to excellent yields and enantioselectivities. The synthetic utility of this protocol was further demonstrated by the efficient preparation of numerous pharmaceuticals and biologically active molecules.",
+  "authors": [
+   "Long Zou",
+   "Xinyue Zheng",
+   "Xuezheng Yi",
+   "Yuchun Zhang",
+   "Qingquan Lu"
+  ],
+  "lab": "Lu Lab · Wuhan University",
+  "corresponding": "Qingquan Lu",
+  "published": "2026-12-26"
+ },
+ "10.1021/jacs.6c18968": {
+  "cached": "2026-12-27",
+  "abstract": "The first asymmetric synthesis of stelliferin D, a member of the isomalabaricanes triterpenoid, was achieved in 13 steps from commercially available sclareolide. The approach is distinguished by two key transformations: an engineered P450BM3-catalyzed regio- and stereoselective C–H oxidation for installation of the C3-β hydroxyl group, and a nickel-mediated alkylative cyclization of ynals for the construction of the trans–syn–trans 6/6/5 core and the tetrasubstituted C13═C14 alkene with exceptional regio- and stereocontrol. Furthermore, late-stage diversification of a common alkynyl intermediate allows stereodivergent access to globostelletins C and D. This modular strategy offers a concise and versatile route to structurally and geometrically diverse isomalabaricane terpenoids.",
+  "authors": [
+   "Hong-Yi Yuan",
+   "Guanwen Chen",
+   "Zou-Tao Wang",
+   "Zi-Hao Zhou",
+   "Chenhao Zhang",
+   "Zhongchao Zhang",
+   "Fuzhuo Li",
+   "Zhen Yang"
+  ],
+  "lab": "Yang Lab · Peking University",
+  "corresponding": "Zhen Yang",
+  "published": "2026-12-26"
+ },
+ "10.1021/jacs.6c20437": {
+  "cached": "2026-12-27",
+  "abstract": "Direct intermolecular dearomative cycloadditions of pyrroles with alkenes would provide concise access to 7-azanorbornene architectures, but this reactivity remains challenging because pyrrole dearomatization must occur with control over regio- and stereochemical outcome. Herein, we report a gold-mediated energy transfer dearomative cycloaddition of protected pyrrole-derived substrates with alkenes that proceeds with unanticipated [4 + 2] selectivity. The transformation converts planar pyrrole derivatives and a range of unactivated, functionalized, cyclic, and structurally complex alkenes into highly functionalized azabicyclo[2.2.1] frameworks under mild photochemical conditions. Millimole-scale synthesis and representative hydrolysis and hydrogenation reactions demonstrate the synthetic utility of the resulting 7-azanorbornenes. Mechanistic studies and DFT calculations support triplet energy transfer and account for the observed [4 + 2] selectivity over the competing [2 + 2] pathway.",
+  "authors": [
+   "Junying Wang",
+   "Nestor Bracho Pozsoni",
+   "Sayan Dutta",
+   "Sultan Al Saud",
+   "Yuan Zhao",
+   "Kristof Van Hecke",
+   "Bholanath Maity",
+   "Luigi Maria Cavallo",
+   "Steven P. Nolan",
+   "Catherine S. J. Cazin"
+  ],
+  "lab": "Cazin Lab · Ghent University",
+  "corresponding": "Catherine S. J. Cazin",
+  "published": "2026-12-26"
  }
 }
