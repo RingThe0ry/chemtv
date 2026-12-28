@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:43:13+00:00",
+ "generated_at": "2026-12-28T20:51:05+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -292,37 +292,6 @@
     "conducted under ambient atmospheric conditions"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c04921"
-  },
-  {
-   "doi": "10.1021/acs.orglett.6c04896",
-   "title": "Modular Synthesis of Aziridines Using α-Lithiosulfone Anions as Carbene Equivalents",
-   "journal": "Org. Lett.",
-   "abbrev": "Org. Lett.",
-   "published": "2026-12-21",
-   "authors": [
-    "Ellia H. Osofsky",
-    "Casey M. Gunzenhauser",
-    "Ava W. Hsu",
-    "Charles Reece Teeples",
-    "Sidney M. Wilkerson‐Hill"
-   ],
-   "lab": "Wilkerson‐Hill Lab · University of North Carolina at Chapel Hill",
-   "abstract": "Herein, we describe the modular synthesis of gem-dialkyl N-aryl aziridines from accessible imine starting materials using α-lithiosulfones as carbene equivalents (26 examples, 15–94% isolated yields). The electron-rich aziridine products were amenable to ring opening by a variety of nucleophiles, late-stage functionalization, and deprotection to access N-H aziridines. When using α-methylene sulfones, we uncovered a transformation that produces highly substituted cyclopropyl sulfones in modest yields and high diastereoselectivity (5 examples, 16–80% isolated yields, >20:1 dr).",
-   "image": "img/10-1021-acs-orglett-6c04896.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3",
-    "Late-stage functionalization"
-   ],
-   "score": 80,
-   "why": "Modular aziridine synthesis from imines, openable to many amine building blocks.",
-   "highlights": [
-    "modular synthesis of gem-dialkyl N-aryl aziridines from accessible imine starting materials",
-    "ring opening by a variety of nucleophiles, late-stage functionalization",
-    "deprotection to access N-H aziridines"
-   ],
-   "url": "https://doi.org/10.1021/acs.orglett.6c04896"
   },
   {
    "doi": "10.1021/acs.orglett.6c04834",
@@ -706,38 +675,6 @@
    "url": "https://doi.org/10.1021/acs.orglett.6c04545"
   },
   {
-   "doi": "10.1021/acscatal.6c08395",
-   "title": "Confined Iridium Catalysis Enables Nitrene-Mediated 1,4-Hydride Transfer for Nucleophilic β-C(sp3)−H Functionalization",
-   "journal": "ACS Catal.",
-   "abbrev": "ACS Catal.",
-   "published": "2026-12-15",
-   "authors": [
-    "Hai-Ruo Zhang",
-    "Shi-Pu Yang",
-    "Wei-Bo Xiu",
-    "Qian-Kun Fan",
-    "Gang He",
-    "Gong Chen",
-    "Hao Wang"
-   ],
-   "lab": "",
-   "abstract": "Direct conversion of C(sp3)−H bonds into carbocations provides an attractive route to nucleophilic C–H functionalization, but its implementation through hydride transfer (HT) requires both a sufficiently electrophilic hydride acceptor and an appropriate donor−acceptor geometry. Here we report a confined Ir(III)-catalyzed strategy for nucleophilic β-C(sp3)−H functionalization of aryl-, heteroaryl-, and alkenyl-substituted acyclic dioxazolones through direct 1,4-HT. An electrophilic iridium nitrenoid serves as the hydride acceptor, while secondary-sphere interactions within the confined catalyst preorganize the conformationally flexible substrate for the geometrically demanding 1,4-HT. The resulting β-carbocation intermediates are intercepted intermolecularly by diverse carbon-, nitrogen- and oxygen-based nucleophiles, providing more than 50 β-functionalized amides in up to 99% yield. Mechanistic experiments and DFT calculations support a direct intramolecular 1,4-HT pathway and suggest that catalyst-enabled preorganization promote productive donor−acceptor alignment, favoring HT over competing arene cyclization. This reaction thereby converts 1,4-HT from a predominantly substrate-encoded rearrangement or cyclization event into a catalyst-enabled mode of intermolecular nucleophilic β-C(sp3)−H functionalization.",
-   "image": "img/10-1021-acscatal-6c08395.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Late-stage functionalization"
-   ],
-   "score": 68,
-   "why": "Broad nucleophilic C–H functionalization of amides with carbon, nitrogen and oxygen partners.",
-   "highlights": [
-    "nucleophilic β-C(sp3)−H functionalization of aryl-, heteroaryl-, and alkenyl-substituted acyclic dioxazolones",
-    "intercepted intermolecularly by diverse carbon-, nitrogen- and oxygen-based nucleophiles",
-    "more than 50 β-functionalized amides in up to 99% yield"
-   ],
-   "url": "https://doi.org/10.1021/acscatal.6c08395"
-  },
-  {
    "doi": "10.1021/acs.orglett.6c04267",
    "title": "Boronyl Radical-Catalyzed Cycloaddition for the Synthesis of Monofluorocyclopentenes and Monofluorocyclopentadienes",
    "journal": "Org. Lett.",
@@ -830,7 +767,7 @@
   },
   {
    "doi": "10.1021/acscatal.6c09099",
-   "title": "Iron-Catalyzed Site-Selective C(sp 2 )–H Primary Amination of Electron-Deficient Arenes",
+   "title": "Iron-Catalyzed Site-Selective C(sp2)–H Primary Amination of Electron-Deficient Arenes",
    "journal": "ACS Catal.",
    "abbrev": "ACS Catal.",
    "published": "2026-12-25",
@@ -840,7 +777,7 @@
     "Fei Wang"
    ],
    "lab": "",
-   "abstract": "Iron-aminyl radical-mediated arene C–H primary amination exhibits extraordinary site-selectivity facilitated by substrate chelation. However, its application to electron-deficient and weakly chelating substrates is unsuccessful, resulting in diminished reactivity and selectivity, respectively. Herein, we demonstrate that the reactivity of electron-deficient arenes can be substantially increased by employing O -(dichloroacetyl)hydroxylammonium triflate as the electrophilic aminating reagent. In addition, the selectivity for weakly chelating arenes could be improved by the cooperation of two weakly chelating groups, as exemplified by malonate and diol substrates",
+   "abstract": "Iron-aminyl radical-mediated arene C–H primary amination exhibits extraordinary site-selectivity facilitated by substrate chelation. However, its application to electron-deficient and weakly chelating substrates is unsuccessful, resulting in diminished reactivity and selectivity, respectively. Herein, we demonstrate that the reactivity of electron-deficient arenes can be substantially increased by employing O-(dichloroacetyl)hydroxylammonium triflate as the electrophilic aminating reagent. In addition, the selectivity for weakly chelating arenes could be improved by the cooperation of two weakly chelating groups, as exemplified by malonate and diol substrates.",
    "image": "img/10-1021-acscatal-6c09099.png",
    "image_remote": null,
    "image_rss": [],
@@ -945,6 +882,71 @@
     "require preinstalled activating groups"
    ],
    "url": "https://doi.org/10.1021/jacs.6c20965"
+  },
+  {
+   "doi": "10.1021/acs.jmedchem.6c03042",
+   "title": "On the Metabolic Stability of Alkyl Aryl Ethers: Evidence for the Dominance of HAT over SET Pathways and Identification of the Fluoromethylcyclopropyl Group as a Stable Alternative to the tert -Butyl Residue",
+   "journal": "J. Med. Chem.",
+   "abbrev": "J. Med. Chem.",
+   "published": "2026-12-25",
+   "authors": [
+    "Alexis Paquin",
+    "Kahina Chabi",
+    "Léa Roussain",
+    "Iannick Lepage",
+    "Yannick Rose",
+    "Thierry Maris",
+    "Valentin Poulleau",
+    "Mathieu Frenette",
+    "Lekha Sleno",
+    "Alexandre Gagnon"
+   ],
+   "lab": "",
+   "abstract": "Cytochromes P450 play a central role in xenobiotic and drug metabolism, making metabolic stability a key objective in medicinal chemistry. Although alkyl aryl ethers are valuable pharmacophores, their susceptibility to O-dealkylation can compromise their pharmacokinetic profiles. Here, we investigate the oxidative metabolism of cyclopropyl aryl ethers relative to their isopropyl, n -propyl, and tert -butyl analogues. Using deuterium-labeling experiments, cyclic voltammetry, and computational studies, we provide evidence supporting hydrogen atom transfer (HAT), rather than single electron transfer (SET), as the predominant mechanism of O-dealkylation. We further identify fluoromethylcyclopropyl aryl ethers as a particularly metabolically stable motif and a potential bioisostere of tert -butyl ethers. These findings clarify the metabolic behavior and mechanistic basis of alkyl aryl ether oxidation and establish a comparative framework for assessing metabolic stability within this medicinally relevant class of compounds",
+   "image": "img/10-1021-acs-jmedchem-6c03042.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Bioisosteres · sp3"
+   ],
+   "score": 58,
+   "why": "Identifies a metabolically stable replacement for tert-butyl ethers, useful design knowledge.",
+   "highlights": [
+    "fluoromethylcyclopropyl aryl ethers as a particularly metabolically stable motif",
+    "potential bioisostere of tert -butyl ethers",
+    "susceptibility to O-dealkylation can compromise their pharmacokinetic profiles"
+   ],
+   "url": "https://doi.org/10.1021/acs.jmedchem.6c03042"
+  },
+  {
+   "doi": "10.1021/acs.joc.6c02626",
+   "title": "Synthesis of 2,3-Diaminosuccinic Acid Derivatives Enabled by Copper Metallaphotoredox Catalysis",
+   "journal": "J. Org. Chem.",
+   "abbrev": "JOC",
+   "published": "2026-12-23",
+   "authors": [
+    "Xiongzu Li",
+    "Xunan Xie",
+    "Jiaxin Lei",
+    "Fengjuan Chen",
+    "Shiwei Lü"
+   ],
+   "lab": "",
+   "abstract": "The direct modification of natural glycine's α-C(sp 3 )−H bond is an atom- and step-efficient approach for promptly obtaining unnatural α‑amino acid scaffolds (UAAs). Although well-explored for cross-coupling paradigms, the selective dehydrodimerization of the C(sp 3 )−H bonds in glycine remains notoriously difficult and is virtually undocumented using metallaphotoredox catalysis. Through the synergistic action of organophotoredox and copper catalysts, we report herein a robust and modular dehydrodimerization strategy for the direct synthesis of 2,3-diaminosuccinic esters from readily available glycine esters. The reaction exhibits broad functional group tolerance, is scalable, and its late-stage applicability was showcased through the dehydrodimerization of various derivatives of complex natural products and pharmaceutically relevant molecules. Mechanistic interrogation, combining radical trapping, UV−vis spectroscopy, and computational studies, collectively elucidates the underlying reaction manifold",
+   "image": "img/10-1021-acs-joc-6c02626.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Late-stage functionalization"
+   ],
+   "score": 55,
+   "why": "Makes unnatural amino acid scaffolds from glycine esters; scalable with late-stage examples.",
+   "highlights": [
+    "dehydrodimerization strategy for the direct synthesis of 2,3-diaminosuccinic esters",
+    "broad functional group tolerance, is scalable",
+    "pharmaceutically relevant molecules"
+   ],
+   "url": "https://doi.org/10.1021/acs.joc.6c02626"
   }
  ]
 }

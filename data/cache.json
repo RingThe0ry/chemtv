@@ -4616,5 +4616,104 @@
   "lab": "Cazin Lab · Ghent University",
   "corresponding": "Catherine S. J. Cazin",
   "published": "2026-12-26"
+ },
+ "10.1021/jacs.6c18979": {
+  "cached": "2026-12-28"
+ },
+ "10.1002/anie.2430368": {
+  "cached": "2026-12-28",
+  "abstract": "Saturated isosteres of aromatic rings have emerged as privileged motifs for expanding three-dimensional chemical space in medicinal chemistry. Despite their potential, enantioselective access to substituted styrene isosteres remains largely unresolved. Herein, we report a highly enantioselective palladium-catalyzed coupling of vinyl bromides with a meso-diboron reagent derived from norbornadiene, enabling direct access to olefin-substituted boron-containing nortricyclanes. A key feature of this strategy is the rapid generation of stereochemically diverse oxaphosphole ligands through late-stage modification enabled by rhodium-catalyzed P(III)-directed C-H activation, allowing systematic optimization of the ligand environment for this challenging asymmetric transformation. The resulting system tolerates a broad range of vinyl bromides, delivering the corresponding nortricyclanes in high yields and excellent enantioselectivities. By addressing a longstanding challenge in the asymmetric synthesis of chiral styrene isosteres, this work expands the accessible chemical space of stereochemically defined arene surrogates and highlights late-stage ligand modification as an effective strategy for accelerating catalyst discovery.",
+  "authors": [
+   "Dan Liu",
+   "Tianbao Wu",
+   "Zexian Li",
+   "Minyan Wang",
+   "Wenjun Tang",
+   "Zhuangzhi Shi"
+  ],
+  "lab": "Shi Lab · Nanjing Normal University",
+  "corresponding": "Zhuangzhi Shi",
+  "published": "2026-12-26"
+ },
+ "10.1002/anie.1618145": {
+  "cached": "2026-12-28",
+  "abstract": "Selective production of long-chain olefins from renewable fatty acids offers an alternative to fossil-derived routes, but controlling decarboxylative olefination under dynamic electrochemical conditions remains challenging. Robust pulsed decarboxylative olefination emerges from coupled control of half-cycle charge balance and F--mediated interfacial proton chemistry. Cross-parameter analysis of 188 experiments, combined with machine learning, identifies the logarithm of the anodic-to-cathodic half-cycle charge-magnitude ratio, log(Qa/Qc), as the dominant predictive descriptor, with high yields clustering near Qa/Qc = 1. Charge imbalance amplifies interfacial acid-base oscillations and promotes proton accumulation, whereas the F- electrolyte broadens charge-ratio tolerance, suppresses ester formation and shifts anodic reaction partitioning towards decarboxylation. Systematic variation of F--containing speciation supports reversible proton accommodation by F- species, while in situ Raman spectroscopy reveals reduced hydrogen-bond connectivity of interfacial water, consistent with restricted cooperative proton propagation and enhanced proton removal upon cathodic polarity reversal. Under optimised conditions, C11 alkene is obtained in 74.9% yield with 90.1% selectivity from lauric acid. This coupled strategy extends across C8-C18 fatty acids and lipid-derived feedstocks, retaining efficacy at a 10 g scale in a two-electrode cell. These results establish coupled control of pulse-charge delivery and interfacial proton chemistry as a design principle for decarboxylative electrosynthesis.",
+  "authors": [
+   "Shuangshuang Cha",
+   "Jie Zhou",
+   "Mengyao Xu",
+   "Shengshuo Xu",
+   "Zhengdai Zhang",
+   "Can Lei",
+   "Tianhao Wang",
+   "Ming Gong",
+   "Xuejing Yang"
+  ],
+  "lab": "Yang Lab · East China University of Science and Technology",
+  "corresponding": "Xuejing Yang",
+  "published": "2026-12-25"
+ },
+ "10.1021/acs.orglett.6c04531": {
+  "cached": "2026-12-28"
+ },
+ "10.1021/acs.orglett.6c04836": {
+  "cached": "2026-12-28"
+ },
+ "10.1021/acsmedchemlett.6c00613": {
+  "cached": "2026-12-28"
+ },
+ "10.1002/anie-2026-m2412053900": {
+  "cached": "2026-12-28"
+ },
+ "10.1002/anie-26-24099": {
+  "cached": "2026-12-28"
+ },
+ "10.1002/anie.5688962": {
+  "cached": "2026-12-28"
+ },
+ "10.1002/anie.6467861": {
+  "cached": "2026-12-28",
+  "abstract": "Alchivemycin A is a polyketide antitumor agent whose essential pharmacophore is the unprecedented heterocyclic 2H-tetrahydro-4,6-dioxo-1,2-oxazine (TDO) ring system. TDO ring is constructed by AvmO1, a noncanonical Baeyer-Villiger monooxygenase (BVMO) that catalyzes a remarkable oxygen insertion into an amide bond to form TDO ring system, a transformation unattainable by any other known enzymes or chemical synthesis. Despite this distinctive activity, the structural basis and catalytic mechanism remain poorly understood. In this study, we report the high-resolution crystal structures of mutant AvmO1, with the product-bound complex and the apo structure. Structure-directed mutagenesis pinpointed key amino acid residues responsible for substrate recognition and binding and identified H79 as a core catalytic residue. This residue forms a critical hydrogen bond with the substrate's carbonyl oxygen, which promotes the formation of the key Criegee intermediate. Further analyses combining density functional theory calculations, molecular dynamics simulations, and quantum mechanics/molecular mechanics calculations revealed that the unique microenvironment of the AvmO1 active site constrains the Criegee intermediate in a specific N─C─O─O antiperiplanar conformation, thereby enabling exclusive oxygen insertion into the C─N bond. This study proposes a mechanism underlying this novel enzymology and paves the way for further development of biocatalysis for constructing unique heterocyclic structures.",
+  "authors": [
+   "Nianxin Guo",
+   "Yunxi Han",
+   "Han Ke",
+   "Haoran Dong",
+   "Ruiyun Lan",
+   "Jun Yang",
+   "Zhang Yuan Yan",
+   "Hui Ming Ge",
+   "Xiaoguang Lei"
+  ],
+  "lab": "Lei Lab · Chulalongkorn University",
+  "corresponding": "Xiaoguang Lei",
+  "published": "2026-12-26"
+ },
+ "10.1002/anie-26-23734": {
+  "cached": "2026-12-28",
+  "abstract": "Misfolded proteins are tightly associated with various neurodegenerative diseases, and removing these misfolded proteins is one of the actively pursued approaches for seeking therapeutics. In this study, we demonstrated that molecularly generated light (\"molecular light\") from ADLumin-5 enables self-photosensitization, promoting the photo-oxidation and degradation of misfolded proteins, including amyloid-β (Aβ), tau, α-synuclein, and TDP-43 in vitro. We validated the oxidation and degradation via LC-MS, MALDI-MS, and western blotting. Using Aβ as a showcase, we demonstrated that, upon photo-oxidation and photo-degradation, the toxicities of this misfolded protein were significantly reduced. To investigate the therapeutic effects of ADLumin-5 in vivo, we used the 5xFAD mouse model for a 4-month longitudinal treatment. In vivo molecular imaging results indicated that ADLumin-5 could reduce the accumulation of Aβs. Our study presents a novel approach for developing therapeutics for neurodegenerative diseases through the molecular light-induced degradation of misfolded proteins. Moreover, ADLumin-5 is a dual-functional agent that enables both the photodegradation of misfolded proteins and in vivo imaging of changes in misfolded protein burden. Thus, ADLumin-5 represents a potential phototheranostic agent for neurodegenerative diseases and provides a novel strategy for therapeutic development and drug discovery in this field.",
+  "authors": [
+   "H Wang",
+   "Shiju Gu",
+   "Yu Jiang",
+   "Jinwu Yan",
+   "Jing Zhang",
+   "Zhiyong Jiang",
+   "Caroline Shen",
+   "Jun Yang",
+   "Chongzhao Ran"
+  ],
+  "lab": "Ran Lab · Harvard University",
+  "corresponding": "Chongzhao Ran",
+  "published": "2026-12-26"
+ },
+ "10.1021/acs.orglett.6c05049": {
+  "cached": "2026-12-28"
+ },
+ "10.1021/acsmedchemlett.6c00648": {
+  "cached": "2026-12-28"
+ },
+ "10.1021/acs.orglett.6c04999": {
+  "cached": "2026-12-28"
  }
 }
