@@ -4730,5 +4730,251 @@
  },
  "10.1021/acs.joc.6c02389": {
   "cached": "2026-12-29"
+ },
+ "10.1021/jacs.6c21395": {
+  "cached": "2026-12-30",
+  "abstract": "Direct functionalization of saturated nitrogen heterocycles typically targets individual sites, whereas transformations spanning multiple contiguous carbons remain challenging. Here, we report an electrochemical strategy that converts pyrrolidines into α-acyloxy-substituted unsaturated γ-lactams through a formal eight-electron oxidation, modifying all four ring carbons in a single operation. Mechanistic experiments support an oxidation–aromatization–oxidation sequence in which acid-promoted formation of an easily oxidized pyrrole enables further anodic functionalization. The reaction accommodates diverse nitrogen and ring substituents, including natural-product and pharmaceutical motifs, without stoichiometric chemical oxidants. Sequential oxidation and nucleophile addition further provide programmable access to distinct substitution patterns from a common pyrrolidine precursor. Gram-scale synthesis, extension to substituted pyrroles’ oxidation, and preliminary evidence of suppression of IL-6 and IL-8 production by selected products illustrate the synthetic and exploratory biological utility. This strategy connects contiguous C–H multifunctionalization with divergent access to structurally diverse nitrogen heterocycles.",
+  "authors": [
+   "Tianyi Xu",
+   "Tingting Yang",
+   "Shufan He",
+   "Yue Wang",
+   "Tao Shen"
+  ],
+  "lab": "Shen Lab · Shanghai Jiao Tong University",
+  "corresponding": "Tao Shen",
+  "published": "2026-12-29"
+ },
+ "10.1002/anie-26-25676": {
+  "cached": "2026-12-30",
+  "abstract": "Thietanes, often considered as \"oxetane analogs,\" offer complementary physicochemical properties and, along with their oxidized derivatives, are attracting increasing interest in medicinal chemistry. Their exploration, however, remains limited, partly due to the restricted availability and structural diversity of appropriate building blocks. The variety of methods available for preparing oxetanes with diverse substitution patterns makes their conversion into thietanes an appealing strategy for both building-block synthesis and late-stage diversification. However, existing O-to-S exchange methods mostly rely on the sulfurization of a 1,3-diactivated intermediate, require forcing conditions, and, importantly, provide very limited access to C(2)-substituted thietanes. We report herein a one-pot, two-step sequence for the mild and efficient O-to-S exchange in oxetanes. The approach relies on an autoactivation via a group-transfer strategy that bypasses the need for diactivated intermediates and provides access to thietanes with unprecedented substitution patterns, thus expanding the range of building blocks available for molecular design. Extensions to the formal O-to-SO, O-to-SO2 and O-to-S(O)NH exchanges are also reported.",
+  "authors": [
+   "Elyssa Caron",
+   "Jessica Parent",
+   "Fabien L. Gagosz"
+  ],
+  "lab": "Gagosz Lab · University of Ottawa",
+  "corresponding": "Fabien L. Gagosz",
+  "published": "2026-12-29"
+ },
+ "10.1021/acscatal.6c09054": {
+  "cached": "2026-12-30",
+  "abstract": "Axially chiral allenes and C3-alkylated indoles are important structural motifs in bioactive molecules and valuable building blocks in organic synthesis. Herein, we disclose a nickel/borane cooperative catalytic system that realizes the asymmetric allenylic alkylation of indoles using readily accessible 1,3-enynes as allene precursors. The synergistic activation of both reaction partners enables simultaneous C3 functionalization of indoles and formation of axially chiral allenes under mild conditions, without requiring preinstalled leaving groups. A broad range of indoles and enynes are efficiently converted into valuable allenylic C3-alkylindoles with up to 99% yield and 95% ee. The protocol tolerates diverse functional groups and enables late-stage modification of pharmaceuticals as well as versatile product derivatizations. This work provides an efficient approach to axially chiral allenylic C3-alkylindoles, offering insights into both the construction of chiral allenes and the C3 alkylation of indole scaffolds.",
+  "authors": [
+   "Yang Yang",
+   "Heng Liu",
+   "Yong Liu",
+   "Su-Yang Xu",
+   "Zhi Chai",
+   "Xiao‐Feng Wu",
+   "Qing‐An Chen"
+  ],
+  "lab": "Chen Lab · Dalian Institute of Chemical Physics",
+  "corresponding": "Qing‐An Chen",
+  "published": "2026-12-29"
+ },
+ "10.1021/acs.jmedchem.6c01750": {
+  "cached": "2026-12-30",
+  "abstract": "A series of arylsulfonamide derivatives of (aryloxy)alkyl 4-aminopiperidines and diazaspirocyclic amines was designed to identify potent and selective 5-HT7 receptor inverse agonists. SAR studies revealed that while spirocyclic scaffolds frequently lacked sufficient selectivity, incorporation of a propylene linker and 4-hydroxy substituent within the 4-aminopiperidine series enhanced both potency and selectivity. Molecular docking attributed this effect to a stabilizing hydrogen bond with S5.42. Identified compound 7g behaved as a potent inverse agonist at Gs-operated signaling and importantly maintained consistent activity across human, rat, and mouse 5-HT7 receptor orthologs, in contrast to the spirocyclic analogue 4h, which showed reduced potency at mouse receptors. This interspecies alignment translated into robust in vivo efficacy: 7g, but not 4h, normalized MMP-9 hyperactivity, produced reproducible antidepressant-like effects in two mouse strains, reduced anhedonia, and reversed PCP-induced cognitive deficits. These findings highlight the importance of cross-species pharmacological consistency for translational validity and identify 7g (PZ-2172) as a promising 5-HT7/MMP-9 modulator.",
+  "authors": [
+   "Vittorio Canale",
+   "Klaudia Blicharz-Futera",
+   "Matylda Stefaniak-Szałas",
+   "Grzegorz Satała",
+   "Monika Bijata",
+   "Bartłomiej Pochwat",
+   "Dawid Warszycki",
+   "Natalie G. Cavalco",
+   "Anna Partyka",
+   "Joanna Gołębiowska",
+   "Michał Kamiński",
+   "Tadeusz P. Karcz",
+   "Paulina Koczurkiewicz",
+   "Justyna Turek",
+   "Barbara Chruścicka‐Smaga",
+   "Krystian Bijata",
+   "Magdalena Smolik",
+   "Kinga Szafran‐Pilch",
+   "Magdalena Jastrzębska‐Więsek",
+   "Andrzej J. Bojarski",
+   "Rafał Kurczab",
+   "Maria Walczak",
+   "Jakub Włodarczyk",
+   "Piotr Popik",
+   "John D. McCorvy",
+   "Bernadeta Szewczyk",
+   "Paweł Zajdel"
+  ],
+  "lab": "Zajdel Lab · Jagiellonian University",
+  "corresponding": "Paweł Zajdel",
+  "published": "2026-12-29"
+ },
+ "10.1021/acs.orglett.6c04131": {
+  "cached": "2026-12-30",
+  "abstract": "We report the first synthesis of 3-amido-2H-azirines through silver-catalyzed hydroazidation of ynamides with TMSN3/TBAF followed by thermal or photoinduced cyclization. These previously unexplored strained heterocycles exhibit unique reactivity in a copper-catalyzed phosphorylation that enables highly regiodivergent bond construction. Dependent solely on the substitution pattern at C2, selective formation of either C–P or N–P bonds is achieved, providing efficient access to phosphorylated primary enamines and amidine-derived phosphine oxides from a common precursor class.",
+  "authors": [
+   "Dorian Schutz",
+   "Bertrand Vileno",
+   "Maxime Hourtoule",
+   "Maylis Orio",
+   "Laurence Miesch"
+  ],
+  "lab": "Miesch Lab · Institut de Chimie de Strasbourg",
+  "corresponding": "Laurence Miesch",
+  "published": "2026-12-29"
+ },
+ "10.1021/acs.orglett.6c05254": {
+  "cached": "2026-12-30"
+ },
+ "10.1021/acs.orglett.6c05470": {
+  "cached": "2026-12-30"
+ },
+ "10.1021/acscatal.6c08427": {
+  "cached": "2026-12-30",
+  "abstract": "Rhodium-indenyl complexes are an important class of organometallic compounds of growing prevalence as catalysts for enantioselective reactions. The recent development of [2.2]paracyclophane-derived indenyl ligands offered opportunities for catalyst and reaction development and raised questions about the impact of the inherent strain and deformation of the aromatic rings of the bridged cyclophane backbone on the ligand structure, electronic properties, and the resulting catalytic behavior of the organometallic complexes. Using CO stretching frequency and X-ray crystal structure data, supported by a QTAIM analysis, we show that the ring strain of the paracyclophane-derived ligands results in increased ligand electron donor ability, consistent with reduced η5-η3 ring slip compared to analogous simple (noncyclophane derived) rhodium-indenyl complexes. This understanding of the subtle differences in coordination mode translates into predictable improvements in reaction outcome for enantioselective 1,3-diene oxyamination reactions. Additionally, these complexes provide high enantioselectivities and yields across a range of additional olefin amination reactions including allylic amidations, aziridinations, and 1,2-arylaminations.",
+  "authors": [
+   "Wesley A. Pullara",
+   "John Bacsa",
+   "Simon B. Blakey"
+  ],
+  "lab": "Blakey Lab · Emory University",
+  "corresponding": "Simon B. Blakey",
+  "published": "2026-12-28"
+ },
+ "10.1021/acscatal.6c08671": {
+  "cached": "2026-12-30",
+  "abstract": "Round and round—from 1,3-enynes to allenes and beyond. Enynes and pyrazoles are prevalent structural motifs in both natural products and pharmaceuticals. Consequently, methods for the selective functionalization of enynes, as well as the enantioselective incorporation of pyrazoles, are of significant interest. Allylation reactions are very important for target-oriented synthesis since the allyl group provides a versatile platform for many further transformations. Herein, we report the development of a rhodium-catalyzed allylic addition of pyrazoles to terminal 1,3-enynes, enabled by a rhodium/(R)-Xyl-BINAP catalytic system. The transformation proceeds through a sequential two-cycle catalytic process involving an allene intermediate and provides 1,4-diamination products in high yields (up to 94%), with broad functional-group tolerance, high enantiomeric ratios (up to 99:1 er), and exclusive formation of the thermodynamically less stable (Z)-configured linear allylic products. This unusual selectivity contrasts with the established preference of transition-metal π-allyl chemistry for branched or (E)-configured allylic products.",
+  "authors": [
+   "Benedict Horn",
+   "Josefine Brekelmans",
+   "Christoph Basner",
+   "Jenny Bögel",
+   "Felix Bauer",
+   "Bernhard Breit"
+  ],
+  "lab": "Breit Lab · University of Freiburg",
+  "corresponding": "Bernhard Breit",
+  "published": "2026-12-29"
+ },
+ "10.1002/anie-26-27377": {
+  "cached": "2026-12-30",
+  "abstract": "Dehydrogenation, cyclization, and aromatization all occur in nature, but integrating these three transformations into a single chemical cascade for the synthesis of nitrogen-containing heterocycles (NCHs) remains challenging. Here we report a bioinspired photocatalytic platform that integrates acridinium photocatalysis with cobalt cocatalysis to enable a dehydrogenation/cyclization/aromatization sequence from simple amino acids, phenylethylamines, and homoallylic amines. This synergistic dual-catalytic system operates under mild, redox-neutral conditions and bypasses the need for pre-functionalized substrates or stabilizing electron-withdrawing N-substituents. The protocol accommodates over 60 substrates, affording diverse NCH scaffolds, including isoquinoline, pyridine, and naphthyridine cores, with excellent regioselectivity and broad functional-group compatibility. Significantly, this method provides efficient access to diverse C-3-substituted isoquinolines. Mechanistic investigations, including intermediate trapping, cyclic voltammetry, Stern-Volmer quenching studies, transient absorption spectroscopy, and density functional theory calculations, support a cooperative pathway involving a triplet-mediated cyclization step in acridinium/cobalt catalysis. The practicality of this approach is demonstrated by late-stage derivatization of drug-relevant molecules and the expeditious synthesis of biologically active NCH scaffolds, underscoring its potential to enrich molecular diversity for drug discovery.",
+  "authors": [
+   "Haokun Zhang",
+   "TingTing Zhou",
+   "Tuersuntuoheti Ankaier",
+   "Junyao Che",
+   "Tian‐Yu Sun",
+   "Jian Zhang",
+   "Jiean Chen",
+   "Leifeng Wang"
+  ],
+  "lab": "Wang Lab · Sun Yat-sen University",
+  "corresponding": "Leifeng Wang",
+  "published": "2026-12-29"
+ },
+ "10.1021/acs.joc.6c01862": {
+  "cached": "2026-12-30"
+ },
+ "10.1021/acs.orglett.6c04737": {
+  "cached": "2026-12-30"
+ },
+ "10.1021/acscatal.6c07357": {
+  "cached": "2026-12-30",
+  "abstract": "Asymmetric oxidation has emerged as a powerful platform for stereoselective synthesis. Although chiral oxaziridines have been widely used as stoichiometric oxidants, the corresponding catalytic reactions have been rarely reported. Herein, we report a readily available chiral sulfonyl imine catalyst for the asymmetric oxidation of sulfenamide using H2O2 as the terminal oxidant, affording the corresponding sulfinamides in good yields with high enantioselectivities. The \"one-pot\" syntheses of sulfonimidoyl fluorides (SIFs), important electrophilic ‘warheads’ in sulfur–fluorine exchange (SuFEx) chemistry, further highlighted the synthetic utility of this reaction. Density functional theory (DFT) calculations and experimental studies support the formation of oxaziridine, the key intermediate to enable oxygen atom transfer to sulfenamides enantioselectively. Finally, discernible selectivity of the chiral SIFs in covalent aptamer–protein conjugation experiments was observed, emphasizing the significance of sulfur stereocenters in the discovery of selective and potent probes and pharmaceuticals.",
+  "authors": [
+   "Zhi-Cheng Li",
+   "Yiwei Li",
+   "Xiangjun Liu",
+   "Dihua Shangguan",
+   "Song Ye",
+   "Zhong‐Hua Gao"
+  ],
+  "lab": "Gao Lab · Chinese Academy of Sciences",
+  "corresponding": "Zhong‐Hua Gao",
+  "published": "2026-12-29"
+ },
+ "10.1002/anie.6805525": {
+  "cached": "2026-12-30",
+  "abstract": "Electrochemical C-N coupling from small-molecule sources, such as MeOH and NH3, is a rapidly growing area focused on developing sustainable routes to societally useful organonitrogen chemicals. Current investigations have primarily concentrated on reductive pathways, while oxidative pathways remain significantly less explored and understood. Further, the complexity of active sites in commonly investigated heterogeneous systems limits the understanding of the underlying mechanistic foundation eventually needed to rationally design improved systems. To address this issue, we have developed a molecular model system for the oxidative electrosynthesis of formamide. In particular, we investigated nickel phthalocyanine complexes (NiPcR) with tuned functional groups (R = H, F, NH2, OBu), as well as nickel naphthalocyanine complexes (NiNc). Systematic modification of the phthalocyanine ligand revealed that medium electron donation enhances the catalytic performance for formamide production. In situ investigations suggested a surface-solution coupling between NH3 and an aldehyde-like CHxO intermediate the key coupling step. Moreover, altering the carbon or nitrogen reactants revealed a significant decrease in catalytic activity for alcohol oxidation with increasing substrate size and steric hindrance. Investigation of different N-sources indicated that catalytic performance depends on the nucleophilicity and basicity of the N-reactant, providing additional mechanistic insights into the C-N coupling step.",
+  "authors": [
+   "J. A. Wagner",
+   "Morgan J. McKee",
+   "Oscar Ewert",
+   "Farzaneh Farzinpour",
+   "Jost Heise",
+   "Bruno Manzolli Rodrigues",
+   "Celine Schönewald",
+   "Florian Kraus",
+   "Adam Slabon",
+   "Nikolay Kornienko"
+  ],
+  "lab": "Kornienko Lab · University of Bonn",
+  "corresponding": "Nikolay Kornienko",
+  "published": "2026-12-28"
+ },
+ "10.1002/anie.9388943": {
+  "cached": "2026-12-30",
+  "abstract": "Solution-processed two-dimensional (2D) materials are promising for scalable and flexible electronics, yet liquid-phase exfoliation introduces defects that can compromise device performance. Metal phosphorus trichalcogenides emerged as intrinsically semiconducting 2D materials with attractive electrical and magnetic properties, although controlled defect engineering and molecular functionalization of exfoliated nanosheets remain largely unexplored. Here, we demonstrate a defect-guided covalent functionalization strategy for liquid-phase-exfoliated FePS3 nanosheets. LPE generates point defects assigned to sulfur vacancies, with a higher apparent density at nanosheet edges, providing reactive anchor sites for covalent grafting of hexa(ethylene glycol) dithiol (HEG) and 1,16-hexadecanedithiol (HEX). Beyond passivating sulfur vacancies, the dithiols bridge adjacent nanosheets and impart distinct hydrophilic or hydrophobic surface character, enabling programmable interactions between FePS3 films and water. Consequently, humidity sensing can be broadly tuned: HEG-functionalized films exhibit a pronounced, reproducible response with normalized response and recovery times of 0.01 and 0.03 s %RH- 1, whereas HEX-functionalized films exhibit reduced sensitivity to humidity. First-principles calculations reveal that thiol grafting passivates sulfur vacancies while modulating interfacial water adsorption, providing a molecular-level explanation for the observed sensing behavior. These findings establish defect-guided molecular functionalization as a versatile strategy for programming the physicochemical properties of MPCh3 nanosheets and advancing their integration into solution-processed electronic devices.",
+  "authors": [
+   "Honglei Wang",
+   "Adrián Tamayo",
+   "Sayandeep Ghosh",
+   "Hongguang Wang",
+   "Bin Han",
+   "Zheng Chen",
+   "Bing Wu",
+   "Siyuan Li",
+   "Boyuan Yu",
+   "Verónica Montes‐García",
+   "Artur Ciesielski",
+   "Antonio Gaetano Ricciardulli",
+   "Zdeněk Sofer",
+   "Peter A. van Aken",
+   "David Beljonne",
+   "Paolo Samorí"
+  ],
+  "lab": "Samorí Lab · Centre National de la Recherche Scientifique",
+  "corresponding": "Paolo Samorí",
+  "published": "2026-12-28"
+ },
+ "10.1002/anie-2026-m2412031700": {
+  "cached": "2026-12-30",
+  "abstract": "In the Research Article e4104254, Beili Wu, Annette Gabriele Beck-Sickinger, and co-workers report on the first active cryoEM structure of the neuropeptide Y5 receptor in complex with its endogenous ligand NPY and the Gi1 protein. The article gives important insights into the molecular mechanisms underlying ligand binding and receptor activation, offering new opportunities for drug discovery of Y5R.",
+  "authors": [
+   "Lisa Christin Peuker",
+   "Hongyu Wang",
+   "Kun Chen",
+   "Kristin Löbner",
+   "Karin Mörl",
+   "Simon Jonas Schwarz",
+   "Qiang Zhao",
+   "Beili Wu",
+   "Annette Gabriele Beck‐Sickinger"
+  ],
+  "lab": "Beck‐Sickinger Lab · Leipzig University",
+  "corresponding": "Annette Gabriele Beck‐Sickinger",
+  "published": "2026-12-28"
+ },
+ "10.1021/acs.orglett.6c05125": {
+  "cached": "2026-12-30"
+ },
+ "10.1021/acscatal.6c07710": {
+  "cached": "2026-12-30",
+  "abstract": "Homologous compounds are structurally related organic molecules that differ in chain length by repeating methylene units. These variations lead to distinct physicochemical properties and differences in their binding affinities to biological targets. In nature, homologation is a natural diversification strategy for α-amino acids, and it has also been widely adopted in medicinal chemistry to enhance the activity and stability of synthetic drugs. While several homologation methods exist for achiral functional groups, the stereoselective homologation of α-amino acids remains an unmet challenge in organic synthesis. Here, we present a non-natural biosynthetic pathway for the enantio-retentive homologation of α-amino acids. This pathway is integrated into E. coli for whole-cell catalysis and is programmable for both l- and d-amino acids. The resulting whole-cell biocatalysts demonstrate robustness, scalability, and a broad substrate scope, delivering both aromatic and aliphatic products in high yields and with high enantioselectivity.",
+  "authors": [
+   "Keying Yu",
+   "Wushuang Zhao",
+   "Jingxuan Zhang",
+   "Sijing Xu",
+   "Shuke Wu",
+   "Chunping Tang",
+   "Yang Ye",
+   "Yingle Mao",
+   "Cangsong Liao"
+  ],
+  "lab": "Liao Lab · Nanjing University of Chinese Medicine",
+  "corresponding": "Cangsong Liao",
+  "published": "2026-12-29"
  }
 }
