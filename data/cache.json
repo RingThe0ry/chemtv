@@ -4976,5 +4976,65 @@
   "lab": "Liao Lab · Nanjing University of Chinese Medicine",
   "corresponding": "Cangsong Liao",
   "published": "2026-12-29"
+ },
+ "10.1021/acs.jmedchem.6c02673": {
+  "cached": "2026-12-31"
+ },
+ "10.1021/acs.orglett.6c05096": {
+  "cached": "2026-12-31"
+ },
+ "10.1021/acs.joc.6c02871": {
+  "cached": "2026-12-31",
+  "authors": [
+   "Guoling Huang",
+   "Jianlin Ye",
+   "Minxi Tan",
+   "Yuetong Chen",
+   "Xunbo Lu"
+  ],
+  "lab": "Lu Lab",
+  "corresponding": "Xunbo Lu",
+  "published": "2026-12-29",
+  "abstract": ""
+ },
+ "10.1021/jacs.6c17846": {
+  "cached": "2026-12-31"
+ },
+ "10.1021/acs.orglett.6c05383": {
+  "cached": "2026-12-31",
+  "abstract": "Glucuronidation constitutes one of the most critical phase II metabolic pathways for a broad spectrum of xenobiotics, including small-molecule drugs and endogenous biomolecules. In this work, we describe a gold(I)-catalyzed β-selective glucuronidation protocol that is compatible with alcohols, phenols, N-Heterocycles, and thiols, which proceeds via a well-defined neighboring-group participation mechanism. The optimized reaction operates under mild conditions, enabling direct β-glucuronidation of structurally complex pharmaceuticals and natural products that bear acid-sensitive and Lewis-basic functionalities.",
+  "authors": [
+   "Yulin Gong",
+   "Shuaijie Lv",
+   "Tenghui Chen",
+   "Weizhun Yang",
+   "Biao Yu",
+   "Peng Hui Xu"
+  ],
+  "lab": "Xu Lab · Shanghai Institute of Organic Chemistry",
+  "corresponding": "Peng Hui Xu",
+  "published": "2026-12-31"
+ },
+ "10.1021/acs.jmedchem.6c01623": {
+  "cached": "2026-12-31"
+ },
+ "10.1021/jacs.6c16803": {
+  "cached": "2026-12-31"
+ },
+ "10.1021/acs.orglett.6c05048": {
+  "cached": "2026-12-31",
+  "abstract": "Electrochemical C–C bond formation with organotrifluoroborates has largely relied on radical-mediated reactions, while carbocation-mediated approaches remain limited. Herein, we report an electrochemical α-alkylation of 1,3-dicarbonyl compounds with carbocation intermediates derived from secondary benzylic and 1-adamantyl trifluoroborates under mild conditions without acid or base additives. The retained dicarbonyl motif enables divergent access to multisubstituted heterocycles and β-substituted ketones. Mechanistic studies support a predominant carbocation-mediated pathway, with a possible minor contribution from direct radical addition.",
+  "authors": [
+   "Juho Lee",
+   "Yun Seung Nam",
+   "Hyun‐Ho Chung",
+   "Hong Geun Lee"
+  ],
+  "lab": "Lee Lab · Seoul National University",
+  "corresponding": "Hong Geun Lee",
+  "published": "2026-12-30"
+ },
+ "10.1021/acs.orglett.6c05078": {
+  "cached": "2026-12-31"
  }
 }
