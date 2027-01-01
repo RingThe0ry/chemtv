@@ -5036,5 +5036,130 @@
  },
  "10.1021/acs.orglett.6c05078": {
   "cached": "2026-12-31"
+ },
+ "10.1002/anie.9493647": {
+  "cached": "2027-01-01",
+  "abstract": "Ortho ‐substituted arylamines are prevalent motifs in bioactive molecules and functional materials, yet their modular synthesis from readily available precursors remains challenging. In this study, we report a nickel‐catalyzed ipso/ortho carboamination of aryl partners enabled by a through‐space 1,4‐Ni/H shift, offering a direct route to vicinally difunctionalized arenes. This migratory coupling strategy facilitates the simultaneous installation of an amino group at the ortho position and a carbon‐based substituent at the ipso position with high regio‐ and stereocontrol. Notably, both aryl halides and arylboroxines serve as coupling partners, affording identical ipso/ortho carboamination products under reductive and redox‐neutral conditions, respectively. The versatility of this platform is further demonstrated by aryl‐to‐aryl and aryl‐to‐alkenyl 1,4‐Ni/H shift pathways, which enable ortho ‐C─H amination of pyridine‐containing arenes and alkenyl C─H amination for enamine synthesis, respectively. The mild reaction conditions, broad functional‐group tolerance, and excellent selectivity highlight the synthetic utility of this platform for the modular synthesis of structurally diverse nitrogen‐containing molecules.",
+  "authors": [
+   "Huayue Song",
+   "Mei Duan",
+   "Rui Li",
+   "Yu Lan",
+   "You Wang",
+   "Shaolin Zhu"
+  ],
+  "lab": "Zhu Lab · Ministry of Education of the People's Republic of China",
+  "corresponding": "Shaolin Zhu",
+  "published": "2026-12-31"
+ },
+ "10.1002/anie-26-24689": {
+  "cached": "2027-01-01",
+  "abstract": "Alkene 1,2-oxyaminations are widely used to prepare vicinal amino alcohols by employing various nitrogen transfer reagents. However, naturally electron-rich N-alkyl and N-aryl amines are rarely suitable as nitrogen donors in such reactions because 1,2-oxyamination is an overall oxidative process and electron-rich amines are usually not compatible with the oxidative conditions. To solve this challenge, we herein report a functional group migration strategy that enables the use of native electron-rich amines as nitrogen donors in the alkene 1,2-oxyamination. The feasibility of this protocol relies on the identification of an oxygen donor that features compatibility with electron-rich amines and intrinsic migratory reactivity. Mechanistic studies reveal that the oxygen donor migration proceeds via a [3,3]-sigmatropic rearrangement pathway, rather than an α-lactam ring-opening mechanism. Beyond 1,2-oxyamination, this platform is suitable for 1,2-oxyalkylation and 1,2-oxysulfuration as well. In addition to ester, the migration functionalities are also extendable to other functional groups such as carbamate, thiocarbamate and phenol to construct C─O, C─S, and C─C bonds respectively, demonstrating the generality of this platform.",
+  "authors": [
+   "Hao Cao",
+   "Changshu Wu",
+   "Jian Wei",
+   "Wenbo Liu"
+  ],
+  "lab": "Liu Lab · Sun Yat-sen University",
+  "corresponding": "Wenbo Liu",
+  "published": "2026-12-31"
+ },
+ "10.1021/acs.jmedchem.6c03289": {
+  "cached": "2027-01-01",
+  "abstract": "The NLRP3 inflammasome is a central mediator of innate immune signaling and has emerged as a promising therapeutic target for immunological, cardiovascular, and oncologic diseases. Most reported clinical-stage NLRP3 inhibitors share common chemotypes, underscoring the need for additional structurally distinct scaffolds. Here, we describe the discovery and optimization of a novel class of NLRP3 inhibitors found in a cell-based high-throughput screen. After the identification of the preferred central binding motif, we optimized the potency of the hit using SAR insights from our medicinal chemistry programs on other NLRP3 NACHT domain binders. Our efforts culminated in the discovery of NP3-726, which demonstrated nanomolar activity in both cellular and whole-blood assays. NP3-726 showed favorable selectivity, good pharmacokinetics, and robust, dose-dependent IL-1β inhibition in an acute LPS/ATP-induced mouse peritonitis model. Our results therefore establish heteroaromatic carboxamides as a valuable addition to the NLRP3 inhibitor toolbox and pave the way for future diversity-oriented optimization.",
+  "authors": [
+   "Tim Schuhmann",
+   "Anette von Matt",
+   "Daniela Angst",
+   "Philipp Janser",
+   "Eric Vangrevelinghe",
+   "Juraj Velcicky",
+   "R. Ramqaj",
+   "Silke Brenneisen",
+   "Sarah Monnerat",
+   "Guenther Schwalm",
+   "Slavica B. Ilić",
+   "Veronika Weimer",
+   "Natacha Stoehr",
+   "Sophie Muller-Bentz",
+   "Joëlle Rubert",
+   "Alexandra Hinniger",
+   "Nicole von Burg",
+   "Karen Beltz",
+   "Carien Dekker",
+   "Angela Mackay",
+   "Christopher J. Farady",
+   "Jean‐Baptiste Langlois"
+  ],
+  "lab": "Langlois Lab · Novartis (Switzerland)",
+  "corresponding": "Jean‐Baptiste Langlois",
+  "published": "2026-12-31"
+ },
+ "10.1021/jacs.6c18693": {
+  "cached": "2027-01-01",
+  "abstract": "Expanding MXene chemistry is limited by the availability of MAX phase precursors that are both sufficiently stable to form and reactive to undergo selective topochemical conversion. Here, coupled substitutions on the transition-metal (M) and carbon/nitrogen (X) sublattices are used to access mixed-metal carbonitride MAX phases and MXenes while revealing the kinetic constraints that both control and limit their formation. Two orthogonal Ti–Nb–C–N compositional series independently vary Ti/Nb and C/N contents, exposing composition- and temperature-dependent competition between the targeted M2AX phase and an M3A2X phase. Temperature-dependent diffraction and DFT-derived configurational formation free energies show that M2AX remains thermodynamically favored relative to M3A2X across the investigated compositions and temperatures, identifying the experimentally observed M3A2X phase as a kinetically accessible, metastable competing product, rather than the result of an equilibrium phase crossover. Increasing synthesis temperature expands the accessible M2AX composition window by enhancing elemental diffusion and suppressing the formation of the metastable phase. Selected MAX precursors are topochemically converted into delaminated mixed-metal carbonitride MXenes whose optical response, aqueous stability, and electrical conductivity follow distinct, nonlinear, composition-dependent trends. The divergence of these responses demonstrates that coupled M- and X-site substitutions create a multidimensional property landscape in which optical, transport, and colloidal stability can be tuned independently. Extension to Ti/Zr, Zr/Nb, and Ti/Nb/Zr carbonitride MAX phases establishes pathway-controlled synthesis as a broader strategy for accessing complex chemistries of MAX precursors and new families of MXenes.",
+  "authors": [
+   "Pratiksha B. Thombre",
+   "Kristin Chang",
+   "Arunoda Lakmal",
+   "Harender Singh Dhattarwal",
+   "Richard C. Remsing",
+   "Christopher E. Shuck"
+  ],
+  "lab": "Shuck Lab · Rutgers, The State University of New Jersey",
+  "corresponding": "Christopher E. Shuck",
+  "published": "2026-12-31"
+ },
+ "10.1002/anie.4790877": {
+  "cached": "2027-01-01",
+  "abstract": "Protein engineering remains experimentally intensive when catalytic phenotypes depend on subtle, context-dependent mutations. We report MUSE, a mutation-guided uncertainty-aware search engine built around a site-restricted mutation-interaction ensemble, calibrated uncertainty, and a separate physicochemical guidance term used only during acquisition. Applied to ketoreductase-catalyzed desymmetrization of a spirocyclic ketone, MUSE identified an S-selective variant with 99% ee within a 140-variant campaign and achieved a cumulative hit rate of 62.5%. An additional screen of 20 candidates targeting the opposite enantiomer yielded an R-selective variant with 83% ee. Comparisons with conventional active-learning and protein-language-model-based strategies, together with controlled representation and calibration analyses, supported the integrated framework for candidate prioritization in this sparse-label setting. The optimized enzyme retained high enantioselectivity across diverse ketones and enabled preparative-scale synthesis. Transfer was further evaluated through a retrospective benchmark on VHbWK and prospective wet-lab extensions in VHbTric and VHbCH, which recovered the reported optima within total budgets of 108 and 92 variants, respectively.",
+  "authors": [
+   "Fengxi Li",
+   "Xinjia Yu",
+   "Shenhan Xie",
+   "Shuaijie Li",
+   "Yuheng Mou",
+   "Zhi Wang",
+   "Chuang Du",
+   "Zhiqi Cong",
+   "Lei Wang"
+  ],
+  "lab": "Wang Lab · Jilin University",
+  "corresponding": "Lei Wang",
+  "published": "2026-12-30"
+ },
+ "10.1002/anie-26-26478": {
+  "cached": "2027-01-01",
+  "abstract": "Electrochemical coupling of CO2 and nitrate (NO3 -) enables sustainable urea synthesis under ambient conditions, yet selective C─N bond construction remains limited by the asynchronous evolution of C- and N-derived intermediates. In Cu-based catalysts, this kinetic mismatch is aggravated by the reductive instability of Cu+ sites and the insufficient temporal availability of *CO intermediate. Here, we engineer Cu2O nanocubes with an ultrathin amorphous CeOx overlayer that functions as a redox-active interfacial regulator, simultaneously stabilizing the Cu+ working-state and establishing a dynamic interfacial *CO reservoir that sustains *CO availability. In situ spectroscopic investigations reveal that CeOx nanoconfinement suppresses cathodic reconstruction of Cu2O and prolongs interfacial *CO residence, thereby enhancing the temporal overlap of coupling intermediates at spatial proximity. Density functional theory calculations further demonstrate that CeOx-induced interfacial charge redistribution enables spatially differentiated activation of CO2 and NO3 -, facilitates generation of coupling-competent *CO and *NOH, and renders initial C─N bond formation thermodynamically favorable. Consequently, the optimized Cu2O NCs@CeOx-2.0% catalyst delivers an outstanding urea yield rate of 349.6 ± 20.0 mmol gcat -1 h-1 with a Faradaic efficiency of 44.5% ± 1.8% at -0.7 V (vs. RHE) in a flow cell. This work establishes amorphous oxide nanoconfinement as an interfacial synchronization strategy for urea electrosynthesis.",
+  "authors": [
+   "Xu Hui",
+   "Shengbo Zhang",
+   "Yaqian Xin",
+   "Zhengguo Qu",
+   "Zhixian Mao",
+   "Huajie Yin",
+   "Haimin Zhang",
+   "Guozhong Wang",
+   "Haimin Zhang",
+   "Huijun Zhao"
+  ],
+  "lab": "Zhang Lab · University of Science and Technology of China",
+  "corresponding": "Haimin Zhang",
+  "published": "2026-12-30"
+ },
+ "10.1002/anie-26-26399": {
+  "cached": "2027-01-01",
+  "abstract": "The development of new strategies for incorporating fluorine into organic molecules continues to be an important pursuit in synthetic chemistry. In this context, carbofluorination offers an attractive approach to C(sp3)─F bond construction through the simultaneous incorporation of carbon and fluorine. Although 1,2-carbofluorination has been extensively explored, the corresponding 1,3-carbofluorination remains underdeveloped. Herein, we report a photoredox-catalyzed 1,3-fluoroaroylation of aryl cyclopropanes providing a direct approach to the synthesis of structurally diverse γ-fluorinated ketones in moderate to excellent yields with high regioselectivity. The transformation proceeds through radical-radical cross-coupling between a transient benzylic radical, generated by fluoride-mediated ring opening of the SET-oxidized aryl cyclopropane, and a ketyl-type radical derived from acyl imidazolium salts. This redox-neutral strategy exhibits broad substrate scope, good functional-group tolerance, and enables the late-stage functionalization of structurally complex molecules. Furthermore, the strategy can be extended to 1,3-aminoaroylation using azole nucleophiles. Overall, this work establishes a versatile photoredox platform for the underexplored 1,3-carbofluorination of aliphatic systems, with further applicability to the 1,3-difunctionalization through C─N and C─C bond formation.",
+  "authors": [
+   "Saikat Guria",
+   "Shyam Kumar Banjare",
+   "Timo Hülße",
+   "Akihiko Suzuki",
+   "Armido Studer"
+  ],
+  "lab": "Studer Lab · University of Münster",
+  "corresponding": "Armido Studer",
+  "published": "2026-12-30"
  }
 }

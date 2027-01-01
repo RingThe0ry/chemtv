@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:39:53+00:00",
+ "generated_at": "2027-01-01T18:15:58+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -117,36 +117,6 @@
     "alcohol-derived O-alkylisoureas with aryl bromides"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c05144"
-  },
-  {
-   "doi": "10.1002/anie.2430368",
-   "title": "Highly Enantioselective Synthesis of Styrene Isosteres Through Late‐Stage Ligand Modification",
-   "journal": "Angew. Chem. Int. Ed.",
-   "abbrev": "ACIE",
-   "published": "2026-12-27",
-   "authors": [
-    "Dan Liu",
-    "Tianbao Wu",
-    "Zexian Li",
-    "Minyan Wang",
-    "Wenjun Tang",
-    "Zhuangzhi Shi"
-   ],
-   "lab": "Shi Lab · Nanjing Normal University",
-   "abstract": "Saturated isosteres of aromatic rings have emerged as privileged motifs for expanding three‐dimensional chemical space in medicinal chemistry. Despite their potential, enantioselective access to substituted styrene isosteres remains largely unresolved. Herein, we report a highly enantioselective palladium‐catalyzed coupling of vinyl bromides with a meso‐diboron reagent derived from norbornadiene, enabling direct access to olefin‐substituted boron‐containing nortricyclanes. A key feature of this strategy is the rapid generation of stereochemically diverse oxaphosphole ligands through late‐stage modification enabled by rhodium‐catalyzed P(III)‐directed C–H activation, allowing systematic optimization of the ligand environment for this challenging asymmetric transformation. The resulting system tolerates a broad range of vinyl bromides, delivering the corresponding nortricyclanes in high yields and excellent enantioselectivities. By addressing a longstanding challenge in the asymmetric synthesis of chiral styrene isosteres, this work expands the accessible chemical space of stereochemically defined arene surrogates and highlights late‐stage ligand modification as an effective strategy for accelerating catalyst discovery",
-   "image": null,
-   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/18e0b88f-1bfc-4abb-b6a0-361ff85246dc/anie76394-gra-0001-m.png",
-   "image_rss": [],
-   "topics": [
-    "Bioisosteres · sp3"
-   ],
-   "score": 72,
-   "why": "Enantioselective access to nortricyclane styrene isosteres with a boron handle for further elaboration.",
-   "highlights": [
-    "Saturated isosteres of aromatic rings",
-    "olefin‐substituted boron‐containing nortricyclanes"
-   ],
-   "url": "https://doi.org/10.1002/anie.2430368"
   },
   {
    "doi": "10.1021/jacs.6c22224",
@@ -345,7 +315,7 @@
     "Chang-Hui Liu"
    ],
    "lab": "",
-   "abstract": "Although the intermolecular [2σ+2π] cycloadditions of bicyclo[1.1.0]butanes (BCBs) for the synthesis of bicyclo[2.1.1]hexanes (BCHs) as saturated bioisosteres of benzenoids have been extensively studied, intramolecular cycloadditions involving BCBs have received limited attention. Herein, we report a thermally driven intramolecular [2σ+2π] cycloaddition of BCB-tethered N -allenamides, enabling the synthesis of unprecedented tricyclic BCH skeletons bearing a cyclic enamide motif. Computational studies indicate that this catalyst-free reaction proceeds via a stepwise radical insertion of a tethered acyclic allene into BCB. Additionally, downstream functional group transformations and pharmacological activity assays of the products are also provided, which expand the scope for a new bioisosteric space in medicinal chemistry",
+   "abstract": "Although the intermolecular [2σ+2π] cycloadditions of bicyclo[1.1.0]butanes (BCBs) for the synthesis of bicyclo[2.1.1]hexanes (BCHs) as saturated bioisosteres of benzenoids have been extensively studied, intramolecular cycloadditions involving BCBs have received limited attention. Herein, we report a thermally driven intramolecular [2σ+2π] cycloaddition of BCB-tethered N-allenamides, enabling the synthesis of unprecedented tricyclic BCH skeletons bearing a cyclic enamide motif. Computational studies indicate that this catalyst-free reaction proceeds via a stepwise radical insertion of a tethered acyclic allene into BCB. Additionally, downstream functional group transformations and pharmacological activity assays of the products are also provided, which expand the scope for a new bioisosteric space in medicinal chemistry.",
    "image": "img/10-1021-acs-orglett-6c05470.png",
    "image_remote": null,
    "image_rss": [],
@@ -407,7 +377,7 @@
     "Peng Hui Xu"
    ],
    "lab": "Xu Lab · Shanghai Institute of Organic Chemistry",
-   "abstract": "Glucuronidation constitutes one of the most critical phase II metabolic pathways for a broad spectrum of xenobiotics, including small-molecule drugs and endogenous biomolecules. In this work, we describe a gold(I)-catalyzed β-selective glucuronidation protocol that is compatible with alcohols, phenols, N -Heterocycles, and thiols, which proceeds via a well-defined neighboring-group participation mechanism. The optimized reaction operates under mild conditions, enabling direct β-glucuronidation of structurally complex pharmaceuticals and natural products that bear acid-sensitive and Lewis-basic functionalities",
+   "abstract": "Glucuronidation constitutes one of the most critical phase II metabolic pathways for a broad spectrum of xenobiotics, including small-molecule drugs and endogenous biomolecules. In this work, we describe a gold(I)-catalyzed β-selective glucuronidation protocol that is compatible with alcohols, phenols, N-Heterocycles, and thiols, which proceeds via a well-defined neighboring-group participation mechanism. The optimized reaction operates under mild conditions, enabling direct β-glucuronidation of structurally complex pharmaceuticals and natural products that bear acid-sensitive and Lewis-basic functionalities.",
    "image": "img/10-1021-acs-orglett-6c05383.png",
    "image_remote": null,
    "image_rss": [],
@@ -421,34 +391,6 @@
     "direct β-glucuronidation of structurally complex pharmaceuticals"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c05383"
-  },
-  {
-   "doi": "10.1021/jacs.6c22193",
-   "title": "Site-Selective Insertion of Amino Acids into Amide Bonds",
-   "journal": "J. Am. Chem. Soc.",
-   "abbrev": "JACS",
-   "published": "2026-12-17",
-   "authors": [
-    "Alexander F. Müller",
-    "Katie Pelham",
-    "Jonathan Edward",
-    "Masha Elkin"
-   ],
-   "lab": "",
-   "abstract": "Insertion of a fragment into an existing functional group offers a direct route to new chemical space without de novo synthesis. Amides are ideal substrates for this strategy because they are abundant, relatively stable, and easy to form, yet methods to insert fragments directly into amide bonds remain scarce. Here we report the site-selective insertion of amino acids and related molecules into amides via N-nitrosamide activation. Nitrosamide fragmentation and recombination convert peptides and amides directly into diversified depsipeptides and esters, inserting noncanonical amino acids and peptide fragments into peptides, pharmaceuticals, and lactams. Nitrosation site-selectivity dictates the site of insertion, and we developed a 2-feature model that predicts the site of nitrosation with 94% accuracy. Together, site-selective amide activation and whole-molecule insertion provide a general platform for late-stage diversification of amide-containing frameworks.",
-   "image": "img/10-1021-jacs-6c22193.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Late-stage functionalization"
-   ],
-   "score": 58,
-   "why": "Inserts amino acids into amide bonds of peptides and drugs for late-stage diversification.",
-   "highlights": [
-    "site-selective insertion of amino acids",
-    "N-nitrosamide activation"
-   ],
-   "url": "https://doi.org/10.1021/jacs.6c22193"
   },
   {
    "doi": "10.1021/acs.joc.6c02389",
@@ -714,7 +656,7 @@
   },
   {
    "doi": "10.1021/acs.orglett.6c04737",
-   "title": "Photoinduced Trideuteromethylthiolation of Arylsulfonium Salts with TsSCD 3",
+   "title": "Photoinduced Trideuteromethylthiolation of Arylsulfonium Salts with TsSCD3",
    "journal": "Org. Lett.",
    "abbrev": "Org. Lett.",
    "published": "2026-12-30",
@@ -728,7 +670,7 @@
     "Shun-Yi Wang"
    ],
    "lab": "",
-   "abstract": "A metal-free, 4CzIPN-catalyzed trideuteromethylthiolation of arylsulfonium salts with TsSCD 3 is described. Under 390 nm irradiation at 30–35 °C, this protocol provides access to aryl trideuteromethyl sulfides bearing a range of functional groups, including derivatives of agrochemicals and pharmaceuticals. Oxidation of a representative product affords the corresponding sulfone and sulfoxide. Radical-trapping and radical-clock experiments support the involvement of radical intermediates. A photoredox pathway involving aryl radical generation and SCD 3 transfer from TsSCD 3 is proposed",
+   "abstract": "A metal-free, 4CzIPN-catalyzed trideuteromethylthiolation of arylsulfonium salts with TsSCD3 is described. Under 390 nm irradiation at 30–35 °C, this protocol provides access to aryl trideuteromethyl sulfides bearing a range of functional groups, including derivatives of agrochemicals and pharmaceuticals. Oxidation of a representative product affords the corresponding sulfone and sulfoxide. Radical-trapping and radical-clock experiments support the involvement of radical intermediates. A photoredox pathway involving aryl radical generation and SCD3 transfer from TsSCD3 is proposed.",
    "image": "img/10-1021-acs-orglett-6c04737.png",
    "image_remote": null,
    "image_rss": [],
@@ -759,7 +701,7 @@
     "Qing‐An Chen"
    ],
    "lab": "Chen Lab · Dalian Institute of Chemical Physics",
-   "abstract": "Axially chiral allenes and C3-alkylated indoles are important structural motifs in bioactive molecules and valuable building blocks in organic synthesis. Herein, we disclose a nickel/borane cooperative catalytic system that realizes the asymmetric allenylic alkylation of indoles using readily accessible 1,3-enynes as allene precursors. The synergistic activation of both reaction partners enables simultaneous C3 functionalization of indoles and formation of axially chiral allenes under mild conditions, without requiring preinstalled leaving groups. A broad range of indoles and enynes are efficiently converted into valuable allenylic C3-alkylindoles with up to 99% yield and 95% ee. The protocol tolerates diverse functional groups and enables late-stage modification of pharmaceuticals as well as versatile product derivatizations. This work provides an efficient approach to axially chiral allenylic C3-alkylindoles, offering insights into both the construction of chiral allenes and the C3 alkylation of indole scaffolds",
+   "abstract": "Axially chiral allenes and C3-alkylated indoles are important structural motifs in bioactive molecules and valuable building blocks in organic synthesis. Herein, we disclose a nickel/borane cooperative catalytic system that realizes the asymmetric allenylic alkylation of indoles using readily accessible 1,3-enynes as allene precursors. The synergistic activation of both reaction partners enables simultaneous C3 functionalization of indoles and formation of axially chiral allenes under mild conditions, without requiring preinstalled leaving groups. A broad range of indoles and enynes are efficiently converted into valuable allenylic C3-alkylindoles with up to 99% yield and 95% ee. The protocol tolerates diverse functional groups and enables late-stage modification of pharmaceuticals as well as versatile product derivatizations. This work provides an efficient approach to axially chiral allenylic C3-alkylindoles, offering insights into both the construction of chiral allenes and the C3 alkylation of indole scaffolds.",
    "image": "img/10-1021-acscatal-6c09054.png",
    "image_remote": null,
    "image_rss": [],
@@ -789,7 +731,7 @@
     "Bernhard Breit"
    ],
    "lab": "Breit Lab · University of Freiburg",
-   "abstract": "Round and round—from 1,3-enynes to allenes and beyond. Enynes and pyrazoles are prevalent structural motifs in both natural products and pharmaceuticals. Consequently, methods for the selective functionalization of enynes, as well as the enantioselective incorporation of pyrazoles, are of significant interest. Allylation reactions are very important for target-oriented synthesis since the allyl group provides a versatile platform for many further transformations. Herein, we report the development of a rhodium-catalyzed allylic addition of pyrazoles to terminal 1,3-enynes, enabled by a rhodium/( R )-Xyl-BINAP catalytic system. The transformation proceeds through a sequential two-cycle catalytic process involving an allene intermediate and provides 1,4-diamination products in high yields (up to 94%), with broad functional-group tolerance, high enantiomeric ratios (up to 99:1 er), and exclusive formation of the thermodynamically less stable ( Z )-configured linear allylic products. This unusual selectivity contrasts with the established preference of transition-metal π-allyl chemistry for branched or ( E )-configured allylic products",
+   "abstract": "Round and round—from 1,3-enynes to allenes and beyond. Enynes and pyrazoles are prevalent structural motifs in both natural products and pharmaceuticals. Consequently, methods for the selective functionalization of enynes, as well as the enantioselective incorporation of pyrazoles, are of significant interest. Allylation reactions are very important for target-oriented synthesis since the allyl group provides a versatile platform for many further transformations. Herein, we report the development of a rhodium-catalyzed allylic addition of pyrazoles to terminal 1,3-enynes, enabled by a rhodium/(R)-Xyl-BINAP catalytic system. The transformation proceeds through a sequential two-cycle catalytic process involving an allene intermediate and provides 1,4-diamination products in high yields (up to 94%), with broad functional-group tolerance, high enantiomeric ratios (up to 99:1 er), and exclusive formation of the thermodynamically less stable (Z)-configured linear allylic products. This unusual selectivity contrasts with the established preference of transition-metal π-allyl chemistry for branched or (E)-configured allylic products.",
    "image": "img/10-1021-acscatal-6c08671.png",
    "image_remote": null,
    "image_rss": [],
@@ -902,6 +844,65 @@
     "late-stage functionalization of pharmaceutically relevant molecules"
    ],
    "url": "https://doi.org/10.1021/acs.orglett.6c05002"
+  },
+  {
+   "doi": "10.1002/anie.7446308",
+   "title": "Universal Transfer Reagents for the Synthesis of Carbon‐Labeled Methyl, Fluoromethyl, and Difluoromethyl Motifs",
+   "journal": "Angew. Chem. Int. Ed.",
+   "abbrev": "ACIE",
+   "published": "2026-12-21",
+   "authors": [
+    "Louise Fogel",
+    "Dorian Dupommier",
+    "Antoine Sallustrau",
+    "Olivier Loreau",
+    "Frédéric Taran",
+    "Davide Audisio"
+   ],
+   "lab": "Audisio Lab · Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+   "abstract": "The preparation of 13C‐ and 14C‐labeled difluoromethyl compounds remains a major challenge despite the growing importance of the CF2H group in medicinal chemistry. Here, we report a practical and sustainable solution based on carbon‐labeled sulfoximines readily prepared from primary isotopic sources. These stable reagents act as versatile C1‐transfer agents and provide access not only to difluoromethyl derivatives, but also to cyclopropanes, epoxides, and monofluoromethyl compounds. The strategy enables the efficient synthesis of valuable labeled building blocks and pharmaceutical motifs under mild conditions. By unifying multiple labeling transformations around a common precursor class, this work significantly broadens the scope of carbon‐isotope chemistry for life‐science applications",
+   "image": null,
+   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/cca13f6e-f536-42f7-86ac-95cc7a86cde2/anie75693-gra-0001-m.png",
+   "image_rss": [],
+   "topics": [],
+   "score": 45,
+   "why": "Carbon-labeled sulfoximine reagents for 13C/14C CF2H, cyclopropane and methyl motifs.",
+   "highlights": [
+    "carbon‐labeled sulfoximines",
+    "13C‐ and 14C‐labeled difluoromethyl compounds"
+   ],
+   "url": "https://doi.org/10.1002/anie.7446308"
+  },
+  {
+   "doi": "10.1021/acs.joc.6c01894",
+   "title": "A Green Micellar Suzuki−Miyaura Coupling in Air Driven by a Lignin-Derived Surfactant with a Reduced Pd Loading",
+   "journal": "J. Org. Chem.",
+   "abbrev": "JOC",
+   "published": "2026-12-18",
+   "authors": [
+    "Paolo Bonino",
+    "Laura Tedesco",
+    "Fabio Bucciol",
+    "Emanuela Calcio Gaudino",
+    "Giancarlo Cravotto",
+    "Silvia Tabasso",
+    "Pierluigi Quagliotto"
+   ],
+   "lab": "Quagliotto Lab · University of Turin",
+   "abstract": "A green lignin-derived surfactant sustained the Suzuki coupling in aerobic conditions and at room temperature, giving excellent yields and keeping the Pd catalysts at just 2500 ppm in relatively short times. A wide reaction scope was designed to prepare intermediates and compounds for practical applications, also achieving multiple couplings on a single scaffold. The surfactant characterization by surface tension helped to explain the surfactant performance during the reactions in air because of micellar compactness.",
+   "image": "img/10-1021-acs-joc-6c01894.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Cross-coupling · C–N"
+   ],
+   "score": 45,
+   "why": "Room-temperature Suzuki coupling in water under air with a lignin surfactant and low Pd.",
+   "highlights": [
+    "green lignin-derived surfactant",
+    "room temperature"
+   ],
+   "url": "https://doi.org/10.1021/acs.joc.6c01894"
   }
  ]
 }
