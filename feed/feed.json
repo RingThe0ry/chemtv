@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:39:57+00:00",
+ "generated_at": "2027-01-02T16:56:29+00:00",
  "ranked_by": "claude",
  "papers": [
   {
@@ -632,7 +632,7 @@
   },
   {
    "doi": "10.1021/acs.joc.6c02389",
-   "title": "Regioselective Construction of Polysubstituted Imidazo[1,2- a ]pyridines via Zn(OTf) 2 -Catalyzed Domino Annulation of Vinylogous Enaminonitriles with Propargylamines",
+   "title": "Regioselective Construction of Polysubstituted Imidazo[1,2- a ]pyridines via Zn(OTf)2-Catalyzed Domino Annulation of Vinylogous Enaminonitriles with Propargylamines",
    "journal": "J. Org. Chem.",
    "abbrev": "JOC",
    "published": "2026-12-29",
@@ -647,7 +647,7 @@
     "Jae-Kyung Jung"
    ],
    "lab": "",
-   "abstract": "Imidazo[1,2- a ]pyridines are privileged N -heterocyclic scaffolds of broad pharmaceutical relevance, yet access to polysubstituted derivatives remains challenging. Herein, we report a Zn(OTf) 2 -catalyzed domino annulation of vinylogous enaminonitriles (VENs) with propargylamines for the regioselective construction of polysubstituted imidazo[1,2- a ]pyridines in a single operation. The transformation proceeds through sequential transamination, 6- exo-dig and 5- exo-dig cyclizations, and isomerization, forging three new C−N bonds while incorporating the nitrile carbon of the VEN into the fused heterocyclic framework. The reaction accommodates a broad range of VENs and propargylamines, providing products in yields of up to 94%. Synthetic utility was demonstrated through gram-scale synthesis, extension to isoquinoline- and quinazoline-fused heterocyclic frameworks, and elaboration of 3p to a neuropeptide S receptor antagonist-related imidazopyridinium scaffold. Control experiments support a dual Lewis acidic role for Zn(OTf) 2 in promoting the transamination and subsequent cyclization steps. This method provides a concise approach to structurally diverse imidazo[1,2- a ]pyridines from VENs and propargylamines",
+   "abstract": "Imidazo[1,2-a]pyridines are privileged N-heterocyclic scaffolds of broad pharmaceutical relevance, yet access to polysubstituted derivatives remains challenging. Herein, we report a Zn(OTf)2-catalyzed domino annulation of vinylogous enaminonitriles (VENs) with propargylamines for the regioselective construction of polysubstituted imidazo[1,2-a]pyridines in a single operation. The transformation proceeds through sequential transamination, 6-exo-dig and 5-exo-dig cyclizations, and isomerization, forging three new C−N bonds while incorporating the nitrile carbon of the VEN into the fused heterocyclic framework. The reaction accommodates a broad range of VENs and propargylamines, providing products in yields of up to 94%. Synthetic utility was demonstrated through gram-scale synthesis, extension to isoquinoline- and quinazoline-fused heterocyclic frameworks, and elaboration of 3p to a neuropeptide S receptor antagonist-related imidazopyridinium scaffold. Control experiments support a dual Lewis acidic role for Zn(OTf)2 in promoting the transamination and subsequent cyclization steps. This method provides a concise approach to structurally diverse imidazo[1,2-a]pyridines from VENs and propargylamines.",
    "image": "img/10-1021-acs-joc-6c02389.png",
    "image_remote": null,
    "image_rss": [],
@@ -751,68 +751,6 @@
    "url": "https://doi.org/10.1021/acs.orglett.6c05138"
   },
   {
-   "doi": "10.1021/acs.joc.6c01894",
-   "title": "A Green Micellar Suzuki−Miyaura Coupling in Air Driven by a Lignin-Derived Surfactant with a Reduced Pd Loading",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-18",
-   "authors": [
-    "Paolo Bonino",
-    "Laura Tedesco",
-    "Fabio Bucciol",
-    "Emanuela Calcio Gaudino",
-    "Giancarlo Cravotto",
-    "Silvia Tabasso",
-    "Pierluigi Quagliotto"
-   ],
-   "lab": "Quagliotto Lab · University of Turin",
-   "abstract": "A green lignin-derived surfactant sustained the Suzuki coupling in aerobic conditions and at room temperature, giving excellent yields and keeping the Pd catalysts at just 2500 ppm in relatively short times. A wide reaction scope was designed to prepare intermediates and compounds for practical applications, also achieving multiple couplings on a single scaffold. The surfactant characterization by surface tension helped to explain the surfactant performance during the reactions in air because of micellar compactness.",
-   "image": "img/10-1021-acs-joc-6c01894.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 50,
-   "why": "Room-temperature micellar Suzuki in air at low Pd loading; greener, practical biaryl coupling.",
-   "highlights": [
-    "green lignin-derived surfactant",
-    "room temperature"
-   ],
-   "url": "https://doi.org/10.1021/acs.joc.6c01894"
-  },
-  {
-   "doi": "10.1021/acs.joc.6c02185",
-   "title": "18F-Labeling of Aryl Iodides/Bromides via Sequential Organocatalytic Borylation/Copper-Mediated Radiofluorination",
-   "journal": "J. Org. Chem.",
-   "abbrev": "JOC",
-   "published": "2026-12-18",
-   "authors": [
-    "Abdias N. Noel",
-    "Taylor E. Spiller",
-    "Karsten Donabauer",
-    "Jason A. Witek",
-    "Allen F. Brooks",
-    "Peter J. H. Scott",
-    "Melanie S. Sanford"
-   ],
-   "lab": "",
-   "abstract": "This report describes the 18F-labeling of aryl halides via sequential 4-phenylpyridine-catalyzed borylation telescoped to copper-mediated radiofluorination. This method provides a straightforward route from readily available and stable aryl halide precursors to diverse aryl-18F products. It offers complementary substrate scope to a related Pd-catalyzed method, showing enhanced compatibility with ortho-substituted aryl iodide substrates including a protected 6-iodo-DOPA derivative, while avoiding the need to remove class 2B impurities like Pd from radiolabeled products.",
-   "image": "img/10-1021-acs-joc-6c02185.png",
-   "image_remote": null,
-   "image_rss": [],
-   "topics": [
-    "Cross-coupling · C–N"
-   ],
-   "score": 50,
-   "why": "Aryl halides to 18F-arenes via telescoped borylation/Cu radiofluorination, avoiding Pd residues.",
-   "highlights": [
-    "4-phenylpyridine-catalyzed borylation",
-    "copper-mediated radiofluorination"
-   ],
-   "url": "https://doi.org/10.1021/acs.joc.6c02185"
-  },
-  {
    "doi": "10.1021/acscatal.6c07357",
    "title": "Asymmetric Oxidation Using H2O2 to Access Sulfinamides and Sulfonimidoyl Fluorides Enabled by Sulfonyl Imine Catalysis",
    "journal": "ACS Catal.",
@@ -905,6 +843,66 @@
     "α-aminonitriles as bench-stable aminomethyl fragment sources"
    ],
    "url": "https://doi.org/10.1021/acscatal.6c07435"
+  },
+  {
+   "doi": "10.1002/anie.4189999",
+   "title": "Regiospecific Sila‐Matteson Homologative Arylation of Biased (N‐Oxide) Azines",
+   "journal": "Angew. Chem. Int. Ed.",
+   "abbrev": "ACIE",
+   "published": "2026-12-21",
+   "authors": [
+    "Davide Castiglione",
+    "Margherita Miele",
+    "Eisuke I. Comas Iwasita",
+    "Laura Castoldi",
+    "Vittorio Pace"
+   ],
+   "lab": "Pace Lab · University of Vienna",
+   "abstract": "The judicious selection of silicon—as a Lewis acid—able to generate penta‐ and hexavalent hypercoordinated ate complexes is herein presented as a strategy to realize conceptually novel homologative arylations. Chemically stable aryl‐ equipped C1‐silanes, conveniently activated with the same biased (N‐oxide) substrate in the presence of fluoride, furnish—upon fine‐tuning of consecutive [1,2]‐transposition events—benzyl‐like nucleophilic elements which are precisely transferred at the C2‐position of azines. These benzyl synthons originate from combining an aryl residue and the homologating methylene fragment. The regioselective logic is levered on the unique capability of silicon to undergo two controllable expansive‐contractive modifications of its coordinative sphere. Compared to single rearrangements accomplished with labile C1‐donors on boron manifolds—retained in the final products (Matteson‐like)—the silicon approach directly gathers heteroatom‐free azines, thus documenting high versatility for rapid and predictable functionalization",
+   "image": null,
+   "image_remote": "https://onlinelibrary.wiley.com/cms/asset/7cc5f58d-bd3a-4d04-85fb-4eadb013081e/anie75544-gra-0001-m.png",
+   "image_rss": [],
+   "topics": [
+    "Late-stage functionalization"
+   ],
+   "score": 48,
+   "why": "Silicon-mediated C2 benzylation of azine N-oxides; new azine functionalization, conceptually elaborate.",
+   "highlights": [
+    "homologative arylations",
+    "C2‐position of azines"
+   ],
+   "url": "https://doi.org/10.1002/anie.4189999"
+  },
+  {
+   "doi": "10.1021/acs.orglett.6c04737",
+   "title": "Photoinduced Trideuteromethylthiolation of Arylsulfonium Salts with TsSCD3",
+   "journal": "Org. Lett.",
+   "abbrev": "Org. Lett.",
+   "published": "2026-12-30",
+   "authors": [
+    "Fei Li",
+    "Quan Yuan",
+    "Hai Li",
+    "Limin Yang",
+    "Weidong Rao",
+    "Shu-Su Shen",
+    "Shun-Yi Wang"
+   ],
+   "lab": "",
+   "abstract": "A metal-free, 4CzIPN-catalyzed trideuteromethylthiolation of arylsulfonium salts with TsSCD3 is described. Under 390 nm irradiation at 30–35 °C, this protocol provides access to aryl trideuteromethyl sulfides bearing a range of functional groups, including derivatives of agrochemicals and pharmaceuticals. Oxidation of a representative product affords the corresponding sulfone and sulfoxide. Radical-trapping and radical-clock experiments support the involvement of radical intermediates. A photoredox pathway involving aryl radical generation and SCD3 transfer from TsSCD3 is proposed.",
+   "image": "img/10-1021-acs-orglett-6c04737.png",
+   "image_remote": null,
+   "image_rss": [],
+   "topics": [
+    "Late-stage functionalization"
+   ],
+   "score": 45,
+   "why": "Metal-free photochemical SCD3 installation on arylsulfonium salts for deuterated methylthio analogues.",
+   "highlights": [
+    "trideuteromethylthiolation of arylsulfonium salts",
+    "derivatives of agrochemicals and pharmaceuticals"
+   ],
+   "url": "https://doi.org/10.1021/acs.orglett.6c04737"
   }
  ]
 }
